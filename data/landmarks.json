@@ -1,0 +1,361 @@
+{
+  "Caesars Palace": {
+    "lat": 36.1165,
+    "lng": -115.174,
+    "aliases": [
+      "caesars",
+      "caesar's palace"
+    ],
+    "wikidata": "Q569978"
+  },
+  "Caesars Forum": {
+    "lat": 36.1186,
+    "lng": -115.1663,
+    "aliases": [
+      "caesars forum"
+    ],
+    "wikidata": "Q107073101"
+  },
+  "Bellagio": {
+    "lat": 36.112,
+    "lng": -115.1753,
+    "aliases": [
+      "bellagio fountains"
+    ],
+    "wikidata": "Q25007"
+  },
+  "The Venetian": {
+    "lat": 36.1211,
+    "lng": -115.1702,
+    "aliases": [
+      "venetian"
+    ],
+    "wikidata": "Q1049209"
+  },
+  "Venetian Expo": {
+    "lat": 36.1217,
+    "lng": -115.166,
+    "aliases": [
+      "venetian expo",
+      "sands expo",
+      "re:invent",
+      "reinvent",
+      "aws re:invent"
+    ],
+    "wikidata": "Q7416896"
+  },
+  "The Palazzo": {
+    "lat": 36.1244,
+    "lng": -115.168,
+    "aliases": [
+      "palazzo"
+    ],
+    "wikidata": "Q1514587"
+  },
+  "The Cosmopolitan": {
+    "lat": 36.1098,
+    "lng": -115.1761,
+    "aliases": [
+      "cosmopolitan",
+      "the cosmo",
+      "cosmo"
+    ],
+    "wikidata": "Q1436845"
+  },
+  "Paris Las Vegas": {
+    "lat": 36.1122,
+    "lng": -115.1707,
+    "aliases": [
+      "paris",
+      "eiffel tower"
+    ],
+    "wikidata": "Q691491"
+  },
+  "Planet Hollywood": {
+    "lat": 36.11,
+    "lng": -115.171,
+    "aliases": [
+      "planet hollywood resort"
+    ],
+    "wikidata": "Q1342565"
+  },
+  "Aria": {
+    "lat": 36.1068,
+    "lng": -115.1739,
+    "aliases": [
+      "aria resort",
+      "aria las vegas",
+      "aria hotel"
+    ],
+    "wikidata": "Q654279"
+  },
+  "Park MGM": {
+    "lat": 36.1047,
+    "lng": -115.176,
+    "aliases": [
+      "park mgm"
+    ],
+    "wikidata": "Q1854509"
+  },
+  "MGM Grand": {
+    "lat": 36.1025,
+    "lng": -115.1692,
+    "aliases": [
+      "mgm",
+      "mgm grand garden arena"
+    ],
+    "wikidata": "Q713960"
+  },
+  "New York-New York": {
+    "lat": 36.102,
+    "lng": -115.175,
+    "aliases": [
+      "new york new york",
+      "nyny"
+    ],
+    "wikidata": "Q1429071"
+  },
+  "T-Mobile Arena": {
+    "lat": 36.1029,
+    "lng": -115.1784,
+    "aliases": [
+      "t mobile arena",
+      "tmobile arena"
+    ],
+    "wikidata": "Q3338973"
+  },
+  "Excalibur": {
+    "lat": 36.0989,
+    "lng": -115.1756,
+    "aliases": [
+      "excalibur hotel"
+    ],
+    "wikidata": "Q1064873"
+  },
+  "Luxor": {
+    "lat": 36.0956,
+    "lng": -115.1758,
+    "aliases": [
+      "the pyramid",
+      "luxor pyramid"
+    ],
+    "wikidata": "Q637389"
+  },
+  "Mandalay Bay": {
+    "lat": 36.0917,
+    "lng": -115.1747,
+    "aliases": [
+      "mandalay"
+    ],
+    "wikidata": "Q1368043"
+  },
+  "Mandalay Bay Convention Center": {
+    "lat": 36.0886,
+    "lng": -115.177,
+    "aliases": [
+      "mandalay bay convention center",
+      "mandalay convention center"
+    ],
+    "wikidata": "Q3285420"
+  },
+  "Allegiant Stadium": {
+    "lat": 36.0908,
+    "lng": -115.183,
+    "aliases": [
+      "allegiant",
+      "raiders stadium"
+    ],
+    "wikidata": "Q27768421"
+  },
+  "Harry Reid International Airport": {
+    "lat": 36.0853,
+    "lng": -115.1506,
+    "aliases": [
+      "airport",
+      "las vegas airport",
+      "harry reid airport",
+      "harry reid",
+      "mccarran",
+      "mccarran airport"
+    ],
+    "wikidata": "Q853886"
+  },
+  "Flamingo": {
+    "lat": 36.1161,
+    "lng": -115.1706,
+    "aliases": [
+      "flamingo las vegas",
+      "the flamingo"
+    ],
+    "wikidata": "Q1426968"
+  },
+  "The LINQ": {
+    "lat": 36.1176,
+    "lng": -115.1728,
+    "aliases": [
+      "linq",
+      "the linq hotel",
+      "linq promenade"
+    ],
+    "wikidata": "Q111393308"
+  },
+  "High Roller": {
+    "lat": 36.1177,
+    "lng": -115.1681,
+    "aliases": [
+      "the high roller",
+      "high roller wheel",
+      "ferris wheel"
+    ],
+    "wikidata": "Q892103"
+  },
+  "Harrah's": {
+    "lat": 36.1187,
+    "lng": -115.168,
+    "aliases": [
+      "harrahs",
+      "harrah's las vegas"
+    ],
+    "wikidata": "Q1580067"
+  },
+  "Treasure Island": {
+    "lat": 36.125,
+    "lng": -115.1719,
+    "aliases": [
+      "treasure island hotel"
+    ],
+    "wikidata": "Q1360313"
+  },
+  "Fashion Show": {
+    "lat": 36.1272,
+    "lng": -115.172,
+    "aliases": [
+      "fashion show mall"
+    ],
+    "wikidata": "Q2038334"
+  },
+  "Wynn Las Vegas": {
+    "lat": 36.1275,
+    "lng": -115.1678,
+    "aliases": [
+      "wynn"
+    ],
+    "wikidata": "Q1309059"
+  },
+  "Encore": {
+    "lat": 36.1274,
+    "lng": -115.1662,
+    "aliases": [
+      "encore las vegas",
+      "encore at wynn"
+    ],
+    "wikidata": "Q1340132"
+  },
+  "Resorts World": {
+    "lat": 36.1339,
+    "lng": -115.168,
+    "aliases": [
+      "resorts world las vegas"
+    ],
+    "wikidata": "Q14705265"
+  },
+  "Circus Circus": {
+    "lat": 36.1369,
+    "lng": -115.1656,
+    "aliases": [
+      "circus circus las vegas"
+    ],
+    "wikidata": "Q1092961"
+  },
+  "Fontainebleau Las Vegas": {
+    "lat": 36.1375,
+    "lng": -115.1589,
+    "aliases": [
+      "fontainebleau"
+    ],
+    "wikidata": "Q278380"
+  },
+  "The STRAT": {
+    "lat": 36.1475,
+    "lng": -115.156,
+    "aliases": [
+      "strat",
+      "stratosphere",
+      "the stratosphere",
+      "strat tower"
+    ],
+    "wikidata": "Q845846"
+  },
+  "Sphere": {
+    "lat": 36.1212,
+    "lng": -115.1621,
+    "aliases": [
+      "the sphere",
+      "msg sphere"
+    ],
+    "wikidata": "Q60749353"
+  },
+  "Las Vegas Convention Center": {
+    "lat": 36.1315,
+    "lng": -115.152,
+    "aliases": [
+      "convention center",
+      "lvcc"
+    ],
+    "wikidata": "Q4383660"
+  },
+  "The Strip": {
+    "lat": 36.1147,
+    "lng": -115.1728,
+    "aliases": [
+      "strip",
+      "las vegas strip",
+      "las vegas boulevard",
+      "near the strip"
+    ]
+  },
+  "Fremont Street": {
+    "lat": 36.1708,
+    "lng": -115.144,
+    "aliases": [
+      "fremont",
+      "downtown",
+      "downtown las vegas",
+      "fremont street experience"
+    ],
+    "wikidata": "Q1368842"
+  },
+  "Golden Nugget": {
+    "lat": 36.1706,
+    "lng": -115.1448,
+    "aliases": [
+      "golden nugget las vegas"
+    ],
+    "wikidata": "Q1535018"
+  },
+  "Downtown Container Park": {
+    "lat": 36.1676,
+    "lng": -115.1384,
+    "aliases": [
+      "container park"
+    ],
+    "wikidata": "Q61863764"
+  },
+  "Chinatown": {
+    "lat": 36.1262,
+    "lng": -115.199,
+    "aliases": [
+      "spring mountain road",
+      "spring mountain",
+      "chinatown las vegas"
+    ]
+  },
+  "Arts District": {
+    "lat": 36.1588,
+    "lng": -115.1525,
+    "aliases": [
+      "18b",
+      "the arts district"
+    ]
+  }
+}

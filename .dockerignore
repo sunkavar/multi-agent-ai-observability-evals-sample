@@ -1,0 +1,10 @@
+# Everything is excluded unless re-included below.
+*
+!services/
+# landmarks.json is baked into images; restaurants.json is not: services read it from DynamoDB (loaded by the Data stack's seed trigger).
+!data/landmarks.json
+services/**/__pycache__
+services/**/node_modules
+services/**/.venv
+services/**/target
+services/**/build

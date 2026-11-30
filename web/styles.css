@@ -1,0 +1,1176 @@
+/* VegasEats: Varela Round and Nunito Sans, self-hosted so the CSP needs no third-party origin. */
+
+@font-face {
+  font-family: 'Varela Round';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/varela-round-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+    U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Varela Round';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/varela-round-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329,
+    U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Limelight';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/limelight.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+    U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url('fonts/nunito-sans-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+    U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Nunito Sans';
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+  src: url('fonts/nunito-sans-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329,
+    U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+:root {
+  /* Every colour clears 4.5:1 against the ground, the raised surface and the tile tints. */
+  --bg: #0b0b0d;
+  --bg-2: #15151a;
+  --bg-3: #1f1f26;
+  --ink: #f5f3f0;   /* 17.6:1 on the ground */
+  --ink-2: #aeaaa4; /* 8.4:1 */
+  --ink-3: #8f8c87; /* 5.9:1, and 4.6:1 on the tightest tile tint */
+  --line: rgba(245, 243, 240, 0.12);
+  --line-2: rgba(245, 243, 240, 0.24);
+
+  --amber: #f5a524; /* 9.6:1 */
+  --rose: #f2556f;  /* 5.9:1 */
+  --teal: #35d0bd;  /* 10.2:1 */
+  --green: #5bdd8a; /* 11.4:1 */
+  --blue: #6aa7fb;  /* 8.0:1 */
+  --warn: #e8c37a;
+  --grad: linear-gradient(100deg, var(--amber), var(--rose) 62%, #fb7a8d);
+  /* The bubble carries dark ink: 8.7:1 at the amber end, 5.4:1 at the rose. */
+  --grad-bubble: linear-gradient(135deg, var(--amber), var(--rose));
+
+  /* One radius family (round, for a consumer app) */
+  --r-sm: 10px;
+  --r-md: 16px;
+  --r-lg: 24px;
+
+  /* Spacing scale */
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px; --s-7: 48px; --s-8: 64px;
+
+  /* Type */
+  --display: 'Varela Round', system-ui, sans-serif;
+  --wordmark: 'Limelight', 'Varela Round', serif;
+  --text: 'Nunito Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --t-display: clamp(30px, 1.6vw + 24px, 44px);
+  --t-h2: clamp(20px, 0.6vw + 18px, 24px);
+  --t-h3: 19px;
+  --t-reply: 17px;
+  --t-body: 16px;
+  --t-small: 14px;
+  --t-label: 13px;
+
+  /* Motion */
+  --m-in: 140ms;
+  --m-out: 200ms;
+  --m-press: 90ms;
+  --m-ease: cubic-bezier(.2, .8, .2, 1);
+  --m-image: 600ms;
+
+  --measure: 62ch;
+  --col: 820px; /* the reading column; the chat is centred in it */
+}
+
+* { box-sizing: border-box; }
+
+html, body { margin: 0; }
+
+body {
+  font-family: var(--text);
+  font-size: var(--t-body);
+  font-weight: 400;
+  line-height: 1.6;
+  /* Text still clears 4.5:1 at the lightest point of the glow. */
+  background-color: #0b0b0d;
+  background-image:
+    radial-gradient(115% 70% at 50% -12%, #1c1118 0%, rgba(28, 17, 24, 0) 62%),
+    radial-gradient(85% 55% at 108% -5%, #191521 0%, rgba(25, 21, 33, 0) 58%);
+  background-attachment: fixed;
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+}
+
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.9em; }
+
+/* --- Header: one thin opaque bar, a hairline under it, the same at every scroll depth --- */
+
+/* Seamless: no ground of its own and no rule under it, so the bar reads as part of the page */
+header {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  flex: 0 0 auto;
+  padding: var(--s-4) var(--s-5) var(--s-3);
+  background: none;
+}
+
+.header-inner {
+  width: 100%;
+  max-width: var(--col);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+}
+
+/* The mark: the V of VegasEats drawn as three fork tines converging on a stem (inline SVG in index.html) */
+/* The mark's own file is cropped to the artwork, so the box is the mark */
+.home picture { display: flex; flex: 0 0 auto; }
+.logo {
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+  display: block;
+}
+
+header h1.brand { min-width: 0; margin: 0; font-size: 1rem; font-weight: 400; }
+/* The first control takes the slack, so the pair always ends on the right line even when the status is hidden */
+header #share { margin-left: auto; }
+
+/* Online, beside the wordmark. The dot is decorative; the word is what a screen reader reads. */
+.status {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 0 var(--s-2);
+  font-size: var(--t-label);
+  font-weight: 600;
+  color: var(--green);
+  white-space: nowrap;
+}
+.status .dot {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 7px;
+  border-radius: 50%;
+  background: var(--green);
+  box-shadow: 0 0 0 3px rgba(91, 221, 138, 0.18);
+}
+
+/* The mark and the name are one control: it returns to the opening screen */
+.home {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  max-width: 100%;
+  padding: 2px 6px 2px 2px;
+  border: 0;
+  border-radius: var(--r-sm);
+  background: none;
+  font-family: var(--wordmark);
+  font-size: 22px;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+  color: var(--ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+@media (hover: hover) {
+  .home:hover { background: var(--bg-2); }
+  .home:hover .logo { transform: translateY(-1px); }
+}
+.home:active .logo { transform: translateY(1px) scale(0.97); transition-duration: var(--m-press); }
+.logo { transition: transform var(--m-out) var(--m-ease); }
+
+.tagline {
+  margin: 0;
+  font-size: var(--t-label);
+  color: var(--ink-3);
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.tagline::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  flex: 0 0 6px;
+  border-radius: 50%;
+  background: var(--ink-2);
+}
+
+#info {
+  flex: 0 0 auto;
+  padding: var(--s-3) var(--s-5);
+  border-bottom: 1px solid var(--line);
+  background: none;
+}
+#info .info-inner { max-width: var(--col); margin: 0 auto; }
+.who { margin: var(--s-1) 0; font-size: var(--t-small); color: var(--ink-3); }
+.who code { color: var(--ink-2); overflow-wrap: anywhere; }
+
+/* --- The chat --- */
+
+main {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  padding: var(--s-6) var(--s-5) var(--s-7);
+}
+
+
+.stream {
+  max-width: var(--col);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-5);
+}
+.stream > * { flex-shrink: 0; }
+
+/* The opening: display type on the open ground, the first line in the gradient */
+.greeting {
+  margin: var(--s-4) 0 0;
+  font-family: var(--display);
+  font-size: var(--t-display);
+  font-weight: 400;
+  line-height: 1.18;
+  letter-spacing: -0.015em;
+  max-width: 24ch;
+  color: var(--ink);
+}
+/* Two lines, the first in the gradient and the second quieter, so neither leaves an orphan word */
+.greeting .warm,
+.greeting .ask { display: block; }
+.greeting .warm {
+  background: var(--grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.greeting .ask { color: var(--ink-2); }
+.greeting-sub {
+  margin: var(--s-3) 0 0;
+  font-size: var(--t-reply);
+  line-height: 1.6;
+  color: var(--ink-2);
+  max-width: var(--measure);
+}
+
+
+/* The cuisine cards under the greeting */
+.food {
+  margin-top: var(--s-5);
+  display: grid;
+  gap: var(--s-3);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.food-card {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+  padding: var(--s-3) var(--s-4);
+  text-align: left;
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--tint, var(--bg-2));
+  box-shadow: none;
+  font-family: var(--text);
+  cursor: pointer;
+  transition: border-color var(--m-in) var(--m-ease), background-color var(--m-in) var(--m-ease),
+    transform var(--m-out) var(--m-ease);
+}
+.food-art {
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  display: block;
+  padding: 4px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.07);
+  box-sizing: content-box;
+  transition: transform var(--m-image) var(--m-ease);
+}
+.food-words { display: flex; flex-direction: column; min-width: 0; }
+.food-name { font-size: 15px; font-weight: 600; color: var(--ink); }
+.food-note { font-size: var(--t-label); color: var(--ink-3); }
+@media (hover: hover) {
+  .food-card:hover { border-color: var(--line-2); transform: translateY(-2px); }
+  .food-card:hover .food-art { transform: scale(1.08); }
+}
+.food-card:active { transform: translateY(1px) scale(0.99); transition-duration: var(--m-press); }
+
+/* The diner's own words carry the gradient: dark ink on it clears 8.7:1 at the amber end, 5.4:1 at the rose */
+.msg.user {
+  align-self: flex-end;
+  max-width: min(84%, 46ch);
+  padding: var(--s-3) var(--s-4);
+  border-radius: var(--r-md) var(--r-md) var(--s-1) var(--r-md);
+  background: var(--grad-bubble);
+  color: #2b1003;
+  font-size: var(--t-body);
+  font-weight: 500;
+}
+
+/* The Concierge: a label, then the reply as plain text, no bubble */
+.reply { max-width: var(--measure); }
+.reply .label {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  margin: 0 0 var(--s-2);
+  font-size: var(--t-label);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: var(--amber);
+}
+/* A short gradient rule after the name, so the reply reads as its own block */
+.reply .label::after {
+  content: "";
+  flex: 0 0 28px;
+  height: 2px;
+  border-radius: 1px;
+  background: linear-gradient(90deg, var(--amber), transparent);
+}
+/* While streaming the reply is one block holding its newlines; it becomes paragraphs when done. */
+.reply .body {
+  margin: 0;
+  font-size: var(--t-reply);
+  line-height: 1.62;
+  color: var(--ink);
+  white-space: pre-wrap;
+}
+.reply .body.blocks { white-space: normal; }
+.reply .body p { margin: 0; }
+.reply .body p + p { margin-top: var(--s-3); }
+.reply .body p:first-child { color: var(--ink); }
+.reply.error .body { color: var(--warn); }
+
+.time { margin-top: var(--s-1); font-size: var(--t-label); color: var(--ink-3); }
+.msg.user .time { text-align: right; color: rgba(43, 16, 3, 0.7); }
+
+/* The streaming caret: a state, shown only while text is arriving */
+.caret {
+  display: inline-block;
+  width: 2px;
+  height: 1.05em;
+  margin-left: 2px;
+  vertical-align: -0.16em;
+  background: var(--ink-2);
+  animation: caret 1s steps(1, end) infinite;
+}
+@keyframes caret { 0%, 50% { opacity: 1; } 50.01%, 100% { opacity: 0; } }
+
+/* --- The agent rail: one line per agent while the turn runs --- */
+
+.rail {
+  border-left: 1px solid var(--line);
+  padding: var(--s-1) 0 var(--s-1) var(--s-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+}
+
+.rail-head {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s-2);
+  font-size: var(--t-label);
+  font-weight: 600;
+  color: var(--ink-3);
+}
+.rail-head .elapsed { margin-left: auto; font-variant-numeric: tabular-nums; font-weight: 400; }
+
+.step {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s-3);
+  font-size: var(--t-small);
+  color: var(--ink-2);
+}
+.step .dot {
+  position: relative;
+  flex: 0 0 7px;
+  width: 7px;
+  height: 7px;
+  margin-top: 0.42em;
+  border-radius: 50%;
+  border: 1px solid var(--line-2);
+  align-self: flex-start;
+}
+.step.done .dot { background: var(--ink-2); border-color: var(--ink-2); }
+.step.run .dot { border-color: var(--ink); }
+.step.run .dot::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 1px solid var(--ink);
+  border-right-color: transparent;
+  border-bottom-color: transparent;
+  animation: spin 1s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+.step.todo { color: var(--ink-3); }
+/* One mark per agent, so the five read apart on the rail */
+.step { --agent: var(--ink-2); }
+.step.concierge { --agent: var(--amber); }
+.step.finder { --agent: var(--teal); }
+.step.dietary { --agent: var(--green); }
+.step.recommender { --agent: var(--rose); }
+.step.menu { --agent: var(--blue); }
+.step .who-agent { font-weight: 600; color: var(--agent); }
+.step.todo .who-agent { color: var(--ink-3); }
+.step.done .dot { background: var(--agent); border-color: var(--agent); }
+.step.run .dot { border-color: var(--agent); }
+.step.run .dot::after { border-top-color: var(--agent); border-left-color: var(--agent); }
+.step .ms {
+  margin-left: auto;
+  padding-left: var(--s-3);
+  font-size: var(--t-label);
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* After the turn: the same rail, folded under one line */
+details.rail > summary {
+  font-size: var(--t-label);
+  font-weight: 600;
+  color: var(--ink-3);
+  cursor: pointer;
+  list-style: none;
+  padding: var(--s-1) 0;
+  transition: color var(--m-in) var(--m-ease);
+}
+details.rail > summary::-webkit-details-marker { display: none; }
+details.rail > summary::before {
+  content: "+ ";
+  font-weight: 400;
+}
+details.rail[open] > summary::before { content: "\2212  "; }
+details.rail > summary:hover { color: var(--ink); }
+details.rail[open] { gap: var(--s-2); }
+details.rail > .step:first-of-type { margin-top: var(--s-3); }
+
+/* --- Pick cards: the photograph leads, one height per row --- */
+
+.cards {
+  display: grid;
+  gap: var(--s-4);
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-2);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  transition: border-color var(--m-in) var(--m-ease);
+}
+.card:hover { border-color: var(--line-2); }
+
+.card .dish-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  max-height: 210px;
+  object-fit: cover;
+  background: var(--bg-3);
+  transition: transform var(--m-image) var(--m-ease);
+}
+@media (hover: hover) {
+  .card:hover .dish-photo { transform: scale(1.03); }
+}
+.card .photo-frame { overflow: hidden; }
+
+.card .card-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+  padding: var(--s-4);
+}
+
+.card .rank {
+  font-size: var(--t-label);
+  font-weight: 600;
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+.card .rank.top { color: var(--amber); }
+
+.card h3 {
+  margin: 0;
+  font-family: var(--display);
+  font-size: var(--t-h3);
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+
+.card .where { font-size: var(--t-label); color: var(--ink-3); }
+.card .facts {
+  font-size: var(--t-small);
+  color: var(--ink-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.card .dish {
+  margin-top: var(--s-2);
+  padding-top: var(--s-3);
+  border-top: 1px solid var(--line);
+  font-size: var(--t-body);
+  line-height: 1.5;
+  color: var(--ink);
+}
+.card .dish .why { margin-top: var(--s-1); font-size: var(--t-body); color: var(--ink-2); line-height: 1.5; }
+
+.tag {
+  align-self: flex-start;
+  margin-top: var(--s-2);
+  padding: 2px 10px;
+  border-radius: var(--r-sm);
+  border: 1px solid rgba(91, 221, 138, 0.35);
+  font-size: var(--t-label);
+  color: var(--green);
+}
+.tag.warn { border-color: rgba(232, 195, 122, 0.4); color: var(--warn); }
+
+/* --- Chips: the follow-ups --- */
+
+.chips { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+
+/* --- Buttons: one primary (filled ink), one secondary (hairline) --- */
+
+button {
+  font-family: var(--text);
+  font-size: var(--t-body);
+  cursor: pointer;
+  border-radius: var(--r-sm);
+  transition: background-color var(--m-in) var(--m-ease), border-color var(--m-in) var(--m-ease),
+    color var(--m-in) var(--m-ease), transform var(--m-out) var(--m-ease);
+}
+button:disabled { opacity: 0.4; cursor: default; }
+
+button.small { display: inline-flex; align-items: center; gap: 7px; }
+.btn-icon { width: 16px; height: 16px; flex: 0 0 16px; display: block; }
+
+button.small, button.chip, button.copy {
+  padding: 9px 14px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink-2);
+  font-size: var(--t-small);
+  font-weight: 600;
+  white-space: nowrap;
+}
+button.chip {
+  --chip: var(--ink-2);
+  font-size: 15px;
+  font-weight: 500;
+  text-align: left;
+  white-space: normal;
+  color: var(--chip);
+  border-color: color-mix(in srgb, var(--chip) 34%, transparent);
+  background: color-mix(in srgb, var(--chip) 9%, transparent);
+}
+/* One colour per kind of follow-up, each over 4.5:1 on the ground (see chipKind in app.js) */
+button.chip.price { --chip: var(--green); }
+button.chip.closer { --chip: var(--blue); }
+button.chip.cuisine { --chip: var(--amber); }
+button.chip.area { --chip: var(--teal); }
+button.chip.any { --chip: var(--rose); }
+button.copy { padding: 3px 9px; font-size: var(--t-label); }
+
+@media (hover: hover) {
+  button.small:hover, button.copy:hover {
+    border-color: var(--line-2);
+    color: var(--ink);
+    transform: translateY(-1px);
+  }
+  /* A chip keeps its own colour on hover and gains fill, rather than going neutral */
+  button.chip:hover {
+    border-color: color-mix(in srgb, var(--chip) 62%, transparent);
+    background: color-mix(in srgb, var(--chip) 18%, transparent);
+    transform: translateY(-1px);
+  }
+}
+button.small:active, button.chip:active, button.copy:active {
+  transform: translateY(1px) scale(0.985);
+  transition-duration: var(--m-press);
+}
+
+:where(button, input, summary, a):focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+/* --- The composer --- */
+
+form {
+  flex: 0 0 auto;
+  padding: var(--s-3) var(--s-5) calc(var(--s-3) + env(safe-area-inset-bottom));
+  border-top: 0;
+  background: none;
+}
+
+.composer {
+  max-width: var(--col);
+  margin: 0 auto;
+  padding: var(--s-2);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--bg-2);
+  box-shadow: 0 1px 0 rgba(245, 243, 240, 0.04) inset;
+  transition: border-color var(--m-in) var(--m-ease), box-shadow var(--m-in) var(--m-ease);
+}
+.composer:focus-within {
+  border-color: var(--line-2);
+  box-shadow: 0 0 0 4px rgba(245, 243, 240, 0.05);
+}
+/* The sparkle marks the field as the AI ask, rather than an ordinary search box */
+.sparkle {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 20px;
+  margin-left: var(--s-2);
+  color: var(--amber);
+}
+.sparkle svg { width: 100%; height: 100%; display: block; }
+form button[type=submit] { border-radius: 999px; }
+.bar {
+  display: flex;
+  gap: var(--s-2);
+  align-items: center;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  height: 46px;
+  padding: 0 var(--s-3);
+  border-radius: var(--r-sm);
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--text);
+  font-size: var(--t-body);
+  outline: none;
+  transition: border-color var(--m-in) var(--m-ease), box-shadow var(--m-in) var(--m-ease);
+}
+input:focus { box-shadow: none; }
+.composer:focus-within { border-color: var(--line-2); }
+input::placeholder { color: var(--ink-3); }
+
+form button[type=submit] {
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 0;
+  background: var(--amber);
+  color: #241703;
+  display: grid;
+  place-items: center;
+}
+form button[type=submit] svg { width: 18px; height: 18px; display: block; }
+@media (hover: hover) {
+  form button[type=submit]:not(:disabled):hover { background: #ffb73f; transform: translateY(-1px); }
+}
+form button[type=submit]:not(:disabled):active { transform: translateY(1px) scale(0.985); transition-duration: var(--m-press); }
+
+.notice {
+  max-width: var(--col);
+  margin: var(--s-2) auto 0;
+  text-align: center;
+  font-size: var(--t-label);
+  color: var(--ink-3);
+}
+
+.trace { font-size: var(--t-label); color: var(--ink-3); overflow-wrap: anywhere; }
+.trace code { color: var(--ink-2); }
+
+/* --- Share --- */
+
+dialog#share-panel {
+  width: min(92vw, 380px);
+  padding: var(--s-6);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  background: var(--bg-2);
+  color: var(--ink);
+  text-align: center;
+}
+dialog#share-panel::backdrop { background: rgba(6, 6, 7, 0.8); }
+#share-panel h2 {
+  margin: 0 0 var(--s-5);
+  font-family: var(--display);
+  font-size: var(--t-h2);
+  font-weight: 400;
+  color: var(--ink);
+}
+#share-qr {
+  width: 232px;
+  height: 232px;
+  padding: 10px;
+  border-radius: var(--r-md);
+  background: #fff; /* a scannable code needs white quiet space */
+  image-rendering: pixelated;
+}
+.share-url { margin: var(--s-4) 0 var(--s-1); font-size: var(--t-small); color: var(--ink-3); overflow-wrap: anywhere; }
+.share-note { margin: 0 0 var(--s-5); font-size: var(--t-body); color: var(--ink-2); }
+.share-actions { display: flex; gap: var(--s-2); justify-content: center; }
+#share-close {
+  padding: 10px 22px;
+  border: 0;
+  background: var(--amber);
+  color: #241703;
+  font-size: var(--t-small);
+  font-weight: 600;
+}
+@media (hover: hover) { #share-close:hover { background: #ffb73f; transform: translateY(-1px); } }
+
+/* --- Phone --- */
+
+@media (max-width: 640px) {
+  :root { --t-reply: 16px; }
+  header { padding: var(--s-3) var(--s-4); }
+  /* The bar has to hold the mark, the name and three controls: the status line goes and the controls tighten. */
+  .header-inner { gap: var(--s-2); }
+  /* The bar is tight on a phone: the dot stays, the word is clipped but still read aloud */
+  .status { flex: 0 0 auto; margin-left: var(--s-2); }
+  .status .status-word { position: absolute; width: 1px; height: 1px; overflow: hidden;
+    clip-path: inset(50%); white-space: nowrap; }
+  header .brand { margin-right: var(--s-1); }
+  /* The bar has the mark, the name and two controls: the labels go, the icons carry them */
+  header #share { padding: 0; width: 38px; height: 38px; justify-content: center; }
+  header #share .btn-text { position: absolute; width: 1px; height: 1px; overflow: hidden;
+    clip-path: inset(50%); white-space: nowrap; }
+  header button.ids { padding: 0 12px; height: 38px; font-size: var(--t-label); }
+  .btn-icon { width: 17px; height: 17px; flex: 0 0 17px; }
+  .logo { width: 34px; height: 34px; flex: 0 0 34px; }
+  #info { padding: var(--s-3) var(--s-4); }
+  main { padding: var(--s-5) var(--s-4) var(--s-6); }
+  form { padding: var(--s-2) var(--s-4) calc(var(--s-2) + env(safe-area-inset-bottom)); }
+  .stream { gap: var(--s-5); }
+  .greeting { max-width: 18ch; }
+  .food { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-2); margin-top: var(--s-4); }
+  .food-card { padding: var(--s-2) var(--s-3); gap: var(--s-2); }
+  .food-art { width: 32px; height: 32px; flex: 0 0 32px; }
+  .food-name { font-size: 14px; }
+  .msg.user { max-width: 88%; }
+  /* On a phone the picks are a swipeable rail, bleeding to the edges to show there is more. */
+  .cards {
+    display: flex;
+    gap: var(--s-3);
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x proximity;
+    margin-inline: calc(-1 * var(--s-4));
+    padding: 0 var(--s-4) var(--s-2);
+    scrollbar-width: none;
+  }
+  .cards::-webkit-scrollbar { display: none; }
+  .card {
+    flex: 0 0 68%;
+    max-width: 232px;
+    scroll-snap-align: start;
+  }
+  .card .dish-photo { aspect-ratio: 16 / 10; max-height: none; }
+  .card .card-body { padding: var(--s-3); }
+  .card h3 { font-size: 17px; }
+  /* A narrow card wraps the reason over many lines; two is enough to judge the dish by */
+  .card .dish {
+    font-size: 15px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .card .dish .why {
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    font-size: 14px;
+    white-space: normal;
+  }
+  .chips { gap: var(--s-2); }
+  /* Inline and smaller, so three follow-ups take one or two rows instead of three */
+  button.chip { width: auto; font-size: 13px; padding: 7px 11px; }
+  .chips { gap: 6px; }
+  header h1 { font-size: 1rem; }
+  .home { font-size: 20px; }
+}
+
+/* --- Reduced motion: colours still change, nothing travels --- */
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; }
+  .caret { animation: none; opacity: 1; }
+  .step.run .dot::after { animation: none; }
+  button, input, .card, .card .dish-photo, details.rail > summary {
+    transition-property: background-color, border-color, color, box-shadow, outline-color;
+  }
+  @media (hover: hover) {
+    button.small:hover, button.chip:hover, button.copy:hover,
+    form button[type=submit]:not(:disabled):hover, #share-close:hover { transform: none; }
+    .card:hover .dish-photo { transform: none; }
+  }
+  button:active, button.small:active, button.chip:active, button.copy:active { transform: none; }
+  html { scroll-behavior: auto; }
+}
+
+/* --- Velvet lounge theme, laid over the rules above through the shared colour variables --- */
+
+:root {
+  --bg: #0a050c;
+  --bg-2: #1a0c1c;
+  --bg-3: #26122a;
+  --ink: #f8f0e6;    /* 17.5:1 on --bg */
+  --ink-2: #ddcfd2;  /* 13.2:1 */
+  --ink-3: #bba9b3;  /* 9.0:1, 6.2:1 on a hovered tile */
+  --line: rgba(233, 196, 106, 0.18);
+  --line-2: rgba(233, 196, 106, 0.42);
+  --gold: #e9c46a;   /* 11.4:1 */
+  --gold-hi: #fbe7a9;
+  --foil: linear-gradient(100deg, #f9e6a6 0%, #d9a648 28%, #fbe39a 52%, #c2892f 78%, #f2d27e 100%);
+  --glass: rgba(255, 240, 230, 0.06);
+  --glass-line: rgba(233, 196, 106, 0.26);
+  /* The shared accents, moved into the room's palette; each clears 8:1 on --bg */
+  --amber: var(--gold);
+  --rose: #e8a0b4;
+  --teal: #c9b3e6;
+  --green: #a9d6a0;
+  --blue: #b9c4ef;
+  --warn: #f0c98a;
+  --grad: var(--foil);
+  --grad-bubble: var(--foil);
+
+  --serif: 'Bodoni 72', 'Didot', 'Bodoni MT', 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --ease: cubic-bezier(.2, .8, .2, 1);
+  --col: 860px;
+}
+
+body {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(120% 75% at 50% -20%, #4a1650 0%, #2a0b2e 38%, rgba(10, 5, 12, 0) 75%),
+    linear-gradient(180deg, #1a0819 0%, var(--bg) 70%);
+  background-attachment: scroll;
+}
+
+
+/* --- Header, closed by a hairline of foil --- */
+header { position: relative; z-index: 2; padding: 18px 24px 14px; background: none; border-bottom: 0; }
+header::after {
+  content: ""; position: absolute; left: 50%; bottom: 0; width: min(var(--col), calc(100% - 48px)); height: 1px;
+  transform: translateX(-50%);
+  background: linear-gradient(90deg, transparent, rgba(233, 196, 106, 0.55), transparent);
+}
+.home {
+  font-size: 24px; letter-spacing: 0.03em;
+  background-image: var(--foil); -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.logo { transition: transform 240ms var(--ease); }
+@media (hover: hover) {
+  .home:hover { background-color: transparent; }
+  .home:hover .logo { transform: translateY(-1px) rotate(-6deg); }
+}
+
+.status {
+  flex: 0 0 auto;
+  display: inline-flex; align-items: center; gap: 7px;
+  margin: 0 0 0 8px; padding: 4px 12px;
+  border: 1px solid rgba(124, 226, 160, 0.4); border-radius: 999px;
+  background: rgba(124, 226, 160, 0.08);
+  font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #8fe8b0;
+}
+.status .dot { width: 6px; height: 6px; flex: 0 0 6px; background: #8fe8b0; box-shadow: 0 0 0 3px rgba(143, 232, 176, 0.18); }
+
+button.small, button.copy {
+  border-radius: 999px; border-color: var(--glass-line); background: var(--glass); color: var(--ink-2); font-weight: 700;
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+}
+@media (hover: hover) {
+  button.small:hover, button.copy:hover { color: var(--gold-hi); border-color: var(--gold); background: rgba(233, 196, 106, 0.1); }
+}
+#info { position: relative; z-index: 2; }
+
+/* --- The chat column --- */
+main { position: relative; z-index: 1; display: flex; flex-direction: column; padding: 28px 24px 16px; }
+.stream { width: 100%; margin: 0 auto; }
+/* The opening sits a short gap under the header, so the tiles end above the skyline */
+.stream:has(> .opening) { margin: 0 auto auto; padding-top: clamp(12px, 5vh, 56px); }
+.opening { position: relative; text-align: center; }
+
+/* The greeting line is hidden; app.js still renders it */
+.greeting .warm { display: none; }
+.greeting { margin: 0; max-width: none; font-weight: 400; }
+/* The question carries the foil, with a slow sheen across it */
+.greeting .ask {
+  font-family: var(--serif);
+  font-size: clamp(40px, 3.6vw + 24px, 76px);
+  font-style: italic;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  padding-bottom: 0.08em;
+  background-image: var(--foil);
+  background-size: 220% 100%;
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: sheen 7s ease-in-out infinite alternate;
+}
+@keyframes sheen { from { background-position: 0% 50%; } to { background-position: 100% 50%; } }
+.greeting-sub { margin: 16px auto 0; max-width: 60ch; font-size: 17px; color: var(--ink-2); text-wrap: balance; }
+
+/* Frosted tiles in a sideways scroller, four in view, with arrows at the ends */
+.food-rail { position: relative; margin-top: 32px; }
+.food {
+  margin-top: 0; gap: 14px; text-align: left;
+  display: flex; container-type: inline-size;
+  overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-behavior: smooth;
+  scrollbar-width: none;
+  /* Room for the lift and shadow on hover, which the scroller would clip */
+  padding: 6px 2px 18px; margin-bottom: -18px;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 40px, #000 calc(100% - 40px), transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 40px, #000 calc(100% - 40px), transparent);
+}
+.food::-webkit-scrollbar { display: none; }
+/* One set of cards; a looping row has a second, hidden set right after it */
+.food-set { display: grid; flex: none; gap: 14px; grid-auto-flow: column; grid-auto-columns: calc((100cqw - 3 * 14px) / 4); }
+/* The drift moves the row itself, which snapping would keep pulling back */
+.food-rail.looping .food { scroll-snap-type: none; scroll-behavior: auto; }
+.food-rail.at-start .food { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 40px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 40px), transparent); }
+.food-rail.at-end .food { -webkit-mask-image: linear-gradient(90deg, transparent, #000 40px); mask-image: linear-gradient(90deg, transparent, #000 40px); }
+.food-rail.at-start.at-end .food { -webkit-mask-image: none; mask-image: none; }
+.food-card { scroll-snap-align: start; }
+.food-arrow {
+  position: absolute; top: calc(50% - 6px); z-index: 1; transform: translateY(-50%);
+  width: 36px; height: 36px; padding: 0; border-radius: 50%;
+  border: 1px solid var(--glass-line); background: rgba(20, 10, 24, 0.85); color: var(--gold);
+  font-size: 22px; line-height: 1; cursor: pointer;
+  transition: opacity 200ms var(--ease), border-color 200ms var(--ease);
+}
+.food-arrow.prev { left: -18px; }
+.food-arrow.next { right: -18px; }
+.food-arrow:disabled { opacity: 0; pointer-events: none; }
+.food-arrow:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+@media (hover: hover) { .food-arrow:hover { border-color: var(--gold); } }
+.food-card {
+  position: relative; overflow: hidden;
+  gap: 14px; padding: 14px 16px;
+  border: 1px solid var(--glass-line); border-radius: 18px;
+  background: linear-gradient(160deg, rgba(255, 240, 230, 0.10), rgba(255, 240, 230, 0.03));
+  -webkit-backdrop-filter: blur(16px) saturate(140%); backdrop-filter: blur(16px) saturate(140%);
+  box-shadow: inset 0 1px 0 rgba(255, 240, 220, 0.12), 0 12px 30px rgba(0, 0, 0, 0.35);
+  transition: transform 260ms var(--ease), border-color 200ms var(--ease), box-shadow 260ms var(--ease), background-color 200ms var(--ease);
+  animation: rise 600ms var(--ease) both;
+}
+.food-card:nth-child(2) { animation-delay: 60ms; }
+.food-card:nth-child(3) { animation-delay: 120ms; }
+.food-card:nth-child(n+4) { animation-delay: 180ms; }
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } }
+/* A foil sheen that crosses the glass on hover */
+.food-card::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(110deg, transparent 35%, rgba(251, 231, 169, 0.22) 50%, transparent 65%);
+  transform: translateX(-110%);
+  transition: transform 700ms var(--ease);
+  pointer-events: none;
+}
+.food-art {
+  width: 46px; height: 46px; flex: 0 0 46px;
+  padding: 5px; box-sizing: content-box; border-radius: 50%;
+  background: radial-gradient(circle at 40% 35%, rgba(251, 231, 169, 0.22), rgba(233, 196, 106, 0.05) 70%);
+  border: 1px solid rgba(233, 196, 106, 0.3);
+  transition: transform 500ms var(--ease);
+}
+/* A dish photo fills the round frame */
+.food-art { padding: 0; width: 56px; height: 56px; flex-basis: 56px; object-fit: cover; }
+.food-words { line-height: 1.3; }
+.food-name { font-family: var(--serif); font-size: 19px; font-weight: 400; color: var(--ink); }
+.food-note { margin-top: 2px; font-size: 13px; color: var(--ink-3); }
+@media (hover: hover) {
+  .food-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(233, 196, 106, 0.7);
+    background-color: rgba(233, 196, 106, 0.06);
+    box-shadow: inset 0 1px 0 rgba(255, 240, 220, 0.2), 0 18px 40px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(233, 196, 106, 0.2);
+  }
+  .food-card:hover::after { transform: translateX(110%); }
+  .food-card:hover .food-art { transform: scale(1.08) rotate(-4deg); }
+  .food-card:hover .food-note { color: var(--gold); }
+}
+
+/* --- Later states --- */
+/* The diner's words on foil, dark ink: 9.8:1 at the darkest stop */
+.msg.user { background: var(--foil); color: #2a1606; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35); }
+.msg.user .time { color: rgba(42, 22, 6, 0.72); }
+/* The Concierge signs in small serif gold */
+.reply .label { font-family: var(--serif); font-size: 15px; font-style: italic; font-weight: 400; letter-spacing: 0.02em; color: var(--gold); }
+.reply .label::after { background: linear-gradient(90deg, var(--gold), transparent); }
+.caret { background: var(--gold); }
+/* The agent rail and the picks sit on dark glass edged in gold */
+.rail {
+  border-left: 1px solid var(--glass-line);
+  border-radius: 0 var(--r-sm) var(--r-sm) 0;
+  background: rgba(26, 12, 28, 0.6);
+}
+.card {
+  background: rgba(26, 12, 28, 0.92);
+  border-color: var(--glass-line);
+  box-shadow: inset 0 1px 0 rgba(255, 240, 220, 0.08), 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+.card:hover { border-color: rgba(233, 196, 106, 0.6); }
+.card h3 { font-family: var(--serif); font-weight: 400; }
+.card .rank.top { color: var(--gold); }
+.tag { border-color: var(--glass-line); }
+button.chip { border-radius: 999px; }
+
+/* --- The input's own ground, with the skyline standing round it --- */
+form {
+  position: relative; z-index: auto;
+  padding: 22px 24px calc(16px + env(safe-area-inset-bottom));
+  border-top: 0;
+  background: linear-gradient(180deg, rgba(10, 5, 12, 0) 0, #140816 44px, var(--bg) 100%);
+}
+/* The skyline stands either side of the input; z-index auto on the form keeps it under the chat. */
+form::before {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 380px;
+  background: url('icons/skyline.svg') center bottom / auto 100% no-repeat;
+  opacity: 0.9;
+  pointer-events: none;
+  z-index: 0;
+  transition: opacity 400ms var(--ease);
+}
+/* Once the conversation starts the skyline fades away, so replies, picks and chips never sit on top of it */
+body:has(#chat .msg) form::before { opacity: 0; }
+
+/* The composer: frosted glass edged in foil */
+.composer {
+  position: relative; z-index: 2; padding: 8px;
+  border: 1px solid transparent; border-radius: 999px;
+  background:
+    linear-gradient(rgba(28, 12, 30, 0.92), rgba(28, 12, 30, 0.92)) padding-box,
+    var(--foil) border-box;
+  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.5);
+  transition: box-shadow 220ms var(--ease), opacity 220ms var(--ease);
+}
+.composer:focus-within { border-color: transparent; box-shadow: 0 0 0 4px rgba(233, 196, 106, 0.18), 0 14px 40px rgba(0, 0, 0, 0.5); }
+/* No inner box round the field: the pill's gold ring shows focus */
+.composer input:focus-visible { outline: none; }
+/* While the agents answer, app.js disables the field: the foil edge dims to a hairline until the answer lands */
+.composer:has(input:disabled) {
+  background:
+    linear-gradient(rgba(28, 12, 30, 0.92), rgba(28, 12, 30, 0.92)) padding-box,
+    linear-gradient(var(--line), var(--line)) border-box;
+}
+.composer:has(input:disabled) .sparkle { opacity: 0.5; }
+.sparkle { margin-left: 10px; color: var(--gold); }
+.composer input::placeholder { color: var(--ink-3); }
+form button[type=submit] {
+  background: var(--foil); background-size: 180% 100%;
+  color: #2a1606;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5), 0 4px 14px rgba(200, 140, 40, 0.35);
+  transition: transform 220ms var(--ease), background-position 500ms var(--ease), box-shadow 220ms var(--ease);
+}
+form button[type=submit]:disabled { box-shadow: none; }
+@media (hover: hover) {
+  form button[type=submit]:not(:disabled):hover { background: var(--foil); background-size: 180% 100%; background-position: 100% 50%; transform: translateX(2px); }
+}
+.notice { position: relative; z-index: 2; max-width: var(--col); margin: 12px auto 0; text-align: center; font-size: 13px; color: var(--ink-3); }
+
+:where(button, input, summary, a):focus-visible { outline: 2px solid var(--gold-hi); outline-offset: 3px; }
+
+/* --- Phone --- */
+@media (max-width: 640px) {
+  /* A phone skyline; the opening sits near the top to leave it room */
+  form::before { height: 230px; bottom: calc(100% - 44px);
+    background: url('icons/skyline-phone.svg') center top / 100% auto no-repeat;
+    -webkit-mask: linear-gradient(transparent 0%, #000 8%, #000 72%, transparent 100%);
+    mask: linear-gradient(transparent 0%, #000 8%, #000 72%, transparent 100%); }
+  .stream:has(> .opening) { margin: 0 auto auto; padding-top: 0; }
+  header { padding: 12px 16px; }
+  header::after { width: calc(100% - 32px); }
+  .status { padding: 6px; margin-left: 4px; }
+  /* The bare mark loses its thin ring arcs when small, so it stays near full size */
+  .logo { width: 38px; height: 38px; flex: 0 0 38px; }
+  .home { font-size: 21px; gap: 10px; }
+  main { padding: 18px 16px 12px; }
+  .greeting-sub { font-size: 16px; }
+  /* The tiles become pills in two rows, a third column peeking to show there is more to swipe */
+  .food-rail { margin: 20px -16px 0; }
+  .food {
+    gap: 8px; padding: 4px 16px 12px; margin-bottom: -12px; scroll-padding-inline: 16px;
+  }
+  .food-set { gap: 8px; grid-template-rows: repeat(2, auto); grid-auto-columns: 42cqw; }
+  .food-arrow { display: none; }
+  .food-card { padding: 6px 14px 6px 6px; gap: 10px; min-height: 52px; border-radius: 999px; }
+  .food-art { width: 42px; height: 42px; flex: 0 0 42px; padding: 0; }
+  .food-name { font-size: 17px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .food-note { display: none; }
+  form { padding: 20px 16px calc(12px + env(safe-area-inset-bottom)); }
+}
+
+/* --- Short phones (iPhone SE and similar): a tighter opening --- */
+@media (max-width: 640px) and (max-height: 760px) {
+  header { padding: 8px 16px; }
+  main { padding: 10px 16px 8px; }
+  .greeting .ask { font-size: 34px; line-height: 1.05; }
+  .greeting-sub { margin-top: 8px; font-size: 15px; line-height: 1.45; }
+  .food-rail { margin-top: 14px; }
+  form { padding: 14px 16px calc(10px + env(safe-area-inset-bottom)); }
+  .notice { margin-top: 8px; }
+  form::before { background-position: center 16px; }
+}
+/* Very short screens: no room for the skyline, so the city steps back */
+@media (max-width: 640px) and (max-height: 620px) {
+  form::before { display: none; }
+  .greeting .ask { font-size: 30px; }
+}
+
+/* --- Reduced motion: colour and border still answer, nothing travels or shimmers --- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; }
+  .food-card::after { display: none; }
+  .food { scroll-behavior: auto; }
+  .food-card, form::before { transition-property: color, background-color, border-color, box-shadow, opacity; }
+  .food-card:hover, .food-card:hover .food-art, .home:hover .logo, button.small:hover, form button[type=submit]:hover { transform: none !important; }
+}

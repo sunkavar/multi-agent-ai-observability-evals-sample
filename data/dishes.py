@@ -1,0 +1,135 @@
+"""The fictional dish catalog that data/generate.py builds each restaurant's menu from.
+
+cuisine: [(name, description, price in USD at price level 2, spice level 0-3, diet tags, contains)]
+Diet tags: vegan, vegetarian, gluten-free. Contains: shellfish, nuts, dairy. A shellfish-free or nut-free kitchen
+(allergens_handled) gets no dish with shellfish or nuts; dairy-free options mean at least one dish without dairy. Each dish's photo is dishes/<cuisine>/<dish>.jpg in the photo bucket.
+"""
+
+V, VG, GF = "vegan", "vegetarian", "gluten-free"
+
+DISHES = {
+    "thai": [
+        ("Pad Thai with Shrimp", "rice noodles stir-fried with shrimp, egg, bean sprouts and tamarind, topped with crushed peanuts and lime", 16, 1, [GF], ["shellfish", "nuts"]),
+        ("Green Curry with Tofu", "coconut green curry with tofu, Thai eggplant, bamboo shoots and basil, with jasmine rice", 15, 3, [V, VG, GF], []),
+        ("Tom Yum Soup", "hot and sour lemongrass broth with shrimp, mushrooms, galangal and chili", 12, 3, [GF], ["shellfish"]),
+        ("Green Papaya Salad", "shredded green papaya with tomatoes, long beans, chili, lime and peanuts", 10, 3, [V, VG, GF], ["nuts"]),
+        ("Holy Basil Chicken", "wok-fried minced chicken with holy basil, chili and garlic, with a fried egg and rice", 15, 2, [], []),
+        ("Mango Sticky Rice", "sweet coconut sticky rice with ripe mango slices and toasted sesame", 9, 0, [V, VG, GF], []),
+    ],
+    "sichuan": [
+        ("Mapo Tofu", "silken tofu and mushrooms in a fiery chili bean sauce with Sichuan peppercorn, with rice", 15, 3, [V, VG], []),
+        ("Kung Pao Chicken", "diced chicken wok-fried with dried red chilies, peanuts, scallions and Sichuan peppercorn", 17, 2, [], ["nuts"]),
+        ("Dan Dan Noodles", "wheat noodles with spicy minced pork, chili oil, sesame paste, crushed peanuts and scallions", 13, 3, [], ["nuts"]),
+        ("Dry-Fried Green Beans", "blistered green beans with garlic, dried chili and preserved vegetables", 12, 2, [V, VG], []),
+        ("Chongqing Chili Chicken", "crispy fried chicken pieces buried in a pile of dried red chilies and Sichuan peppercorns", 18, 3, [], []),
+        ("Boiled Fish in Chili Oil", "tender white fish fillets in a bowl of red chili oil broth with peppercorns and napa cabbage", 24, 3, [], []),
+        ("Smashed Cucumber Salad", "smashed cucumbers with garlic, chili oil and black vinegar", 9, 2, [V, VG, GF], []),
+    ],
+    "mexican": [
+        ("Tacos al Pastor", "three corn tortillas with spit-roasted pork, pineapple, onion and cilantro", 14, 1, [GF], []),
+        ("Roasted Mushroom Tacos", "corn tortillas with roasted mushrooms, salsa verde, pickled red onion and cilantro", 13, 1, [V, VG, GF], []),
+        ("Chicken Mole Enchiladas", "rolled corn tortillas filled with chicken, covered in dark mole sauce and crumbled queso fresco", 18, 1, [], ["nuts", "dairy"]),
+        ("Shrimp Ceviche", "lime-cured shrimp with tomato, cucumber, avocado and serrano chili, with tostadas", 16, 2, [GF], ["shellfish"]),
+        ("Guacamole and Chips", "chunky guacamole with lime, onion and jalapeño in a stone molcajete, with tortilla chips", 11, 1, [V, VG, GF], []),
+        ("Churros", "cinnamon-sugar churros with a cup of warm chocolate sauce", 8, 0, [VG], ["dairy"]),
+    ],
+    "indian": [
+        ("Butter Chicken", "tandoori chicken in a creamy tomato and butter sauce, with basmati rice", 19, 1, [GF], ["dairy"]),
+        ("Chana Masala", "chickpeas simmered in a spiced tomato and onion gravy, garnished with cilantro", 14, 2, [V, VG, GF], []),
+        ("Lamb Vindaloo", "lamb braised in a fiery red chili and vinegar curry", 21, 3, [GF], []),
+        ("Palak Paneer", "cubes of fresh paneer cheese in a smooth spiced spinach sauce", 16, 1, [VG, GF], ["dairy"]),
+        ("Vegetable Biryani", "fragrant basmati rice layered with vegetables, saffron, fried onions and cashews", 16, 2, [V, VG, GF], ["nuts"]),
+        ("Garlic Naan", "tandoor-baked flatbread brushed with garlic butter and cilantro", 5, 0, [VG], ["dairy"]),
+    ],
+    "korean": [
+        ("Beef Bibimbap", "rice bowl with seasoned vegetables, marinated beef, a fried egg and gochujang", 17, 2, [], []),
+        ("Tofu Bibimbap", "hot stone-pot rice with seasoned vegetables, crispy tofu and gochujang", 16, 2, [V, VG], []),
+        ("Galbi", "grilled marinated beef short ribs with lettuce wraps and small side dishes", 32, 0, [], []),
+        ("Kimchi Jjigae", "bubbling kimchi stew with pork, tofu and scallions in a stone pot", 16, 3, [], []),
+        ("Korean Fried Chicken", "double-fried chicken wings glazed in sweet and spicy gochujang, with sesame seeds", 18, 2, [], []),
+        ("Japchae", "sweet potato glass noodles stir-fried with vegetables and sesame", 15, 0, [V, VG], []),
+        ("Grilled Pork Belly", "thick slices of pork belly grilled at the table, with sesame salt and lettuce wraps", 26, 0, [GF], []),
+    ],
+    "sushi": [
+        ("Omakase Nigiri Set", "the chef's selection of eight nigiri: tuna, salmon, yellowtail and seasonal fish", 48, 0, [], []),
+        ("Spicy Tuna Roll", "tuna, spicy mayo, cucumber and scallion, topped with sesame seeds", 14, 2, [], []),
+        ("Salmon Sashimi", "thick-cut slices of fresh salmon with shiso leaf and shredded daikon", 22, 0, [GF], []),
+        ("Dragon Roll", "shrimp tempura roll topped with sliced avocado, eel and eel sauce", 19, 0, [], ["shellfish"]),
+        ("Avocado Cucumber Roll", "avocado and cucumber rolled in seasoned rice and nori, with sesame", 9, 0, [V, VG, GF], []),
+        ("Miso Soup", "dashi and miso broth with tofu, wakame and scallions", 5, 0, [], []),
+    ],
+    "ramen": [
+        ("Tonkotsu Ramen", "rich pork bone broth with chashu pork, a soft-boiled egg, nori and wheat noodles", 17, 0, [], []),
+        ("Spicy Miso Ramen", "miso broth with chili paste, ground pork, corn and bean sprouts", 17, 2, [], []),
+        ("Shoyu Ramen", "clear soy sauce chicken broth with chashu, bamboo shoots and scallions", 16, 0, [], []),
+        ("Vegan Tantanmen", "sesame and soy milk broth with chili oil, tofu crumble and bok choy", 16, 2, [V, VG], []),
+        ("Rice Noodle Ramen", "chicken broth with rice noodles, chashu pork, a soft-boiled egg and scallions", 17, 0, [GF], []),
+        ("Pork Gyoza", "pan-fried pork and cabbage dumplings with a chili vinegar dip", 9, 0, [], []),
+        ("Chicken Karaage", "Japanese fried chicken with a lemon wedge and mayo", 10, 0, [], []),
+    ],
+    "vietnamese": [
+        ("Beef Pho", "slow-simmered beef broth with rice noodles, rare beef, fresh herbs and lime", 15, 0, [GF], []),
+        ("Grilled Pork Banh Mi", "crusty baguette with grilled pork, pickled carrot and daikon, cilantro and chili", 11, 1, [], []),
+        ("Lemongrass Tofu Banh Mi", "crusty baguette with lemongrass tofu, pickled carrot and daikon, cilantro and chili", 10, 1, [V, VG], []),
+        ("Fresh Spring Rolls", "rice paper rolls with shrimp, herbs and vermicelli, with peanut dipping sauce", 9, 0, [GF], ["shellfish", "nuts"]),
+        ("Bun Cha", "grilled pork patties with rice vermicelli, fresh herbs and dipping sauce", 15, 1, [GF], []),
+        ("Vegetable Pho", "star anise vegetable broth with rice noodles, tofu, mushrooms and herbs", 14, 0, [V, VG, GF], []),
+    ],
+    "steakhouse": [
+        ("Dry-Aged Ribeye", "a 16 oz dry-aged ribeye steak with roasted garlic and herb butter", 62, 0, [GF], ["dairy"]),
+        ("Filet Mignon", "an 8 oz center-cut filet mignon with red wine jus", 58, 0, [GF], []),
+        ("Wedge Salad", "iceberg lettuce wedge with blue cheese dressing, bacon, tomato and chives", 16, 0, [GF], ["dairy"]),
+        ("Lobster Mac and Cheese", "elbow pasta baked with lobster and three cheeses in a cast-iron skillet", 28, 0, [], ["shellfish", "dairy"]),
+        ("Creamed Spinach", "spinach in a nutmeg cream sauce", 12, 0, [VG, GF], ["dairy"]),
+        ("Grilled Portobello Steak", "a thick grilled portobello mushroom with chimichurri and roasted potatoes", 30, 0, [V, VG, GF], []),
+    ],
+    "italian": [
+        ("Margherita Pizza", "wood-fired pizza with tomato, fresh mozzarella and basil", 18, 0, [VG], ["dairy"]),
+        ("Spaghetti Carbonara", "spaghetti with guanciale, egg yolk, pecorino and black pepper", 22, 0, [], ["dairy"]),
+        ("Porcini Risotto", "creamy arborio rice with porcini mushrooms and parmesan", 24, 0, [VG, GF], ["dairy"]),
+        ("Penne Arrabbiata", "penne in a spicy garlic and tomato sauce with chili flakes and parsley", 17, 2, [V, VG], []),
+        ("Linguine alle Vongole", "linguine with clams, garlic, white wine and parsley", 26, 0, [], ["shellfish"]),
+        ("Tiramisu", "espresso-soaked ladyfingers layered with mascarpone and cocoa", 11, 0, [VG], ["dairy"]),
+    ],
+    "french": [
+        ("Steak Frites", "grilled hanger steak with herb butter and a pile of crispy fries", 34, 0, [GF], ["dairy"]),
+        ("French Onion Soup", "caramelized onion soup under a crouton of melted gruyère", 14, 0, [], ["dairy"]),
+        ("Coq au Vin", "chicken braised in red wine with mushrooms, pearl onions and bacon", 32, 0, [GF], []),
+        ("Ratatouille", "a Provençal stew of eggplant, zucchini, peppers and tomato with herbs", 24, 0, [V, VG, GF], []),
+        ("Moules Marinières", "mussels steamed in white wine, garlic and shallots, with crusty bread", 28, 0, [], ["shellfish", "dairy"]),
+        ("Crème Brûlée", "vanilla custard with a caramelized sugar crust in a ramekin", 12, 0, [VG, GF], ["dairy"]),
+    ],
+    "seafood": [
+        ("Oysters on the Half Shell", "six chilled oysters on crushed ice with mignonette and lemon", 22, 0, [GF], ["shellfish"]),
+        ("Lobster Roll", "chilled lobster in a buttered brioche roll with chives", 32, 0, [], ["shellfish", "dairy"]),
+        ("Grilled Salmon", "a grilled salmon fillet with lemon, capers and roasted vegetables", 28, 0, [GF], []),
+        ("Fish and Chips", "beer-battered cod with fries and tartar sauce", 22, 0, [], []),
+        ("Cioppino", "a tomato seafood stew with crab, shrimp, clams, mussels and fish", 36, 1, [], ["shellfish"]),
+        ("Seared Ahi Tuna", "sesame-crusted ahi tuna seared rare, sliced, with wasabi and greens", 30, 1, [], []),
+        ("Grilled Vegetable Plate", "charred seasonal vegetables with lemon, herbs and quinoa", 19, 0, [V, VG, GF], []),
+    ],
+    "mediterranean": [
+        ("Falafel Plate", "crispy chickpea falafel with hummus, tabbouleh, pickles and pita", 16, 0, [V, VG], []),
+        ("Chicken Shawarma", "spiced chicken shawarma with garlic sauce, pickles and warm pita", 17, 1, [], []),
+        ("Lamb Kofta", "grilled spiced lamb skewers with tzatziki and saffron rice", 22, 1, [GF], ["dairy"]),
+        ("Mezze Platter", "hummus, baba ghanoush, muhammara, olives and warm pita", 18, 1, [V, VG], ["nuts"]),
+        ("Greek Salad", "tomato, cucumber, red onion, olives and a slab of feta with oregano", 13, 0, [VG, GF], ["dairy"]),
+        ("Shakshuka", "eggs poached in a spiced tomato and pepper sauce in a skillet, with bread", 15, 2, [VG], []),
+    ],
+    "burgers": [
+        ("Classic Cheeseburger", "a smashed beef patty with American cheese, pickles, onion and special sauce", 14, 0, [], ["dairy"]),
+        ("Bacon BBQ Burger", "a beef patty with bacon, cheddar, crispy onions and barbecue sauce", 17, 0, [], ["dairy"]),
+        ("Black Bean Burger", "a black bean and quinoa patty with avocado, lettuce and tomato", 14, 0, [V, VG], []),
+        ("Spicy Chicken Sandwich", "a crispy fried chicken thigh with hot honey, slaw and pickles", 15, 2, [], []),
+        ("Truffle Fries", "shoestring fries with truffle oil, parmesan and herbs", 8, 0, [VG, GF], ["dairy"]),
+        ("Chocolate Milkshake", "a thick chocolate milkshake with whipped cream in a tall glass", 8, 0, [VG, GF], ["dairy"]),
+    ],
+    "vegan": [
+        ("Jackfruit Tacos", "corn tortillas with barbecue pulled jackfruit, slaw and lime", 14, 1, [V, VG, GF], []),
+        ("Buddha Bowl", "quinoa, roasted sweet potato, chickpeas, kale and tahini dressing", 15, 0, [V, VG, GF], []),
+        ("Plant Burger", "a plant-based patty with dairy-free cheese, lettuce, tomato and pickles", 16, 0, [V, VG], []),
+        ("Buffalo Cauliflower", "crispy cauliflower bites tossed in buffalo sauce, with celery", 12, 2, [V, VG], []),
+        ("Cashew Alfredo", "fettuccine in a creamy cashew sauce with mushrooms and spinach", 18, 0, [V, VG], ["nuts"]),
+        ("Coconut Chia Pudding", "coconut chia pudding with mango and toasted coconut flakes", 9, 0, [V, VG, GF], []),
+    ],
+}

@@ -1,0 +1,34 @@
+# Local build output (photo folders, logs) in the repository root.
+/build
+# The dish photos run-local.sh unzips from data/dish-images.zip.
+/scripts/local/dish-images/
+
+# Tooling and build output
+node_modules/
+cdk.out/
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Local environment file next to the agents' manifest
+agentcore/.env.local
+
+# The managed prompts staged into each agent's Docker build context by infra/lib/agents-stack.ts; /prompts.json is the one.
+app/*/prompts.json
+
+# Account-specific AZ lookups (repo is public)
+infra/cdk.context.json
+
+# IDE and coding-agent local files
+.omni/
+.claude/
+.cursor/
+.kiro/
+.agents/
+.env.omni
+.omni/collector.json
+.mcp.json
+
+
+.DS_Store

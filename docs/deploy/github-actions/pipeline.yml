@@ -1,0 +1,156 @@
+# build -> deploy. Copy to .github/workflows/pipeline.yml in your fork. See docs/deploy/github-actions/README.md.
+name: Pipeline
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Show the cdk diff and stop; deploy nothing
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  # Shell lint, TypeScript build, an offline cdk synth, the dish photo zip. No AWS access.
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    concurrency:
+      group: build-${{ github.event.pull_request.number || github.ref }}
+      cancel-in-progress: true
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: infra/package-lock.json
+
+      - name: Shell scripts (shellcheck)
+        run: shellcheck --severity=warning scripts/*.sh scripts/local/*.sh
+
+      - name: Infra (tsc)
+        working-directory: infra
+        run: npm ci --no-audit --no-fund && npm run -s build
+
+      # A placeholder account and AZs, so the synth needs no AWS lookups. Images aren't built at synth.
+      - name: Infra (cdk synth, offline, us-east-1)
+        working-directory: infra
+        env:
+          CDK_DEFAULT_ACCOUNT: "111111111111"
+          CDK_DEFAULT_REGION: us-east-1
+          AWS_REGION: us-east-1
+        run: |
+          echo '{"availability-zones:account=111111111111:region=us-east-1":["us-east-1a","us-east-1b","us-east-1c"]}' > cdk.context.json
+          npx cdk synth --no-lookups -q -o "$RUNNER_TEMP/cdk.out" -c localTunnel=true -c trafficGenerator=true
+
+      - name: Dish photo zip matches data/menus.json
+        run: |
+          python3 - <<'PY'
+          import json, sys, zipfile
+          names = {n for n in zipfile.ZipFile("data/dish-images.zip").namelist() if not n.endswith("/")}
+          want = {d["image"] for menu in json.load(open("data/menus.json")).values() for d in menu}
+          want |= {"thumbs/" + p for p in want}
+          missing = sorted(want - names)
+          for p in missing: print(f"::error::missing from data/dish-images.zip: {p}")
+          sys.exit(1 if missing else 0)
+          PY
+
+  # cdk bootstrap (optional), every stack, then the smoke test. Runs in the dev environment, so its reviewers gate it.
+  deploy:
+    needs: build
+    if: ${{ github.event_name != 'pull_request' }}
+    # Native ARM64: every image in the CDK app is linux/arm64.
+    runs-on: ubuntu-24.04-arm
+    environment: dev
+    timeout-minutes: 120
+    concurrency:
+      group: deploy-dev
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      id-token: write   # the OIDC token exchanged for the role's credentials
+    env:
+      VEGASEATS_ENV: dev
+      AWS_REGION: ${{ vars.AWS_REGION }}
+      AWS_DEFAULT_REGION: ${{ vars.AWS_REGION }}
+      VEGASEATS_REGION: ${{ vars.AWS_REGION }}
+    steps:
+      - name: Check the settings
+        env:
+          ROLE_ARN: ${{ vars.AWS_ROLE_ARN }}
+        run: |
+          [ -n "$ROLE_ARN" ] || { echo "::error::set the AWS_ROLE_ARN variable on the dev environment"; exit 1; }
+          [ -n "$AWS_REGION" ] || { echo "::error::set the AWS_REGION variable on the dev environment"; exit 1; }
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: infra/package-lock.json
+
+      - name: Install the deploy tools
+        run: |
+          docker buildx version
+          (cd infra && npm ci --no-audit --no-fund)
+
+      - uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
+        with:
+          role-to-assume: ${{ vars.AWS_ROLE_ARN }}
+          aws-region: ${{ vars.AWS_REGION }}
+          role-session-name: vegaseats-dev-${{ github.run_id }}
+          role-duration-seconds: 7200
+
+      # Idempotent. Set CDK_BOOTSTRAP=false once the account is bootstrapped (and AllowBootstrap=false on the role).
+      - name: CDK bootstrap
+        if: ${{ vars.CDK_BOOTSTRAP != 'false' && !inputs.dry_run }}
+        env:
+          CDK_EXECUTION_POLICY_ARN: ${{ vars.CDK_EXECUTION_POLICY_ARN }}
+        working-directory: infra
+        run: |
+          account=$(aws sts get-caller-identity --query Account --output text)
+          args=("aws://$account/$AWS_REGION")
+          [ "$AWS_REGION" = us-east-1 ] || args+=("aws://$account/us-east-1")
+          [ -n "$CDK_EXECUTION_POLICY_ARN" ] && args+=(--cloudformation-execution-policies "$CDK_EXECUTION_POLICY_ARN")
+          npx cdk bootstrap "${args[@]}"
+
+      # Options every deploy must repeat come from variables, so a run can't drop one by accident.
+      - name: Deploy the stacks
+        env:
+          AVAILABILITY_ZONES: ${{ vars.AVAILABILITY_ZONES }}
+          LOCAL_TUNNEL: ${{ vars.LOCAL_TUNNEL }}
+          TRAFFIC_GENERATOR: ${{ vars.TRAFFIC_GENERATOR }}
+          PHOTO_KEY_ROTATION: ${{ vars.PHOTO_KEY_ROTATION }}
+          AURORA_AUTO_PAUSE_MINUTES: ${{ vars.AURORA_AUTO_PAUSE_MINUTES }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        working-directory: infra
+        run: |
+          args=(--all -c "envName=$VEGASEATS_ENV")
+          [ -n "$AVAILABILITY_ZONES" ] && args+=(-c "availabilityZones=$AVAILABILITY_ZONES")
+          [ "$LOCAL_TUNNEL" = true ] && args+=(-c localTunnel=true)
+          [ "$TRAFFIC_GENERATOR" = true ] && args+=(-c trafficGenerator=true)
+          [ -n "$PHOTO_KEY_ROTATION" ] && args+=(-c "photoKeyRotation=$PHOTO_KEY_ROTATION")
+          [ -n "$AURORA_AUTO_PAUSE_MINUTES" ] && args+=(-c "auroraAutoPauseMinutes=$AURORA_AUTO_PAUSE_MINUTES")
+          if [ "$DRY_RUN" = true ]; then
+            npx cdk diff "${args[@]}"
+          else
+            npx cdk deploy "${args[@]}" --require-approval never --progress events
+          fi
+
+      - name: Smoke test
+        if: ${{ !inputs.dry_run }}
+        run: |
+          url=$(aws ssm get-parameter --name "/vegaseats/$VEGASEATS_ENV/chat-url" --query Parameter.Value --output text)
+          scripts/smoke.sh "$url"

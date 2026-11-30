@@ -1,0 +1,9472 @@
+[
+  {
+    "place_id": "vx_907b516b",
+    "name": "Desert Prime Grill",
+    "cuisine": [
+      "steakhouse"
+    ],
+    "neighborhood": "South Strip",
+    "lat": 36.098158,
+    "lng": -115.175069,
+    "price_level": 4,
+    "avg_check_usd": 157,
+    "spice_level": 0,
+    "rating": 4.6,
+    "diet_tags": [
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "shellfish-free"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_8f9f903d",
+    "name": "Desert Bistro",
+    "cuisine": [
+      "french"
+    ],
+    "neighborhood": "Center Strip",
+    "lat": 36.115223,
+    "lng": -115.178331,
+    "price_level": 4,
+    "avg_check_usd": 133,
+    "spice_level": 0,
+    "rating": 3.8,
+    "diet_tags": [],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_7c39a076",
+    "name": "Sunset Kitchen",
+    "cuisine": [
+      "mediterranean"
+    ],
+    "neighborhood": "Chinatown",
+    "lat": 36.126695,
+    "lng": -115.194594,
+    "price_level": 3,
+    "avg_check_usd": 50,
+    "spice_level": 1,
+    "rating": 3.6,
+    "diet_tags": [
+      "vegetarian-options",
+      "gluten-free-options",
+      "halal"
+    ],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "wed": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "thu": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_ad82dec0",
+    "name": "Paradise Road Fish House",
+    "cuisine": [
+      "seafood",
+      "korean"
+    ],
+    "neighborhood": "Center Strip",
+    "lat": 36.111852,
+    "lng": -115.16722,
+    "price_level": 3,
+    "avg_check_usd": 73,
+    "spice_level": 0,
+    "rating": 4.5,
+    "diet_tags": [
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_39111601",
+    "name": "Mojave Burger Joint",
+    "cuisine": [
+      "burgers"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.174548,
+    "lng": -115.147675,
+    "price_level": 2,
+    "avg_check_usd": 37,
+    "spice_level": 0,
+    "rating": 4.5,
+    "diet_tags": [],
+    "allergens_handled": [
+      "nut-free-kitchen",
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_c37df1a4",
+    "name": "Neon Banh Mi Shop",
+    "cuisine": [
+      "vietnamese"
+    ],
+    "neighborhood": "Center Strip",
+    "lat": 36.115546,
+    "lng": -115.168268,
+    "price_level": 2,
+    "avg_check_usd": 33,
+    "spice_level": 1,
+    "rating": 4.6,
+    "diet_tags": [
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "nut-free-kitchen",
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_a4f926f9",
+    "name": "Ace Thai Kitchen",
+    "cuisine": [
+      "thai",
+      "ramen"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.172169,
+    "lng": -115.140032,
+    "price_level": 3,
+    "avg_check_usd": 65,
+    "spice_level": 3,
+    "rating": 4.6,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "tue": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "wed": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "thu": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "fri": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sat": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sun": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_cda58383",
+    "name": "Sunset Burger Bar",
+    "cuisine": [
+      "burgers"
+    ],
+    "neighborhood": "Arts District",
+    "lat": 36.159017,
+    "lng": -115.153171,
+    "price_level": 1,
+    "avg_check_usd": 12,
+    "spice_level": 0,
+    "rating": 3.8,
+    "diet_tags": [
+      "vegetarian-options"
+    ],
+    "allergens_handled": [
+      "shellfish-free"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_c0eedab4",
+    "name": "Desert Ramen Shop",
+    "cuisine": [
+      "ramen",
+      "italian"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.168775,
+    "lng": -115.147902,
+    "price_level": 1,
+    "avg_check_usd": 12,
+    "spice_level": 1,
+    "rating": 4.3,
+    "diet_tags": [],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "tue": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "wed": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "thu": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_9f99422f",
+    "name": "Neon Ramen Shop",
+    "cuisine": [
+      "ramen"
+    ],
+    "neighborhood": "South Strip",
+    "lat": 36.103044,
+    "lng": -115.170087,
+    "price_level": 1,
+    "avg_check_usd": 19,
+    "spice_level": 1,
+    "rating": 4.6,
+    "diet_tags": [],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_277cfaef",
+    "name": "Ace Brasserie",
+    "cuisine": [
+      "french"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.171324,
+    "lng": -115.145823,
+    "price_level": 4,
+    "avg_check_usd": 114,
+    "spice_level": 0,
+    "rating": 3.8,
+    "diet_tags": [],
+    "allergens_handled": [
+      "shellfish-free"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_cdacd4dd",
+    "name": "Golden Hour Pizzeria",
+    "cuisine": [
+      "italian",
+      "seafood"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.173089,
+    "lng": -115.142634,
+    "price_level": 2,
+    "avg_check_usd": 26,
+    "spice_level": 0,
+    "rating": 3.7,
+    "diet_tags": [
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "shellfish-free"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_d1422bae",
+    "name": "Lucky Noodle House",
+    "cuisine": [
+      "thai"
+    ],
+    "neighborhood": "Center Strip",
+    "lat": 36.115066,
+    "lng": -115.171825,
+    "price_level": 2,
+    "avg_check_usd": 33,
+    "spice_level": 3,
+    "rating": 4.6,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options"
+    ],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_12220308",
+    "name": "Neon Taqueria",
+    "cuisine": [
+      "mexican"
+    ],
+    "neighborhood": "South Strip",
+    "lat": 36.102246,
+    "lng": -115.174269,
+    "price_level": 1,
+    "avg_check_usd": 19,
+    "spice_level": 2,
+    "rating": 4.4,
+    "diet_tags": [
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_4bccf2fd",
+    "name": "Midnight Thai Street Food",
+    "cuisine": [
+      "thai"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.172152,
+    "lng": -115.148985,
+    "price_level": 2,
+    "avg_check_usd": 24,
+    "spice_level": 3,
+    "rating": 3.9,
+    "diet_tags": [
+      "vegan-options"
+    ],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sun": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_2ac1064c",
+    "name": "Starlight Seafood Shack",
+    "cuisine": [
+      "seafood"
+    ],
+    "neighborhood": "Arts District",
+    "lat": 36.15687,
+    "lng": -115.149887,
+    "price_level": 2,
+    "avg_check_usd": 40,
+    "spice_level": 0,
+    "rating": 4.3,
+    "diet_tags": [
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sun": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_dbe8ef89",
+    "name": "High Roller Tandoor",
+    "cuisine": [
+      "indian"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.167181,
+    "lng": -115.147199,
+    "price_level": 3,
+    "avg_check_usd": 57,
+    "spice_level": 3,
+    "rating": 4.0,
+    "diet_tags": [
+      "vegetarian-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_0f794665",
+    "name": "Neon Pho House",
+    "cuisine": [
+      "vietnamese"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.167649,
+    "lng": -115.143324,
+    "price_level": 1,
+    "avg_check_usd": 19,
+    "spice_level": 1,
+    "rating": 3.6,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_c4bc6c48",
+    "name": "Starlight Brasserie",
+    "cuisine": [
+      "french"
+    ],
+    "neighborhood": "Center Strip",
+    "lat": 36.110875,
+    "lng": -115.169779,
+    "price_level": 4,
+    "avg_check_usd": 96,
+    "spice_level": 0,
+    "rating": 3.9,
+    "diet_tags": [
+      "gluten-free-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_e44c5956",
+    "name": "Twin Palms Bistro",
+    "cuisine": [
+      "french"
+    ],
+    "neighborhood": "Chinatown",
+    "lat": 36.123766,
+    "lng": -115.204813,
+    "price_level": 3,
+    "avg_check_usd": 48,
+    "spice_level": 0,
+    "rating": 4.4,
+    "diet_tags": [
+      "vegetarian-options"
+    ],
+    "allergens_handled": [
+      "nut-free-kitchen",
+      "shellfish-free"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_8e757caf",
+    "name": "Boulevard Mezcaleria",
+    "cuisine": [
+      "mexican"
+    ],
+    "neighborhood": "Arts District",
+    "lat": 36.16103,
+    "lng": -115.152324,
+    "price_level": 2,
+    "avg_check_usd": 27,
+    "spice_level": 2,
+    "rating": 3.8,
+    "diet_tags": [
+      "vegan-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sun": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_04ec9e3f",
+    "name": "High Roller Bistro",
+    "cuisine": [
+      "french"
+    ],
+    "neighborhood": "Arts District",
+    "lat": 36.161112,
+    "lng": -115.156271,
+    "price_level": 4,
+    "avg_check_usd": 124,
+    "spice_level": 0,
+    "rating": 4.1,
+    "diet_tags": [
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "nut-free-kitchen"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_01de6616",
+    "name": "High Roller Thai Kitchen",
+    "cuisine": [
+      "thai"
+    ],
+    "neighborhood": "South Strip",
+    "lat": 36.097088,
+    "lng": -115.173071,
+    "price_level": 2,
+    "avg_check_usd": 23,
+    "spice_level": 3,
+    "rating": 4.8,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "shellfish-free",
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "tue": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "wed": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "thu": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "fri": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sat": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sun": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_089c31be",
+    "name": "Jackpot Thai Street Food",
+    "cuisine": [
+      "thai"
+    ],
+    "neighborhood": "Arts District",
+    "lat": 36.156358,
+    "lng": -115.15639,
+    "price_level": 3,
+    "avg_check_usd": 73,
+    "spice_level": 3,
+    "rating": 4.5,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "shellfish-free",
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_fdaecc44",
+    "name": "Lucky Kitchen",
+    "cuisine": [
+      "mediterranean"
+    ],
+    "neighborhood": "North Strip",
+    "lat": 36.129705,
+    "lng": -115.163515,
+    "price_level": 1,
+    "avg_check_usd": 15,
+    "spice_level": 1,
+    "rating": 4.0,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sun": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_629f789c",
+    "name": "Sunset Oyster Bar",
+    "cuisine": [
+      "seafood",
+      "steakhouse"
+    ],
+    "neighborhood": "Chinatown",
+    "lat": 36.126432,
+    "lng": -115.197862,
+    "price_level": 2,
+    "avg_check_usd": 38,
+    "spice_level": 0,
+    "rating": 4.2,
+    "diet_tags": [
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "wed": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "thu": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_e3cc8d1b",
+    "name": "Golden Hour Bistro",
+    "cuisine": [
+      "french",
+      "burgers"
+    ],
+    "neighborhood": "Chinatown",
+    "lat": 36.130944,
+    "lng": -115.195569,
+    "price_level": 3,
+    "avg_check_usd": 53,
+    "spice_level": 0,
+    "rating": 4.5,
+    "diet_tags": [],
+    "allergens_handled": [
+      "nut-free-kitchen",
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_fc9f61d4",
+    "name": "Twin Palms Steakhouse",
+    "cuisine": [
+      "steakhouse"
+    ],
+    "neighborhood": "Chinatown",
+    "lat": 36.126996,
+    "lng": -115.197541,
+    "price_level": 4,
+    "avg_check_usd": 142,
+    "spice_level": 0,
+    "rating": 3.8,
+    "diet_tags": [
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_ac581acc",
+    "name": "Mirage Lane Burger Bar",
+    "cuisine": [
+      "burgers"
+    ],
+    "neighborhood": "Center Strip",
+    "lat": 36.114395,
+    "lng": -115.170288,
+    "price_level": 1,
+    "avg_check_usd": 14,
+    "spice_level": 0,
+    "rating": 4.9,
+    "diet_tags": [
+      "vegan-options"
+    ],
+    "allergens_handled": [
+      "nut-free-kitchen",
+      "shellfish-free"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_8d155cb6",
+    "name": "Silver Pizzeria",
+    "cuisine": [
+      "italian"
+    ],
+    "neighborhood": "South Strip",
+    "lat": 36.102115,
+    "lng": -115.16971,
+    "price_level": 4,
+    "avg_check_usd": 83,
+    "spice_level": 0,
+    "rating": 4.7,
+    "diet_tags": [
+      "vegan-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_cda7b277",
+    "name": "Desert Cantina",
+    "cuisine": [
+      "mexican"
+    ],
+    "neighborhood": "Center Strip",
+    "lat": 36.116543,
+    "lng": -115.176729,
+    "price_level": 3,
+    "avg_check_usd": 65,
+    "spice_level": 2,
+    "rating": 3.7,
+    "diet_tags": [
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sun": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_4d237b1a",
+    "name": "Lucky Curry House",
+    "cuisine": [
+      "indian"
+    ],
+    "neighborhood": "South Strip",
+    "lat": 36.099048,
+    "lng": -115.173407,
+    "price_level": 1,
+    "avg_check_usd": 18,
+    "spice_level": 3,
+    "rating": 4.5,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_95a0252d",
+    "name": "Lucky Sichuan House",
+    "cuisine": [
+      "sichuan"
+    ],
+    "neighborhood": "Center Strip",
+    "lat": 36.111827,
+    "lng": -115.178091,
+    "price_level": 2,
+    "avg_check_usd": 20,
+    "spice_level": 3,
+    "rating": 4.8,
+    "diet_tags": [
+      "vegetarian-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_90990b89",
+    "name": "Sunset Ramen Shop",
+    "cuisine": [
+      "ramen",
+      "vietnamese"
+    ],
+    "neighborhood": "Center Strip",
+    "lat": 36.112134,
+    "lng": -115.167578,
+    "price_level": 2,
+    "avg_check_usd": 24,
+    "spice_level": 1,
+    "rating": 3.7,
+    "diet_tags": [
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "nut-free-kitchen"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_84350407",
+    "name": "Mirage Lane Curry House",
+    "cuisine": [
+      "indian"
+    ],
+    "neighborhood": "North Strip",
+    "lat": 36.134646,
+    "lng": -115.16366,
+    "price_level": 1,
+    "avg_check_usd": 14,
+    "spice_level": 3,
+    "rating": 4.4,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "tue": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "wed": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "thu": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_b1d279be",
+    "name": "Lucky Trattoria",
+    "cuisine": [
+      "italian"
+    ],
+    "neighborhood": "Arts District",
+    "lat": 36.160082,
+    "lng": -115.156424,
+    "price_level": 3,
+    "avg_check_usd": 61,
+    "spice_level": 0,
+    "rating": 4.5,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "nut-free-kitchen"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "tue": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "wed": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "thu": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "fri": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sat": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sun": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_9789b4b2",
+    "name": "Desert Hand Roll Bar",
+    "cuisine": [
+      "sushi"
+    ],
+    "neighborhood": "Chinatown",
+    "lat": 36.128657,
+    "lng": -115.198272,
+    "price_level": 4,
+    "avg_check_usd": 80,
+    "spice_level": 0,
+    "rating": 4.6,
+    "diet_tags": [
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "nut-free-kitchen"
+    ],
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sun": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_722c7945",
+    "name": "Copper Mezcaleria",
+    "cuisine": [
+      "mexican"
+    ],
+    "neighborhood": "Chinatown",
+    "lat": 36.125979,
+    "lng": -115.194635,
+    "price_level": 2,
+    "avg_check_usd": 23,
+    "spice_level": 2,
+    "rating": 4.9,
+    "diet_tags": [
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "tue": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "wed": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "thu": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "fri": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sat": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sun": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_92465086",
+    "name": "Ace Masala Kitchen",
+    "cuisine": [
+      "indian"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.173346,
+    "lng": -115.146832,
+    "price_level": 2,
+    "avg_check_usd": 40,
+    "spice_level": 3,
+    "rating": 4.1,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options",
+      "halal"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_cd833802",
+    "name": "Neon Soju Bar",
+    "cuisine": [
+      "korean"
+    ],
+    "neighborhood": "South Strip",
+    "lat": 36.094508,
+    "lng": -115.177903,
+    "price_level": 3,
+    "avg_check_usd": 51,
+    "spice_level": 2,
+    "rating": 3.8,
+    "diet_tags": [
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "tue": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "wed": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "thu": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "fri": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sat": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sun": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_8a987da6",
+    "name": "Neon Oyster Bar",
+    "cuisine": [
+      "seafood"
+    ],
+    "neighborhood": "Center Strip",
+    "lat": 36.112588,
+    "lng": -115.168489,
+    "price_level": 3,
+    "avg_check_usd": 55,
+    "spice_level": 0,
+    "rating": 3.7,
+    "diet_tags": [],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_6e1a527c",
+    "name": "Canyon Green Table",
+    "cuisine": [
+      "vegan"
+    ],
+    "neighborhood": "South Strip",
+    "lat": 36.093378,
+    "lng": -115.171621,
+    "price_level": 1,
+    "avg_check_usd": 13,
+    "spice_level": 1,
+    "rating": 3.7,
+    "diet_tags": [
+      "vegan",
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "nut-free-kitchen",
+      "shellfish-free",
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "tue": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "wed": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "thu": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "fri": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sat": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sun": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_bafe25b9",
+    "name": "Ace Chili Pepper Bistro",
+    "cuisine": [
+      "sichuan",
+      "mediterranean"
+    ],
+    "neighborhood": "Arts District",
+    "lat": 36.16015,
+    "lng": -115.155317,
+    "price_level": 2,
+    "avg_check_usd": 26,
+    "spice_level": 3,
+    "rating": 4.0,
+    "diet_tags": [
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "shellfish-free",
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sun": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_a24291f1",
+    "name": "Silver Pho House",
+    "cuisine": [
+      "vietnamese"
+    ],
+    "neighborhood": "Center Strip",
+    "lat": 36.111888,
+    "lng": -115.167886,
+    "price_level": 2,
+    "avg_check_usd": 29,
+    "spice_level": 1,
+    "rating": 4.9,
+    "diet_tags": [
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "nut-free-kitchen",
+      "shellfish-free"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_b8a96610",
+    "name": "Starlight Osteria",
+    "cuisine": [
+      "italian"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.167316,
+    "lng": -115.140134,
+    "price_level": 3,
+    "avg_check_usd": 57,
+    "spice_level": 0,
+    "rating": 4.0,
+    "diet_tags": [
+      "vegan-options"
+    ],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sun": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_8890e7e5",
+    "name": "Boulevard Omakase",
+    "cuisine": [
+      "sushi"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.169166,
+    "lng": -115.143803,
+    "price_level": 2,
+    "avg_check_usd": 28,
+    "spice_level": 0,
+    "rating": 4.3,
+    "diet_tags": [
+      "gluten-free-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_9fbb5635",
+    "name": "Canyon Hot Pot",
+    "cuisine": [
+      "sichuan",
+      "mexican"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.165778,
+    "lng": -115.140343,
+    "price_level": 2,
+    "avg_check_usd": 29,
+    "spice_level": 3,
+    "rating": 4.8,
+    "diet_tags": [],
+    "allergens_handled": [
+      "shellfish-free"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "tue": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "wed": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "thu": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "fri": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sat": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sun": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_01718b77",
+    "name": "Silver Tandoor",
+    "cuisine": [
+      "indian"
+    ],
+    "neighborhood": "Arts District",
+    "lat": 36.157173,
+    "lng": -115.154351,
+    "price_level": 1,
+    "avg_check_usd": 18,
+    "spice_level": 3,
+    "rating": 4.8,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options",
+      "gluten-free-options",
+      "halal"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_e5b32be0",
+    "name": "Lucky Prime Grill",
+    "cuisine": [
+      "steakhouse",
+      "mexican"
+    ],
+    "neighborhood": "Center Strip",
+    "lat": 36.109109,
+    "lng": -115.167384,
+    "price_level": 3,
+    "avg_check_usd": 78,
+    "spice_level": 0,
+    "rating": 4.6,
+    "diet_tags": [
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "shellfish-free"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_4a01c520",
+    "name": "Golden Hour Burger Bar",
+    "cuisine": [
+      "burgers"
+    ],
+    "neighborhood": "Arts District",
+    "lat": 36.162308,
+    "lng": -115.150787,
+    "price_level": 1,
+    "avg_check_usd": 18,
+    "spice_level": 0,
+    "rating": 3.9,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options"
+    ],
+    "allergens_handled": [
+      "shellfish-free"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_36febe60",
+    "name": "Copper Ramen Bar",
+    "cuisine": [
+      "ramen"
+    ],
+    "neighborhood": "North Strip",
+    "lat": 36.134172,
+    "lng": -115.170917,
+    "price_level": 2,
+    "avg_check_usd": 30,
+    "spice_level": 1,
+    "rating": 4.3,
+    "diet_tags": [
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_c8524514",
+    "name": "Lucky Pho House",
+    "cuisine": [
+      "vietnamese"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.173402,
+    "lng": -115.139494,
+    "price_level": 1,
+    "avg_check_usd": 15,
+    "spice_level": 1,
+    "rating": 4.2,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "wed": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "thu": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_cd5b4193",
+    "name": "Copper Burger Joint",
+    "cuisine": [
+      "burgers"
+    ],
+    "neighborhood": "South Strip",
+    "lat": 36.099207,
+    "lng": -115.171028,
+    "price_level": 1,
+    "avg_check_usd": 19,
+    "spice_level": 0,
+    "rating": 4.4,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "tue": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "wed": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "thu": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_a0e7e002",
+    "name": "High Roller Hot Pot",
+    "cuisine": [
+      "sichuan"
+    ],
+    "neighborhood": "North Strip",
+    "lat": 36.133471,
+    "lng": -115.162609,
+    "price_level": 2,
+    "avg_check_usd": 40,
+    "spice_level": 3,
+    "rating": 4.0,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "tue": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "wed": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "thu": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "fri": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sat": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sun": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_72b029ab",
+    "name": "High Roller Fish House",
+    "cuisine": [
+      "seafood",
+      "mediterranean"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.173888,
+    "lng": -115.146203,
+    "price_level": 3,
+    "avg_check_usd": 50,
+    "spice_level": 0,
+    "rating": 3.8,
+    "diet_tags": [
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_66c63ad9",
+    "name": "Copper Curry House",
+    "cuisine": [
+      "indian"
+    ],
+    "neighborhood": "Center Strip",
+    "lat": 36.116278,
+    "lng": -115.168168,
+    "price_level": 3,
+    "avg_check_usd": 52,
+    "spice_level": 3,
+    "rating": 4.8,
+    "diet_tags": [
+      "vegetarian-options",
+      "gluten-free-options",
+      "halal"
+    ],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "tue": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "wed": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "thu": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "fri": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sat": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sun": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_a63532fa",
+    "name": "Mojave Mezze Bar",
+    "cuisine": [
+      "mediterranean"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.171487,
+    "lng": -115.139339,
+    "price_level": 2,
+    "avg_check_usd": 33,
+    "spice_level": 1,
+    "rating": 4.4,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_bfd589cb",
+    "name": "Paradise Road Osteria",
+    "cuisine": [
+      "italian"
+    ],
+    "neighborhood": "South Strip",
+    "lat": 36.096939,
+    "lng": -115.172334,
+    "price_level": 4,
+    "avg_check_usd": 151,
+    "spice_level": 0,
+    "rating": 3.8,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "tue": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "wed": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "thu": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_0ab9d541",
+    "name": "Golden Hour Mezze Bar",
+    "cuisine": [
+      "mediterranean"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.172695,
+    "lng": -115.143623,
+    "price_level": 2,
+    "avg_check_usd": 27,
+    "spice_level": 1,
+    "rating": 3.7,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options",
+      "gluten-free-options",
+      "halal"
+    ],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_aa518a98",
+    "name": "Starlight Hot Pot",
+    "cuisine": [
+      "sichuan"
+    ],
+    "neighborhood": "Chinatown",
+    "lat": 36.128651,
+    "lng": -115.198792,
+    "price_level": 2,
+    "avg_check_usd": 24,
+    "spice_level": 3,
+    "rating": 3.9,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options"
+    ],
+    "allergens_handled": [
+      "shellfish-free",
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "tue": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "wed": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "thu": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_a6d76696",
+    "name": "Ace Bistro",
+    "cuisine": [
+      "french"
+    ],
+    "neighborhood": "Chinatown",
+    "lat": 36.122596,
+    "lng": -115.197999,
+    "price_level": 3,
+    "avg_check_usd": 46,
+    "spice_level": 0,
+    "rating": 4.7,
+    "diet_tags": [],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_213e125f",
+    "name": "Canyon Pho House",
+    "cuisine": [
+      "vietnamese"
+    ],
+    "neighborhood": "North Strip",
+    "lat": 36.130892,
+    "lng": -115.171865,
+    "price_level": 2,
+    "avg_check_usd": 22,
+    "spice_level": 1,
+    "rating": 4.2,
+    "diet_tags": [
+      "vegetarian-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_c8e1c0b3",
+    "name": "Midnight Cantina",
+    "cuisine": [
+      "mexican"
+    ],
+    "neighborhood": "South Strip",
+    "lat": 36.102446,
+    "lng": -115.173656,
+    "price_level": 3,
+    "avg_check_usd": 62,
+    "spice_level": 2,
+    "rating": 4.7,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options"
+    ],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "tue": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "wed": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "thu": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_6dcbf50e",
+    "name": "Starlight Chili Pepper Bistro",
+    "cuisine": [
+      "sichuan"
+    ],
+    "neighborhood": "North Strip",
+    "lat": 36.133942,
+    "lng": -115.170686,
+    "price_level": 2,
+    "avg_check_usd": 38,
+    "spice_level": 3,
+    "rating": 4.3,
+    "diet_tags": [
+      "vegan-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "shellfish-free"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "tue": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "wed": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "thu": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "fri": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sat": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sun": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_6e676256",
+    "name": "Copper Thai Kitchen",
+    "cuisine": [
+      "thai"
+    ],
+    "neighborhood": "North Strip",
+    "lat": 36.124377,
+    "lng": -115.171723,
+    "price_level": 3,
+    "avg_check_usd": 76,
+    "spice_level": 3,
+    "rating": 3.7,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_fd4032f6",
+    "name": "Boulevard Burger Bar",
+    "cuisine": [
+      "burgers"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.171792,
+    "lng": -115.143331,
+    "price_level": 2,
+    "avg_check_usd": 35,
+    "spice_level": 0,
+    "rating": 4.5,
+    "diet_tags": [
+      "vegetarian-options"
+    ],
+    "allergens_handled": [
+      "shellfish-free"
+    ],
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "wed": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "thu": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_856a3844",
+    "name": "Velvet Korean BBQ",
+    "cuisine": [
+      "korean",
+      "italian"
+    ],
+    "neighborhood": "Center Strip",
+    "lat": 36.113474,
+    "lng": -115.175289,
+    "price_level": 3,
+    "avg_check_usd": 80,
+    "spice_level": 2,
+    "rating": 3.8,
+    "diet_tags": [
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "nut-free-kitchen",
+      "shellfish-free",
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sun": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_4517ab62",
+    "name": "Mirage Lane Cantina",
+    "cuisine": [
+      "mexican"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.169237,
+    "lng": -115.140689,
+    "price_level": 1,
+    "avg_check_usd": 12,
+    "spice_level": 2,
+    "rating": 4.1,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "tue": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "wed": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "thu": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "fri": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sat": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sun": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_5e61ea94",
+    "name": "Golden Hour Pho House",
+    "cuisine": [
+      "vietnamese"
+    ],
+    "neighborhood": "North Strip",
+    "lat": 36.125337,
+    "lng": -115.171707,
+    "price_level": 1,
+    "avg_check_usd": 15,
+    "spice_level": 1,
+    "rating": 3.7,
+    "diet_tags": [
+      "vegan-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "nut-free-kitchen",
+      "shellfish-free"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "tue": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "wed": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "thu": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "fri": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sat": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sun": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_791e123f",
+    "name": "Neon Thai Street Food",
+    "cuisine": [
+      "thai",
+      "korean"
+    ],
+    "neighborhood": "North Strip",
+    "lat": 36.127011,
+    "lng": -115.164585,
+    "price_level": 1,
+    "avg_check_usd": 20,
+    "spice_level": 3,
+    "rating": 4.0,
+    "diet_tags": [
+      "vegetarian-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "tue": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "wed": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "thu": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "fri": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sat": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sun": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_3ccbe190",
+    "name": "Mirage Lane Tandoor",
+    "cuisine": [
+      "indian"
+    ],
+    "neighborhood": "South Strip",
+    "lat": 36.102575,
+    "lng": -115.174026,
+    "price_level": 2,
+    "avg_check_usd": 22,
+    "spice_level": 3,
+    "rating": 3.7,
+    "diet_tags": [
+      "vegetarian-options",
+      "gluten-free-options",
+      "halal"
+    ],
+    "allergens_handled": [
+      "nut-free-kitchen",
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_281657b5",
+    "name": "Silver Ramen Shop",
+    "cuisine": [
+      "ramen"
+    ],
+    "neighborhood": "Chinatown",
+    "lat": 36.120772,
+    "lng": -115.193567,
+    "price_level": 2,
+    "avg_check_usd": 36,
+    "spice_level": 1,
+    "rating": 4.2,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options"
+    ],
+    "allergens_handled": [
+      "shellfish-free",
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "tue": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "wed": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "thu": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_aa19d11a",
+    "name": "Lucky Fish House",
+    "cuisine": [
+      "seafood"
+    ],
+    "neighborhood": "South Strip",
+    "lat": 36.094829,
+    "lng": -115.170544,
+    "price_level": 4,
+    "avg_check_usd": 87,
+    "spice_level": 0,
+    "rating": 3.8,
+    "diet_tags": [],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "tue": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "wed": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "thu": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "fri": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sat": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sun": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_54c6605f",
+    "name": "Mojave Mezcaleria",
+    "cuisine": [
+      "mexican"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.173333,
+    "lng": -115.142611,
+    "price_level": 1,
+    "avg_check_usd": 20,
+    "spice_level": 2,
+    "rating": 4.1,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_fd476031",
+    "name": "Red Rock Hot Pot",
+    "cuisine": [
+      "sichuan"
+    ],
+    "neighborhood": "Chinatown",
+    "lat": 36.125189,
+    "lng": -115.203538,
+    "price_level": 3,
+    "avg_check_usd": 68,
+    "spice_level": 3,
+    "rating": 4.0,
+    "diet_tags": [
+      "vegan-options"
+    ],
+    "allergens_handled": [
+      "shellfish-free"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "tue": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "wed": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "thu": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_ac7e7cfd",
+    "name": "Desert Burger Bar",
+    "cuisine": [
+      "burgers",
+      "steakhouse"
+    ],
+    "neighborhood": "North Strip",
+    "lat": 36.124643,
+    "lng": -115.160838,
+    "price_level": 2,
+    "avg_check_usd": 29,
+    "spice_level": 0,
+    "rating": 4.7,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_95901262",
+    "name": "Golden Hour Omakase",
+    "cuisine": [
+      "sushi",
+      "burgers"
+    ],
+    "neighborhood": "South Strip",
+    "lat": 36.098678,
+    "lng": -115.173582,
+    "price_level": 3,
+    "avg_check_usd": 51,
+    "spice_level": 0,
+    "rating": 4.8,
+    "diet_tags": [],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "tue": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "wed": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "thu": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_e1a354b5",
+    "name": "Lucky Omakase",
+    "cuisine": [
+      "sushi"
+    ],
+    "neighborhood": "South Strip",
+    "lat": 36.096839,
+    "lng": -115.170138,
+    "price_level": 4,
+    "avg_check_usd": 159,
+    "spice_level": 0,
+    "rating": 3.9,
+    "diet_tags": [],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "tue": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "wed": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "thu": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_1d614415",
+    "name": "Velvet Osteria",
+    "cuisine": [
+      "italian"
+    ],
+    "neighborhood": "South Strip",
+    "lat": 36.096399,
+    "lng": -115.174934,
+    "price_level": 3,
+    "avg_check_usd": 62,
+    "spice_level": 0,
+    "rating": 3.7,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "tue": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "wed": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "thu": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "fri": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sat": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sun": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_3f89aad4",
+    "name": "Midnight Trattoria",
+    "cuisine": [
+      "italian"
+    ],
+    "neighborhood": "North Strip",
+    "lat": 36.12863,
+    "lng": -115.167062,
+    "price_level": 2,
+    "avg_check_usd": 27,
+    "spice_level": 0,
+    "rating": 4.8,
+    "diet_tags": [
+      "vegan-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "tue": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "wed": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "thu": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_cf64b0c3",
+    "name": "Canyon Pizzeria",
+    "cuisine": [
+      "italian"
+    ],
+    "neighborhood": "North Strip",
+    "lat": 36.131031,
+    "lng": -115.168026,
+    "price_level": 3,
+    "avg_check_usd": 53,
+    "spice_level": 0,
+    "rating": 3.7,
+    "diet_tags": [
+      "vegan-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_aeaa9762",
+    "name": "High Roller Pizzeria",
+    "cuisine": [
+      "italian"
+    ],
+    "neighborhood": "Center Strip",
+    "lat": 36.110015,
+    "lng": -115.173309,
+    "price_level": 4,
+    "avg_check_usd": 200,
+    "spice_level": 0,
+    "rating": 4.8,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "nut-free-kitchen"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sun": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_2b884898",
+    "name": "Mirage Lane Pizzeria",
+    "cuisine": [
+      "italian"
+    ],
+    "neighborhood": "Arts District",
+    "lat": 36.158311,
+    "lng": -115.155486,
+    "price_level": 4,
+    "avg_check_usd": 148,
+    "spice_level": 0,
+    "rating": 4.2,
+    "diet_tags": [
+      "vegan-options"
+    ],
+    "allergens_handled": [
+      "shellfish-free",
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "tue": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "wed": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "thu": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "fri": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sat": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sun": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_409c0b0e",
+    "name": "Mojave Sichuan House",
+    "cuisine": [
+      "sichuan"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.172083,
+    "lng": -115.148879,
+    "price_level": 2,
+    "avg_check_usd": 26,
+    "spice_level": 3,
+    "rating": 4.4,
+    "diet_tags": [],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_7bdd095d",
+    "name": "Canyon Chophouse",
+    "cuisine": [
+      "steakhouse"
+    ],
+    "neighborhood": "Chinatown",
+    "lat": 36.129102,
+    "lng": -115.202653,
+    "price_level": 3,
+    "avg_check_usd": 68,
+    "spice_level": 0,
+    "rating": 4.5,
+    "diet_tags": [],
+    "allergens_handled": [
+      "shellfish-free",
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_e551502e",
+    "name": "High Roller Pho House",
+    "cuisine": [
+      "vietnamese"
+    ],
+    "neighborhood": "North Strip",
+    "lat": 36.130374,
+    "lng": -115.164255,
+    "price_level": 2,
+    "avg_check_usd": 20,
+    "spice_level": 1,
+    "rating": 4.5,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "tue": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "wed": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "thu": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "fri": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sat": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sun": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_a7bbd058",
+    "name": "Mirage Lane Ramen Bar",
+    "cuisine": [
+      "ramen"
+    ],
+    "neighborhood": "South Strip",
+    "lat": 36.100786,
+    "lng": -115.175558,
+    "price_level": 2,
+    "avg_check_usd": 37,
+    "spice_level": 1,
+    "rating": 4.6,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "wed": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "thu": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_d5a9a1b6",
+    "name": "Mirage Lane Prime Grill",
+    "cuisine": [
+      "steakhouse"
+    ],
+    "neighborhood": "South Strip",
+    "lat": 36.093488,
+    "lng": -115.17072,
+    "price_level": 4,
+    "avg_check_usd": 83,
+    "spice_level": 0,
+    "rating": 4.2,
+    "diet_tags": [],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_369b72de",
+    "name": "Twin Palms Mezcaleria",
+    "cuisine": [
+      "mexican"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.174054,
+    "lng": -115.142424,
+    "price_level": 2,
+    "avg_check_usd": 37,
+    "spice_level": 2,
+    "rating": 4.3,
+    "diet_tags": [],
+    "allergens_handled": [
+      "shellfish-free",
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "tue": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "wed": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "thu": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "fri": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sat": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sun": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_7d553ece",
+    "name": "Starlight Sichuan House",
+    "cuisine": [
+      "sichuan",
+      "seafood"
+    ],
+    "neighborhood": "South Strip",
+    "lat": 36.094997,
+    "lng": -115.168384,
+    "price_level": 2,
+    "avg_check_usd": 23,
+    "spice_level": 3,
+    "rating": 4.1,
+    "diet_tags": [],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_844f7e14",
+    "name": "Boulevard Pizzeria",
+    "cuisine": [
+      "italian"
+    ],
+    "neighborhood": "Center Strip",
+    "lat": 36.108721,
+    "lng": -115.176001,
+    "price_level": 2,
+    "avg_check_usd": 33,
+    "spice_level": 0,
+    "rating": 4.6,
+    "diet_tags": [
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_93ad6bbb",
+    "name": "Jackpot Brasserie",
+    "cuisine": [
+      "french"
+    ],
+    "neighborhood": "South Strip",
+    "lat": 36.097735,
+    "lng": -115.174231,
+    "price_level": 4,
+    "avg_check_usd": 183,
+    "spice_level": 0,
+    "rating": 4.2,
+    "diet_tags": [],
+    "allergens_handled": [
+      "shellfish-free",
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_7a634c88",
+    "name": "Neon Burger Joint",
+    "cuisine": [
+      "burgers"
+    ],
+    "neighborhood": "Arts District",
+    "lat": 36.159624,
+    "lng": -115.155117,
+    "price_level": 1,
+    "avg_check_usd": 20,
+    "spice_level": 0,
+    "rating": 3.6,
+    "diet_tags": [
+      "vegetarian-options"
+    ],
+    "allergens_handled": [
+      "shellfish-free"
+    ],
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_329f182d",
+    "name": "Silver Prime Grill",
+    "cuisine": [
+      "steakhouse"
+    ],
+    "neighborhood": "Center Strip",
+    "lat": 36.112737,
+    "lng": -115.175921,
+    "price_level": 3,
+    "avg_check_usd": 60,
+    "spice_level": 0,
+    "rating": 4.1,
+    "diet_tags": [
+      "vegan-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "nut-free-kitchen"
+    ],
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_5a50d7e0",
+    "name": "Mirage Lane Kimchi House",
+    "cuisine": [
+      "korean"
+    ],
+    "neighborhood": "North Strip",
+    "lat": 36.127198,
+    "lng": -115.164376,
+    "price_level": 2,
+    "avg_check_usd": 21,
+    "spice_level": 2,
+    "rating": 4.3,
+    "diet_tags": [
+      "vegan-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_2b0be7e9",
+    "name": "Mojave Ramen Bar",
+    "cuisine": [
+      "ramen",
+      "steakhouse"
+    ],
+    "neighborhood": "South Strip",
+    "lat": 36.093503,
+    "lng": -115.178887,
+    "price_level": 2,
+    "avg_check_usd": 33,
+    "spice_level": 1,
+    "rating": 3.8,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_94763810",
+    "name": "Twin Palms Omakase",
+    "cuisine": [
+      "sushi"
+    ],
+    "neighborhood": "Arts District",
+    "lat": 36.161262,
+    "lng": -115.1515,
+    "price_level": 3,
+    "avg_check_usd": 48,
+    "spice_level": 0,
+    "rating": 3.9,
+    "diet_tags": [
+      "vegetarian-options"
+    ],
+    "allergens_handled": [
+      "nut-free-kitchen",
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_e2389a7d",
+    "name": "Canyon Korean BBQ",
+    "cuisine": [
+      "korean"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.165964,
+    "lng": -115.145818,
+    "price_level": 3,
+    "avg_check_usd": 75,
+    "spice_level": 2,
+    "rating": 4.3,
+    "diet_tags": [
+      "gluten-free-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "tue": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "wed": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "thu": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_7140a0f4",
+    "name": "Canyon Masala Kitchen",
+    "cuisine": [
+      "indian"
+    ],
+    "neighborhood": "Center Strip",
+    "lat": 36.113357,
+    "lng": -115.175971,
+    "price_level": 1,
+    "avg_check_usd": 13,
+    "spice_level": 3,
+    "rating": 4.2,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options",
+      "halal"
+    ],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_b58d4dbb",
+    "name": "Starlight Fish House",
+    "cuisine": [
+      "seafood"
+    ],
+    "neighborhood": "Center Strip",
+    "lat": 36.111536,
+    "lng": -115.171609,
+    "price_level": 2,
+    "avg_check_usd": 28,
+    "spice_level": 0,
+    "rating": 4.7,
+    "diet_tags": [],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "tue": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "wed": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "thu": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "fri": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sat": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sun": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_352105b0",
+    "name": "Red Rock Thai Street Food",
+    "cuisine": [
+      "thai",
+      "sushi"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.170046,
+    "lng": -115.143538,
+    "price_level": 1,
+    "avg_check_usd": 14,
+    "spice_level": 3,
+    "rating": 4.0,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options"
+    ],
+    "allergens_handled": [
+      "nut-free-kitchen",
+      "shellfish-free"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_29714f57",
+    "name": "Jackpot Hand Roll Bar",
+    "cuisine": [
+      "sushi"
+    ],
+    "neighborhood": "Center Strip",
+    "lat": 36.120014,
+    "lng": -115.177905,
+    "price_level": 3,
+    "avg_check_usd": 49,
+    "spice_level": 0,
+    "rating": 4.5,
+    "diet_tags": [
+      "vegetarian-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_9479c9bc",
+    "name": "Red Rock Brasserie",
+    "cuisine": [
+      "french"
+    ],
+    "neighborhood": "North Strip",
+    "lat": 36.12676,
+    "lng": -115.160657,
+    "price_level": 4,
+    "avg_check_usd": 136,
+    "spice_level": 0,
+    "rating": 4.1,
+    "diet_tags": [
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "shellfish-free"
+    ],
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_76c4a9d3",
+    "name": "Sunset Trattoria",
+    "cuisine": [
+      "italian"
+    ],
+    "neighborhood": "Chinatown",
+    "lat": 36.130877,
+    "lng": -115.193914,
+    "price_level": 4,
+    "avg_check_usd": 97,
+    "spice_level": 0,
+    "rating": 4.9,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options"
+    ],
+    "allergens_handled": [
+      "nut-free-kitchen",
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_2bb72333",
+    "name": "Silver Bistro",
+    "cuisine": [
+      "french",
+      "burgers"
+    ],
+    "neighborhood": "Center Strip",
+    "lat": 36.11748,
+    "lng": -115.173921,
+    "price_level": 3,
+    "avg_check_usd": 67,
+    "spice_level": 0,
+    "rating": 4.5,
+    "diet_tags": [
+      "vegan-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "nut-free-kitchen"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "tue": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "wed": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "thu": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_d5db70db",
+    "name": "Velvet Omakase",
+    "cuisine": [
+      "sushi",
+      "italian"
+    ],
+    "neighborhood": "North Strip",
+    "lat": 36.128196,
+    "lng": -115.165954,
+    "price_level": 2,
+    "avg_check_usd": 34,
+    "spice_level": 0,
+    "rating": 4.0,
+    "diet_tags": [
+      "vegetarian-options"
+    ],
+    "allergens_handled": [
+      "nut-free-kitchen",
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_a251b677",
+    "name": "Starlight Grill",
+    "cuisine": [
+      "mediterranean"
+    ],
+    "neighborhood": "Center Strip",
+    "lat": 36.117843,
+    "lng": -115.171383,
+    "price_level": 1,
+    "avg_check_usd": 14,
+    "spice_level": 1,
+    "rating": 4.2,
+    "diet_tags": [
+      "vegetarian-options",
+      "halal"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "wed": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "thu": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_337c4fa4",
+    "name": "Golden Hour Grill",
+    "cuisine": [
+      "mediterranean"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.166943,
+    "lng": -115.148085,
+    "price_level": 2,
+    "avg_check_usd": 21,
+    "spice_level": 1,
+    "rating": 4.6,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options",
+      "gluten-free-options",
+      "halal"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "tue": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "wed": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "thu": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "fri": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sat": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sun": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_92f15d21",
+    "name": "Sunset Masala Kitchen",
+    "cuisine": [
+      "indian"
+    ],
+    "neighborhood": "Chinatown",
+    "lat": 36.128759,
+    "lng": -115.199625,
+    "price_level": 1,
+    "avg_check_usd": 13,
+    "spice_level": 3,
+    "rating": 4.0,
+    "diet_tags": [
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "nut-free-kitchen",
+      "shellfish-free"
+    ],
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_d158f262",
+    "name": "Golden Hour Thai Street Food",
+    "cuisine": [
+      "thai",
+      "steakhouse"
+    ],
+    "neighborhood": "South Strip",
+    "lat": 36.093511,
+    "lng": -115.177135,
+    "price_level": 2,
+    "avg_check_usd": 21,
+    "spice_level": 3,
+    "rating": 4.1,
+    "diet_tags": [
+      "vegetarian-options"
+    ],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sun": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_388aa988",
+    "name": "Golden Hour Prime Grill",
+    "cuisine": [
+      "steakhouse"
+    ],
+    "neighborhood": "Center Strip",
+    "lat": 36.117527,
+    "lng": -115.173031,
+    "price_level": 3,
+    "avg_check_usd": 46,
+    "spice_level": 0,
+    "rating": 4.0,
+    "diet_tags": [],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_d60724d9",
+    "name": "Lucky Ramen Shop",
+    "cuisine": [
+      "ramen"
+    ],
+    "neighborhood": "Center Strip",
+    "lat": 36.118863,
+    "lng": -115.175562,
+    "price_level": 1,
+    "avg_check_usd": 20,
+    "spice_level": 1,
+    "rating": 4.7,
+    "diet_tags": [],
+    "allergens_handled": [
+      "shellfish-free",
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "tue": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "wed": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "thu": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "fri": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sat": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ],
+      "sun": [
+        [
+          "00:00",
+          "00:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_859e77d6",
+    "name": "Silver Vegan Diner",
+    "cuisine": [
+      "vegan"
+    ],
+    "neighborhood": "Center Strip",
+    "lat": 36.113402,
+    "lng": -115.166862,
+    "price_level": 1,
+    "avg_check_usd": 20,
+    "spice_level": 1,
+    "rating": 4.0,
+    "diet_tags": [
+      "vegan",
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sun": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_4d344cf2",
+    "name": "Twin Palms Ramen Shop",
+    "cuisine": [
+      "ramen"
+    ],
+    "neighborhood": "Arts District",
+    "lat": 36.161634,
+    "lng": -115.15351,
+    "price_level": 1,
+    "avg_check_usd": 16,
+    "spice_level": 1,
+    "rating": 3.9,
+    "diet_tags": [
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "nut-free-kitchen"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_ec0dda07",
+    "name": "Copper Korean BBQ",
+    "cuisine": [
+      "korean"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.165867,
+    "lng": -115.142527,
+    "price_level": 2,
+    "avg_check_usd": 27,
+    "spice_level": 2,
+    "rating": 4.8,
+    "diet_tags": [
+      "gluten-free-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_7031f5e5",
+    "name": "Silver Thai Street Food",
+    "cuisine": [
+      "thai",
+      "steakhouse"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.165469,
+    "lng": -115.139606,
+    "price_level": 2,
+    "avg_check_usd": 20,
+    "spice_level": 3,
+    "rating": 4.9,
+    "diet_tags": [
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "shellfish-free",
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_26f444cf",
+    "name": "Mojave Curry House",
+    "cuisine": [
+      "indian"
+    ],
+    "neighborhood": "Center Strip",
+    "lat": 36.115438,
+    "lng": -115.175191,
+    "price_level": 3,
+    "avg_check_usd": 53,
+    "spice_level": 3,
+    "rating": 4.9,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options",
+      "halal"
+    ],
+    "allergens_handled": [
+      "shellfish-free",
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_b62d704e",
+    "name": "High Roller Kitchen",
+    "cuisine": [
+      "mediterranean"
+    ],
+    "neighborhood": "Chinatown",
+    "lat": 36.131014,
+    "lng": -115.202379,
+    "price_level": 3,
+    "avg_check_usd": 44,
+    "spice_level": 1,
+    "rating": 4.8,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options",
+      "gluten-free-options",
+      "halal"
+    ],
+    "allergens_handled": [
+      "nut-free-kitchen",
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sun": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_4123f01c",
+    "name": "Boulevard Mezze Bar",
+    "cuisine": [
+      "mediterranean"
+    ],
+    "neighborhood": "Chinatown",
+    "lat": 36.131379,
+    "lng": -115.200856,
+    "price_level": 1,
+    "avg_check_usd": 15,
+    "spice_level": 1,
+    "rating": 3.6,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options",
+      "gluten-free-options",
+      "halal"
+    ],
+    "allergens_handled": [
+      "shellfish-free"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_e67ba5e5",
+    "name": "Midnight Prime Grill",
+    "cuisine": [
+      "steakhouse"
+    ],
+    "neighborhood": "South Strip",
+    "lat": 36.099624,
+    "lng": -115.177256,
+    "price_level": 3,
+    "avg_check_usd": 62,
+    "spice_level": 0,
+    "rating": 4.4,
+    "diet_tags": [
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_49173df9",
+    "name": "Boulevard Sushi Bar",
+    "cuisine": [
+      "sushi"
+    ],
+    "neighborhood": "Chinatown",
+    "lat": 36.127266,
+    "lng": -115.204764,
+    "price_level": 3,
+    "avg_check_usd": 52,
+    "spice_level": 0,
+    "rating": 3.7,
+    "diet_tags": [
+      "vegetarian-options"
+    ],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sun": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_d1fca7c2",
+    "name": "Red Rock Sichuan House",
+    "cuisine": [
+      "sichuan",
+      "ramen"
+    ],
+    "neighborhood": "South Strip",
+    "lat": 36.103753,
+    "lng": -115.17861,
+    "price_level": 1,
+    "avg_check_usd": 15,
+    "spice_level": 3,
+    "rating": 4.9,
+    "diet_tags": [
+      "vegan-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_b599e81b",
+    "name": "Boulevard Sichuan House",
+    "cuisine": [
+      "sichuan"
+    ],
+    "neighborhood": "South Strip",
+    "lat": 36.095508,
+    "lng": -115.175741,
+    "price_level": 1,
+    "avg_check_usd": 18,
+    "spice_level": 3,
+    "rating": 4.4,
+    "diet_tags": [
+      "vegan-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "shellfish-free"
+    ],
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_d425c402",
+    "name": "Starlight Burger Joint",
+    "cuisine": [
+      "burgers"
+    ],
+    "neighborhood": "South Strip",
+    "lat": 36.093235,
+    "lng": -115.176887,
+    "price_level": 1,
+    "avg_check_usd": 19,
+    "spice_level": 0,
+    "rating": 4.2,
+    "diet_tags": [
+      "vegan-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_4078e9f9",
+    "name": "Canyon Mezze Bar",
+    "cuisine": [
+      "mediterranean",
+      "steakhouse"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.167046,
+    "lng": -115.143827,
+    "price_level": 3,
+    "avg_check_usd": 56,
+    "spice_level": 1,
+    "rating": 4.6,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_22771828",
+    "name": "Canyon Ramen Bar",
+    "cuisine": [
+      "ramen"
+    ],
+    "neighborhood": "North Strip",
+    "lat": 36.127949,
+    "lng": -115.169408,
+    "price_level": 1,
+    "avg_check_usd": 19,
+    "spice_level": 1,
+    "rating": 4.0,
+    "diet_tags": [],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_51a87f9e",
+    "name": "Desert Thai Kitchen",
+    "cuisine": [
+      "thai",
+      "ramen"
+    ],
+    "neighborhood": "Chinatown",
+    "lat": 36.131316,
+    "lng": -115.202902,
+    "price_level": 2,
+    "avg_check_usd": 36,
+    "spice_level": 3,
+    "rating": 4.3,
+    "diet_tags": [
+      "vegan-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sun": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_78a34979",
+    "name": "Paradise Road Green Table",
+    "cuisine": [
+      "vegan"
+    ],
+    "neighborhood": "Center Strip",
+    "lat": 36.109977,
+    "lng": -115.168508,
+    "price_level": 2,
+    "avg_check_usd": 28,
+    "spice_level": 1,
+    "rating": 4.3,
+    "diet_tags": [
+      "vegan",
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_5bff5c47",
+    "name": "Copper Grill",
+    "cuisine": [
+      "mediterranean"
+    ],
+    "neighborhood": "North Strip",
+    "lat": 36.131321,
+    "lng": -115.161482,
+    "price_level": 1,
+    "avg_check_usd": 14,
+    "spice_level": 1,
+    "rating": 4.5,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options",
+      "gluten-free-options",
+      "halal"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sun": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_02c6c161",
+    "name": "Ace Ramen Shop",
+    "cuisine": [
+      "ramen"
+    ],
+    "neighborhood": "North Strip",
+    "lat": 36.128425,
+    "lng": -115.161788,
+    "price_level": 2,
+    "avg_check_usd": 30,
+    "spice_level": 1,
+    "rating": 4.5,
+    "diet_tags": [],
+    "allergens_handled": [
+      "shellfish-free"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_b5eee8a7",
+    "name": "Starlight Ramen Bar",
+    "cuisine": [
+      "ramen"
+    ],
+    "neighborhood": "North Strip",
+    "lat": 36.131877,
+    "lng": -115.161082,
+    "price_level": 2,
+    "avg_check_usd": 28,
+    "spice_level": 1,
+    "rating": 4.8,
+    "diet_tags": [],
+    "allergens_handled": [
+      "nut-free-kitchen",
+      "shellfish-free",
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_1351d932",
+    "name": "Boulevard Plant Kitchen",
+    "cuisine": [
+      "vegan"
+    ],
+    "neighborhood": "Chinatown",
+    "lat": 36.123544,
+    "lng": -115.200856,
+    "price_level": 2,
+    "avg_check_usd": 29,
+    "spice_level": 1,
+    "rating": 3.9,
+    "diet_tags": [
+      "vegan",
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "nut-free-kitchen",
+      "shellfish-free"
+    ],
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "wed": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "thu": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_4e4285db",
+    "name": "Paradise Road Brasserie",
+    "cuisine": [
+      "french"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.166751,
+    "lng": -115.139659,
+    "price_level": 3,
+    "avg_check_usd": 48,
+    "spice_level": 0,
+    "rating": 3.9,
+    "diet_tags": [],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_6e92c656",
+    "name": "Twin Palms Trattoria",
+    "cuisine": [
+      "italian"
+    ],
+    "neighborhood": "South Strip",
+    "lat": 36.101053,
+    "lng": -115.167363,
+    "price_level": 4,
+    "avg_check_usd": 139,
+    "spice_level": 0,
+    "rating": 3.6,
+    "diet_tags": [
+      "vegan-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "tue": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "wed": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "thu": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_7e2efce2",
+    "name": "Desert Kitchen",
+    "cuisine": [
+      "mediterranean"
+    ],
+    "neighborhood": "Center Strip",
+    "lat": 36.115524,
+    "lng": -115.168343,
+    "price_level": 1,
+    "avg_check_usd": 19,
+    "spice_level": 1,
+    "rating": 3.6,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options",
+      "gluten-free-options",
+      "halal"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_1d866cd1",
+    "name": "Mirage Lane Chophouse",
+    "cuisine": [
+      "steakhouse"
+    ],
+    "neighborhood": "South Strip",
+    "lat": 36.092714,
+    "lng": -115.171776,
+    "price_level": 3,
+    "avg_check_usd": 74,
+    "spice_level": 0,
+    "rating": 4.6,
+    "diet_tags": [
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "shellfish-free",
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [],
+      "tue": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sun": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_d9208a92",
+    "name": "Ace Prime Grill",
+    "cuisine": [
+      "steakhouse"
+    ],
+    "neighborhood": "Center Strip",
+    "lat": 36.119428,
+    "lng": -115.178693,
+    "price_level": 4,
+    "avg_check_usd": 122,
+    "spice_level": 0,
+    "rating": 3.7,
+    "diet_tags": [
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "shellfish-free",
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_31e2b67d",
+    "name": "Midnight Pho House",
+    "cuisine": [
+      "vietnamese"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.167979,
+    "lng": -115.148327,
+    "price_level": 1,
+    "avg_check_usd": 20,
+    "spice_level": 1,
+    "rating": 4.5,
+    "diet_tags": [
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "nut-free-kitchen",
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_36852358",
+    "name": "Sunset Prime Grill",
+    "cuisine": [
+      "steakhouse"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.170841,
+    "lng": -115.14207,
+    "price_level": 4,
+    "avg_check_usd": 128,
+    "spice_level": 0,
+    "rating": 4.0,
+    "diet_tags": [
+      "gluten-free-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_f0b4d318",
+    "name": "High Roller Chili Pepper Bistro",
+    "cuisine": [
+      "sichuan"
+    ],
+    "neighborhood": "Arts District",
+    "lat": 36.158934,
+    "lng": -115.151981,
+    "price_level": 2,
+    "avg_check_usd": 33,
+    "spice_level": 3,
+    "rating": 4.2,
+    "diet_tags": [
+      "vegetarian-options"
+    ],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_f7e2c9ab",
+    "name": "Silver Burger Joint",
+    "cuisine": [
+      "burgers"
+    ],
+    "neighborhood": "Chinatown",
+    "lat": 36.121187,
+    "lng": -115.196698,
+    "price_level": 2,
+    "avg_check_usd": 30,
+    "spice_level": 0,
+    "rating": 4.6,
+    "diet_tags": [
+      "vegetarian-options"
+    ],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_b5ea32c0",
+    "name": "Jackpot Plant Kitchen",
+    "cuisine": [
+      "vegan"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.168949,
+    "lng": -115.144232,
+    "price_level": 1,
+    "avg_check_usd": 19,
+    "spice_level": 1,
+    "rating": 4.2,
+    "diet_tags": [
+      "vegan",
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_fb8c9389",
+    "name": "Midnight Curry House",
+    "cuisine": [
+      "indian",
+      "korean"
+    ],
+    "neighborhood": "Center Strip",
+    "lat": 36.115995,
+    "lng": -115.172189,
+    "price_level": 3,
+    "avg_check_usd": 80,
+    "spice_level": 3,
+    "rating": 3.6,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options"
+    ],
+    "allergens_handled": [
+      "shellfish-free"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "tue": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "wed": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "thu": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "fri": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sat": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ],
+      "sun": [
+        [
+          "07:00",
+          "15:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_a446c8ff",
+    "name": "Boulevard Hot Pot",
+    "cuisine": [
+      "sichuan"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.165851,
+    "lng": -115.147711,
+    "price_level": 2,
+    "avg_check_usd": 21,
+    "spice_level": 3,
+    "rating": 4.7,
+    "diet_tags": [
+      "vegan-options"
+    ],
+    "allergens_handled": [
+      "shellfish-free"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_4a4b0a2c",
+    "name": "Mirage Lane Pho House",
+    "cuisine": [
+      "vietnamese"
+    ],
+    "neighborhood": "North Strip",
+    "lat": 36.124655,
+    "lng": -115.168182,
+    "price_level": 2,
+    "avg_check_usd": 33,
+    "spice_level": 1,
+    "rating": 4.1,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options"
+    ],
+    "allergens_handled": [
+      "shellfish-free"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_ef6992f8",
+    "name": "Paradise Road Cantina",
+    "cuisine": [
+      "mexican"
+    ],
+    "neighborhood": "Center Strip",
+    "lat": 36.109814,
+    "lng": -115.175596,
+    "price_level": 2,
+    "avg_check_usd": 29,
+    "spice_level": 2,
+    "rating": 4.9,
+    "diet_tags": [
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "nut-free-kitchen",
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "tue": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "wed": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "thu": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_e00009dc",
+    "name": "Ace Grill",
+    "cuisine": [
+      "mediterranean"
+    ],
+    "neighborhood": "Downtown",
+    "lat": 36.165575,
+    "lng": -115.144371,
+    "price_level": 2,
+    "avg_check_usd": 39,
+    "spice_level": 1,
+    "rating": 4.6,
+    "diet_tags": [
+      "vegetarian-options",
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "tue": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "wed": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "thu": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "fri": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sat": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "sun": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_6729c6f9",
+    "name": "Midnight Banh Mi Shop",
+    "cuisine": [
+      "vietnamese"
+    ],
+    "neighborhood": "South Strip",
+    "lat": 36.094557,
+    "lng": -115.177256,
+    "price_level": 2,
+    "avg_check_usd": 20,
+    "spice_level": 1,
+    "rating": 3.9,
+    "diet_tags": [
+      "gluten-free-options"
+    ],
+    "allergens_handled": [
+      "nut-free-kitchen",
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "tue": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "wed": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "thu": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_38c4e9c5",
+    "name": "Boulevard Kitchen",
+    "cuisine": [
+      "mediterranean"
+    ],
+    "neighborhood": "North Strip",
+    "lat": 36.127567,
+    "lng": -115.162168,
+    "price_level": 2,
+    "avg_check_usd": 31,
+    "spice_level": 1,
+    "rating": 3.9,
+    "diet_tags": [
+      "vegan-options",
+      "vegetarian-options"
+    ],
+    "allergens_handled": [],
+    "hours": {
+      "mon": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "tue": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "wed": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "thu": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "fri": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sat": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ],
+      "sun": [
+        [
+          "12:00",
+          "02:00"
+        ]
+      ]
+    }
+  },
+  {
+    "place_id": "vx_b1ff6a0d",
+    "name": "Desert Sichuan House",
+    "cuisine": [
+      "sichuan"
+    ],
+    "neighborhood": "Chinatown",
+    "lat": 36.128833,
+    "lng": -115.195516,
+    "price_level": 2,
+    "avg_check_usd": 40,
+    "spice_level": 3,
+    "rating": 4.1,
+    "diet_tags": [
+      "vegan-options"
+    ],
+    "allergens_handled": [
+      "shellfish-free",
+      "dairy-free-options"
+    ],
+    "hours": {
+      "mon": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "tue": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "wed": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "thu": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "fri": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sat": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ],
+      "sun": [
+        [
+          "17:00",
+          "23:00"
+        ]
+      ]
+    }
+  }
+]

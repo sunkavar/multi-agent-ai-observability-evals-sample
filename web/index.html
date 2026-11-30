@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>VegasEats</title>
+  <link rel="icon" type="image/svg+xml" href="icons/vegas-eats-mark.svg">
+  <!-- PNG for the browsers that ignore an SVG favicon, and for a phone's home screen -->
+  <link rel="icon" type="image/png" sizes="48x48" href="icons/vegaseats-48.png">
+  <link rel="apple-touch-icon" href="icons/vegaseats-192.png">
+  <link rel="preload" href="fonts/varela-round-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/nunito-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <h1 class="brand">
+        <!-- An img keeps the icon's ids apart from the suggestion glyphs' gradients -->
+        <button type="button" class="home" id="home">
+          <!-- The neon theme shows the bare gold mark on a phone too, at 38px so its ring arcs hold -->
+          <picture>
+            <img class="logo" src="icons/vegas-eats-mark.svg" alt="" width="40" height="40">
+          </picture>
+          VegasEats
+        </button>
+      </h1>
+      <!-- role=status with the word: a dot alone announces nothing -->
+      <p class="status" role="status" aria-atomic="true"><span class="dot" aria-hidden="true"></span><span class="status-word">Online</span></p>
+      <!-- aria-label carries the name, because the text is hidden on a phone and the icon alone says nothing -->
+      <button type="button" id="share" class="small" aria-label="Share">
+        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 16V3M8 7l4-4 4 4"/><path d="M4 14v5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"/>
+        </svg>
+        <span class="btn-text">Share</span>
+      </button>
+      <button type="button" id="info-toggle" class="small ids" aria-expanded="false" aria-controls="info">IDs</button>
+    </div>
+  </header>
+  <section id="info" hidden>
+    <div class="info-inner">
+      <p class="who">You are <code id="user-tag"></code> <button type="button" id="user-copy" class="copy">Copy</button></p>
+      <p class="who">Session <code id="session-tag"></code> <button type="button" id="session-copy" class="copy">Copy</button></p>
+    </div>
+  </section>
+  <dialog id="share-panel" aria-labelledby="share-title">
+    <h2 id="share-title">Scan to chat with VegasEats</h2>
+    <img id="share-qr" alt="QR code for the VegasEats chat page">
+    <p class="share-url"><code id="share-url"></code></p>
+    <p class="share-note">Point your phone camera at the code. Everyone who scans it gets their own chat.</p>
+    <div class="share-actions">
+      <button type="button" id="share-copy" class="small">Copy link</button>
+      <button type="button" id="share-close">Done</button>
+    </div>
+  </dialog>
+  <main aria-live="polite">
+    <div id="chat" class="stream"></div>
+  </main>
+  <form id="ask">
+    <div class="composer">
+      <div class="bar">
+      <!-- Marks the field as the AI ask rather than a search box -->
+      <span class="sparkle" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2.6l1.5 4.3a5 5 0 0 0 3.1 3.1l4.3 1.5-4.3 1.5a5 5 0 0 0-3.1 3.1L12 20.4l-1.5-4.3a5 5 0 0 0-3.1-3.1L3.1 11.5l4.3-1.5a5 5 0 0 0 3.1-3.1L12 2.6z"/>
+          <path d="M18.8 2.2l.6 1.7 1.7.6-1.7.6-.6 1.7-.6-1.7-1.7-.6 1.7-.6.6-1.7z" opacity=".75"/>
+          <path d="M5 16.4l.5 1.3 1.3.5-1.3.5L5 20l-.5-1.3-1.3-.5 1.3-.5.5-1.3z" opacity=".6"/>
+        </svg>
+      </span>
+      <input id="prompt" maxlength="500" autocomplete="off" placeholder="Ask VegasEats&hellip;" required>
+      <button type="submit" aria-label="Send">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h13M12 5l7 7-7 7"/>
+        </svg>
+      </button>
+      </div>
+    </div>
+    <p class="notice">Demo app · please don't enter personal info</p>
+  </form>
+  <script src="vendor/qrcode.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

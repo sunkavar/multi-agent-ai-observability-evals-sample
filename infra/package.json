@@ -1,0 +1,20 @@
+{
+  "name": "vegaseats-infra",
+  "version": "0.1.0",
+  "private": true,
+  "bin": { "vegaseats": "bin/vegaseats.js" },
+  "scripts": {
+    "build": "tsc --noEmit",
+    "cdk": "cdk"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "2.276.0",
+    "constructs": "10.8.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "aws-cdk": "2.1148.0",
+    "ts-node": "^10.9.2",
+    "typescript": "~5.6.0"
+  }
+}

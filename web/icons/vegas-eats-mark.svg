@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="134 90 986 986" width="986" height="986" role="img" aria-labelledby="title">
+  <title id="title">VegasEats</title>
+  <defs>
+
+    <!-- Gold for the mark -->
+    <linearGradient id="gold" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#ffe98f"/>
+      <stop offset="0.5" stop-color="#f8b64a"/>
+      <stop offset="1" stop-color="#ee7a2a"/>
+    </linearGradient>
+    <linearGradient id="goldRing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe98f"/>
+      <stop offset="0.55" stop-color="#f6a640"/>
+      <stop offset="1" stop-color="#e8782a"/>
+    </linearGradient>
+
+  </defs>
+
+  <g>
+    <!-- Ring: two tapered arcs, open on left and right -->
+    <path fill="url(#goldRing)"
+          d="M265,403 A398,398 0 0 1 975,403 A411,411 0 0 0 265,403 Z"/>
+    <path fill="url(#goldRing)"
+          d="M265,763 A398,398 0 0 0 975,763 A411,411 0 0 1 265,763 Z"/>
+
+    <!-- Script V -->
+    <path fill="url(#gold)"
+          d="M390,425
+             C410,412 445,412 468,440
+             L602,708
+             L815,360
+             C830,336 850,328 866,336
+             C848,338 838,348 828,362
+             L583,803
+             L455,470
+             C440,440 420,428 390,425 Z"/>
+
+    <!-- Fork, outlined dark so it separates from the V where they cross -->
+    <path fill="url(#gold)"
+          d="M175,610
+             C185,590 240,592 300,600
+             C420,610 560,606 680,603
+             C722,602 745,585 765,562
+             C790,532 815,515 860,515
+             L1040,516 C1065,518 1080,522 1086,526 C1080,531 1065,535 1040,537
+             L846,536 C818,536 818,568 846,568
+             L1036,568 C1060,570 1074,574 1080,578 C1074,583 1060,587 1036,589
+             L846,589 C818,589 818,621 846,621
+             L1036,621 C1060,623 1074,627 1080,631 C1074,636 1060,640 1036,642
+             L846,642 C818,642 818,674 846,674
+             L1040,674 C1065,676 1080,680 1086,684 C1080,689 1065,693 1040,695
+             L858,695
+             C812,693 790,676 766,656
+             C742,637 722,631 680,630
+             C560,628 420,640 300,665
+             C240,678 185,680 172,655
+             C165,640 167,622 175,610 Z"/>
+  </g>
+</svg>

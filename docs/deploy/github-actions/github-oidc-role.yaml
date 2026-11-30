@@ -1,0 +1,265 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: >-
+  VegasEats: the IAM role the GitHub Actions workflow (docs/deploy/github-actions/pipeline.yml, copied to
+  .github/workflows/) assumes with OIDC. Deploy it once per account (docs/deploy/github-actions/README.md). No static keys.
+
+Parameters:
+  GitHubRepository:
+    Type: String
+    AllowedPattern: "[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+"
+    Description: >-
+      owner/name of your GitHub repository (fork) whose workflow may assume the role, e.g. octo-org/multi-agent-ai-observability-evals-sample.
+      No default: the role must name the repository it trusts.
+  GitHubEnvironment:
+    Type: String
+    Default: dev
+    AllowedPattern: "[A-Za-z0-9_.-]+"
+    Description: >-
+      The GitHub Environment the deploy job runs in. Only jobs in this environment get credentials, so its
+      protection rules (required reviewers) gate every deploy.
+  VegasEatsEnv:
+    Type: String
+    Default: dev
+    AllowedPattern: "[a-z0-9-]+"
+    Description: The VegasEats environment name (cdk -c envName, VEGASEATS_ENV) this role may deploy.
+  CdkQualifier:
+    Type: String
+    Default: hnb659fds
+    AllowedPattern: "[a-z0-9]{1,10}"
+    Description: The CDK bootstrap qualifier (the default unless you bootstrapped with --qualifier).
+  AllowBootstrap:
+    Type: String
+    Default: "true"
+    AllowedValues: ["true", "false"]
+    Description: >-
+      Let the workflow run cdk bootstrap (create or update the CDKToolkit stack). Set to false once the account is
+      bootstrapped to drop those permissions; the workflow's bootstrap step then fails, so remove it too.
+  CdkExecutionPolicyArn:
+    Type: String
+    Default: arn:aws:iam::aws:policy/AdministratorAccess
+    Description: >-
+      The only managed policy cdk bootstrap may attach to the CloudFormation execution role (cdk bootstrap's default
+      is AdministratorAccess). Set it to your own policy and the CDK_EXECUTION_POLICY_ARN variable to the same ARN.
+  ExistingOidcProviderArn:
+    Type: String
+    Default: ""
+    Description: >-
+      ARN of the account's token.actions.githubusercontent.com OIDC provider if it already exists (an account can have
+      only one per URL). Leave empty to create it here.
+  GitHubSubjectPrefix:
+    Type: String
+    Default: ""
+    AllowedPattern: "(repo:[A-Za-z0-9_.@/-]+)?"
+    Description: >-
+      The repository's OIDC subject prefix when it uses immutable subject claims (the default for repositories created
+      after July 15, 2026), e.g. repo:octo-org@123/multi-agent-ai-observability-evals-sample@456. Get it with
+      gh api repos/<owner>/<name>/actions/oidc/customization/sub (sub_claim_prefix). Leave empty for repo:<GitHubRepository>.
+Conditions:
+  CreateProvider: !Equals [!Ref ExistingOidcProviderArn, ""]
+  DefaultSubject: !Equals [!Ref GitHubSubjectPrefix, ""]
+  Bootstrap: !Equals [!Ref AllowBootstrap, "true"]
+  # The Edge stack (the CloudFront web ACL) always deploys to us-east-1, so a role elsewhere also needs it there.
+  InEdgeRegion: !Equals [!Ref AWS::Region, us-east-1]
+
+Resources:
+  GitHubOidcProvider:
+    Type: AWS::IAM::OIDCProvider
+    Condition: CreateProvider
+    Properties:
+      Url: https://token.actions.githubusercontent.com
+      ClientIdList:
+        - sts.amazonaws.com
+
+  DeployRole:
+    Type: AWS::IAM::Role
+    Properties:
+      Description: !Sub "VegasEats ${VegasEatsEnv}: GitHub Actions deploy from ${GitHubRepository} (environment ${GitHubEnvironment})"
+      # Two hours: a first deploy (Aurora, the Java image, the five agent images) can pass one hour.
+      MaxSessionDuration: 7200
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              Federated: !If
+                - CreateProvider
+                - !Ref GitHubOidcProvider
+                - !Ref ExistingOidcProviderArn
+            Action: sts:AssumeRoleWithWebIdentity
+            Condition:
+              StringEquals:
+                token.actions.githubusercontent.com:aud: sts.amazonaws.com
+                # Exact match: only jobs that run in this repository's named environment, not branches, tags or PRs.
+                token.actions.githubusercontent.com:sub: !If
+                  - DefaultSubject
+                  - !Sub "repo:${GitHubRepository}:environment:${GitHubEnvironment}"
+                  - !Sub "${GitHubSubjectPrefix}:environment:${GitHubEnvironment}"
+      Policies:
+        - PolicyName: cdk-deploy
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              # cdk deploy works through the bootstrap roles.
+              - Sid: AssumeCdkBootstrapRoles
+                Effect: Allow
+                Action:
+                  - sts:AssumeRole
+                  - sts:TagSession
+                Resource:
+                  - !Sub "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-${CdkQualifier}-deploy-role-${AWS::AccountId}-${AWS::Region}"
+                  - !If [InEdgeRegion, !Ref AWS::NoValue, !Sub "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-${CdkQualifier}-deploy-role-${AWS::AccountId}-us-east-1"]
+                  - !Sub "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-${CdkQualifier}-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+                  - !If [InEdgeRegion, !Ref AWS::NoValue, !Sub "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-${CdkQualifier}-file-publishing-role-${AWS::AccountId}-us-east-1"]
+                  - !Sub "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-${CdkQualifier}-image-publishing-role-${AWS::AccountId}-${AWS::Region}"
+                  - !If [InEdgeRegion, !Ref AWS::NoValue, !Sub "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-${CdkQualifier}-image-publishing-role-${AWS::AccountId}-us-east-1"]
+                  - !Sub "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-${CdkQualifier}-lookup-role-${AWS::AccountId}-${AWS::Region}"
+                  - !If [InEdgeRegion, !Ref AWS::NoValue, !Sub "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-${CdkQualifier}-lookup-role-${AWS::AccountId}-us-east-1"]
+              # CDKToolkit for bootstrap; the app's own stacks for the deploy.
+              - Sid: ReadStacks
+                Effect: Allow
+                Action: cloudformation:DescribeStacks
+                Resource:
+                  - !Sub "arn:${AWS::Partition}:cloudformation:${AWS::Region}:${AWS::AccountId}:stack/CDKToolkit/*"
+                  - !If [InEdgeRegion, !Ref AWS::NoValue, !Sub "arn:${AWS::Partition}:cloudformation:us-east-1:${AWS::AccountId}:stack/CDKToolkit/*"]
+                  - !Sub "arn:${AWS::Partition}:cloudformation:${AWS::Region}:${AWS::AccountId}:stack/VegasEats-${VegasEatsEnv}-*/*"
+                  - !If [InEdgeRegion, !Ref AWS::NoValue, !Sub "arn:${AWS::Partition}:cloudformation:us-east-1:${AWS::AccountId}:stack/VegasEats-${VegasEatsEnv}-*/*"]
+              # The smoke test: the chat URL and the photo signing key's ID and secret ARN.
+              - Sid: ReadVegasEatsParameters
+                Effect: Allow
+                Action: ssm:GetParameter
+                Resource: !Sub "arn:${AWS::Partition}:ssm:${AWS::Region}:${AWS::AccountId}:parameter/vegaseats/${VegasEatsEnv}/*"
+        - PolicyName: smoke-test
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              # scripts/smoke.sh signs a photo URL; scoped by tag and owning stack, like the Menu agent's read.
+              - Sid: ReadPhotoSigningKey
+                Effect: Allow
+                Action: secretsmanager:GetSecretValue
+                Resource: !Sub "arn:${AWS::Partition}:secretsmanager:${AWS::Region}:${AWS::AccountId}:secret:*"
+                Condition:
+                  StringEquals:
+                    secretsmanager:ResourceTag/vegaseats:photo-signing-key: !Ref VegasEatsEnv
+                    secretsmanager:ResourceTag/aws:cloudformation:stack-name: !Sub "VegasEats-${VegasEatsEnv}-Web"
+        - !If
+          - Bootstrap
+          - PolicyName: cdk-bootstrap
+            PolicyDocument:
+              Version: "2012-10-17"
+              Statement:
+                # cdk bootstrap deploys CDKToolkit with this role's own credentials, so each statement is scoped to
+                # the bootstrap template's names. Still a strong grant: it writes the cdk-* roles' policies.
+                - Sid: BootstrapStack
+                  Effect: Allow
+                  Action:
+                    - cloudformation:CreateChangeSet
+                    - cloudformation:DescribeChangeSet
+                    - cloudformation:ExecuteChangeSet
+                    - cloudformation:DeleteChangeSet
+                    - cloudformation:DescribeStackEvents
+                    - cloudformation:GetTemplate
+                  Resource:
+                    - !Sub "arn:${AWS::Partition}:cloudformation:${AWS::Region}:${AWS::AccountId}:stack/CDKToolkit/*"
+                    - !If [InEdgeRegion, !Ref AWS::NoValue, !Sub "arn:${AWS::Partition}:cloudformation:us-east-1:${AWS::AccountId}:stack/CDKToolkit/*"]
+                - Sid: BootstrapRoles
+                  Effect: Allow
+                  Action:
+                    - iam:CreateRole
+                    - iam:GetRole
+                    - iam:UpdateRole
+                    - iam:UpdateAssumeRolePolicy
+                    - iam:TagRole
+                    - iam:UntagRole
+                    - iam:PutRolePolicy
+                    - iam:GetRolePolicy
+                    - iam:DeleteRolePolicy
+                    - iam:DetachRolePolicy
+                    - iam:ListRolePolicies
+                    - iam:ListAttachedRolePolicies
+                  Resource: !Sub "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-${CdkQualifier}-*"
+                - Sid: BootstrapExecutionPolicy
+                  Effect: Allow
+                  Action: iam:AttachRolePolicy
+                  Resource:
+                    - !Sub "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-${CdkQualifier}-cfn-exec-role-${AWS::AccountId}-${AWS::Region}"
+                    - !If [InEdgeRegion, !Ref AWS::NoValue, !Sub "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-${CdkQualifier}-cfn-exec-role-${AWS::AccountId}-us-east-1"]
+                  Condition:
+                    ArnEquals:
+                      iam:PolicyARN: !Ref CdkExecutionPolicyArn
+                # The bootstrap template's fixed managed policies on the lookup and deploy roles.
+                - Sid: BootstrapLookupRolePolicy
+                  Effect: Allow
+                  Action: iam:AttachRolePolicy
+                  Resource:
+                    - !Sub "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-${CdkQualifier}-lookup-role-${AWS::AccountId}-${AWS::Region}"
+                    - !If [InEdgeRegion, !Ref AWS::NoValue, !Sub "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-${CdkQualifier}-lookup-role-${AWS::AccountId}-us-east-1"]
+                  Condition:
+                    ArnEquals:
+                      iam:PolicyARN: !Sub "arn:${AWS::Partition}:iam::aws:policy/ReadOnlyAccess"
+                - Sid: BootstrapDeployRolePolicy
+                  Effect: Allow
+                  Action: iam:AttachRolePolicy
+                  Resource:
+                    - !Sub "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-${CdkQualifier}-deploy-role-${AWS::AccountId}-${AWS::Region}"
+                    - !If [InEdgeRegion, !Ref AWS::NoValue, !Sub "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-${CdkQualifier}-deploy-role-${AWS::AccountId}-us-east-1"]
+                  Condition:
+                    ArnEquals:
+                      iam:PolicyARN: !Sub "arn:${AWS::Partition}:iam::aws:policy/AWSCloudFormationReadOnlyAccess"
+                - Sid: BootstrapAssetBucket
+                  Effect: Allow
+                  Action:
+                    - s3:CreateBucket
+                    - s3:GetBucketLocation
+                    - s3:PutBucketAcl
+                    - s3:GetBucketAcl
+                    - s3:PutBucketPolicy
+                    - s3:GetBucketPolicy
+                    - s3:DeleteBucketPolicy
+                    - s3:PutEncryptionConfiguration
+                    - s3:GetEncryptionConfiguration
+                    - s3:PutBucketVersioning
+                    - s3:GetBucketVersioning
+                    - s3:PutLifecycleConfiguration
+                    - s3:GetLifecycleConfiguration
+                    - s3:PutBucketPublicAccessBlock
+                    - s3:GetBucketPublicAccessBlock
+                    - s3:PutBucketOwnershipControls
+                    - s3:GetBucketOwnershipControls
+                    - s3:PutBucketTagging
+                    - s3:GetBucketTagging
+                  Resource:
+                    - !Sub "arn:${AWS::Partition}:s3:::cdk-${CdkQualifier}-assets-${AWS::AccountId}-${AWS::Region}"
+                    - !If [InEdgeRegion, !Ref AWS::NoValue, !Sub "arn:${AWS::Partition}:s3:::cdk-${CdkQualifier}-assets-${AWS::AccountId}-us-east-1"]
+                - Sid: BootstrapImageRepository
+                  Effect: Allow
+                  Action:
+                    - ecr:CreateRepository
+                    - ecr:DescribeRepositories
+                    - ecr:SetRepositoryPolicy
+                    - ecr:GetRepositoryPolicy
+                    - ecr:PutLifecyclePolicy
+                    - ecr:GetLifecyclePolicy
+                    - ecr:PutImageScanningConfiguration
+                    - ecr:PutImageTagMutability
+                    - ecr:TagResource
+                    - ecr:ListTagsForResource
+                  Resource:
+                    - !Sub "arn:${AWS::Partition}:ecr:${AWS::Region}:${AWS::AccountId}:repository/cdk-${CdkQualifier}-container-assets-${AWS::AccountId}-${AWS::Region}"
+                    - !If [InEdgeRegion, !Ref AWS::NoValue, !Sub "arn:${AWS::Partition}:ecr:us-east-1:${AWS::AccountId}:repository/cdk-${CdkQualifier}-container-assets-${AWS::AccountId}-us-east-1"]
+                - Sid: BootstrapVersionParameter
+                  Effect: Allow
+                  Action:
+                    - ssm:PutParameter
+                    - ssm:GetParameter
+                    - ssm:GetParameters
+                    - ssm:AddTagsToResource
+                    - ssm:ListTagsForResource
+                  Resource:
+                    - !Sub "arn:${AWS::Partition}:ssm:${AWS::Region}:${AWS::AccountId}:parameter/cdk-bootstrap/${CdkQualifier}/*"
+                    - !If [InEdgeRegion, !Ref AWS::NoValue, !Sub "arn:${AWS::Partition}:ssm:us-east-1:${AWS::AccountId}:parameter/cdk-bootstrap/${CdkQualifier}/*"]
+          - !Ref AWS::NoValue
+
+Outputs:
+  RoleArn:
+    Description: Set this as the AWS_ROLE_ARN variable of the GitHub environment.
+    Value: !GetAtt DeployRole.Arn

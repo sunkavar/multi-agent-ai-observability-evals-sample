@@ -1,0 +1,6 @@
+fastapi~=0.143
+uvicorn~=0.54
+boto3~=1.43
+tzdata
+# Same version the ADOT init image ships (fastapi needs opentelemetry-api>=1.44), so the image has one copy.
+opentelemetry-api==1.44.0

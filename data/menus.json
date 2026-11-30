@@ -1,0 +1,6085 @@
+{
+  "vx_907b516b": [
+    {
+      "dish_id": "wedge-salad",
+      "name": "Wedge Salad",
+      "description": "Iceberg lettuce wedge with blue cheese dressing, bacon, tomato and chives.",
+      "price_usd": 32,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/steakhouse/wedge-salad.jpg"
+    },
+    {
+      "dish_id": "dry-aged-ribeye",
+      "name": "Dry-Aged Ribeye",
+      "description": "A 16 oz dry-aged ribeye steak with roasted garlic and herb butter.",
+      "price_usd": 124,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/steakhouse/dry-aged-ribeye.jpg"
+    },
+    {
+      "dish_id": "creamed-spinach",
+      "name": "Creamed Spinach",
+      "description": "Spinach in a nutmeg cream sauce.",
+      "price_usd": 24,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/steakhouse/creamed-spinach.jpg"
+    }
+  ],
+  "vx_8f9f903d": [
+    {
+      "dish_id": "coq-au-vin",
+      "name": "Coq au Vin",
+      "description": "Chicken braised in red wine with mushrooms, pearl onions and bacon.",
+      "price_usd": 64,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/french/coq-au-vin.jpg"
+    },
+    {
+      "dish_id": "steak-frites",
+      "name": "Steak Frites",
+      "description": "Grilled hanger steak with herb butter and a pile of crispy fries.",
+      "price_usd": 68,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/french/steak-frites.jpg"
+    },
+    {
+      "dish_id": "moules-marinieres",
+      "name": "Moules Marinières",
+      "description": "Mussels steamed in white wine, garlic and shallots, with crusty bread.",
+      "price_usd": 56,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "shellfish",
+        "dairy"
+      ],
+      "image": "dishes/french/moules-marinieres.jpg"
+    }
+  ],
+  "vx_7c39a076": [
+    {
+      "dish_id": "greek-salad",
+      "name": "Greek Salad",
+      "description": "Tomato, cucumber, red onion, olives and a slab of feta with oregano.",
+      "price_usd": 18,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/mediterranean/greek-salad.jpg"
+    },
+    {
+      "dish_id": "chicken-shawarma",
+      "name": "Chicken Shawarma",
+      "description": "Spiced chicken shawarma with garlic sauce, pickles and warm pita.",
+      "price_usd": 24,
+      "spice_level": 1,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/mediterranean/chicken-shawarma.jpg"
+    },
+    {
+      "dish_id": "falafel-plate",
+      "name": "Falafel Plate",
+      "description": "Crispy chickpea falafel with hummus, tabbouleh, pickles and pita.",
+      "price_usd": 22,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/mediterranean/falafel-plate.jpg"
+    }
+  ],
+  "vx_ad82dec0": [
+    {
+      "dish_id": "grilled-salmon",
+      "name": "Grilled Salmon",
+      "description": "A grilled salmon fillet with lemon, capers and roasted vegetables.",
+      "price_usd": 39,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/seafood/grilled-salmon.jpg"
+    },
+    {
+      "dish_id": "cioppino",
+      "name": "Cioppino",
+      "description": "A tomato seafood stew with crab, shrimp, clams, mussels and fish.",
+      "price_usd": 50,
+      "spice_level": 1,
+      "diet_tags": [],
+      "contains": [
+        "shellfish"
+      ],
+      "image": "dishes/seafood/cioppino.jpg"
+    },
+    {
+      "dish_id": "fish-and-chips",
+      "name": "Fish and Chips",
+      "description": "Beer-battered cod with fries and tartar sauce.",
+      "price_usd": 31,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/seafood/fish-and-chips.jpg"
+    }
+  ],
+  "vx_39111601": [
+    {
+      "dish_id": "black-bean-burger",
+      "name": "Black Bean Burger",
+      "description": "A black bean and quinoa patty with avocado, lettuce and tomato.",
+      "price_usd": 14,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/burgers/black-bean-burger.jpg"
+    },
+    {
+      "dish_id": "truffle-fries",
+      "name": "Truffle Fries",
+      "description": "Shoestring fries with truffle oil, parmesan and herbs.",
+      "price_usd": 8,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/burgers/truffle-fries.jpg"
+    },
+    {
+      "dish_id": "bacon-bbq-burger",
+      "name": "Bacon BBQ Burger",
+      "description": "A beef patty with bacon, cheddar, crispy onions and barbecue sauce.",
+      "price_usd": 17,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/burgers/bacon-bbq-burger.jpg"
+    }
+  ],
+  "vx_c37df1a4": [
+    {
+      "dish_id": "vegetable-pho",
+      "name": "Vegetable Pho",
+      "description": "Star anise vegetable broth with rice noodles, tofu, mushrooms and herbs.",
+      "price_usd": 14,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/vietnamese/vegetable-pho.jpg"
+    },
+    {
+      "dish_id": "beef-pho",
+      "name": "Beef Pho",
+      "description": "Slow-simmered beef broth with rice noodles, rare beef, fresh herbs and lime.",
+      "price_usd": 15,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/vietnamese/beef-pho.jpg"
+    },
+    {
+      "dish_id": "grilled-pork-banh-mi",
+      "name": "Grilled Pork Banh Mi",
+      "description": "Crusty baguette with grilled pork, pickled carrot and daikon, cilantro and chili.",
+      "price_usd": 11,
+      "spice_level": 1,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/vietnamese/grilled-pork-banh-mi.jpg"
+    }
+  ],
+  "vx_a4f926f9": [
+    {
+      "dish_id": "mango-sticky-rice",
+      "name": "Mango Sticky Rice",
+      "description": "Sweet coconut sticky rice with ripe mango slices and toasted sesame.",
+      "price_usd": 13,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/thai/mango-sticky-rice.jpg"
+    },
+    {
+      "dish_id": "tom-yum-soup",
+      "name": "Tom Yum Soup",
+      "description": "Hot and sour lemongrass broth with shrimp, mushrooms, galangal and chili.",
+      "price_usd": 17,
+      "spice_level": 3,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "shellfish"
+      ],
+      "image": "dishes/thai/tom-yum-soup.jpg"
+    },
+    {
+      "dish_id": "green-curry-with-tofu",
+      "name": "Green Curry with Tofu",
+      "description": "Coconut green curry with tofu, Thai eggplant, bamboo shoots and basil, with jasmine rice.",
+      "price_usd": 21,
+      "spice_level": 3,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/thai/green-curry-with-tofu.jpg"
+    }
+  ],
+  "vx_cda58383": [
+    {
+      "dish_id": "black-bean-burger",
+      "name": "Black Bean Burger",
+      "description": "A black bean and quinoa patty with avocado, lettuce and tomato.",
+      "price_usd": 11,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/burgers/black-bean-burger.jpg"
+    },
+    {
+      "dish_id": "spicy-chicken-sandwich",
+      "name": "Spicy Chicken Sandwich",
+      "description": "A crispy fried chicken thigh with hot honey, slaw and pickles.",
+      "price_usd": 12,
+      "spice_level": 2,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/burgers/spicy-chicken-sandwich.jpg"
+    },
+    {
+      "dish_id": "chocolate-milkshake",
+      "name": "Chocolate Milkshake",
+      "description": "A thick chocolate milkshake with whipped cream in a tall glass.",
+      "price_usd": 6,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/burgers/chocolate-milkshake.jpg"
+    }
+  ],
+  "vx_c0eedab4": [
+    {
+      "dish_id": "spicy-miso-ramen",
+      "name": "Spicy Miso Ramen",
+      "description": "Miso broth with chili paste, ground pork, corn and bean sprouts.",
+      "price_usd": 14,
+      "spice_level": 2,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/ramen/spicy-miso-ramen.jpg"
+    },
+    {
+      "dish_id": "chicken-karaage",
+      "name": "Chicken Karaage",
+      "description": "Japanese fried chicken with a lemon wedge and mayo.",
+      "price_usd": 8,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/ramen/chicken-karaage.jpg"
+    },
+    {
+      "dish_id": "vegan-tantanmen",
+      "name": "Vegan Tantanmen",
+      "description": "Sesame and soy milk broth with chili oil, tofu crumble and bok choy.",
+      "price_usd": 13,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/ramen/vegan-tantanmen.jpg"
+    }
+  ],
+  "vx_9f99422f": [
+    {
+      "dish_id": "tonkotsu-ramen",
+      "name": "Tonkotsu Ramen",
+      "description": "Rich pork bone broth with chashu pork, a soft-boiled egg, nori and wheat noodles.",
+      "price_usd": 14,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/ramen/tonkotsu-ramen.jpg"
+    },
+    {
+      "dish_id": "vegan-tantanmen",
+      "name": "Vegan Tantanmen",
+      "description": "Sesame and soy milk broth with chili oil, tofu crumble and bok choy.",
+      "price_usd": 13,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/ramen/vegan-tantanmen.jpg"
+    },
+    {
+      "dish_id": "spicy-miso-ramen",
+      "name": "Spicy Miso Ramen",
+      "description": "Miso broth with chili paste, ground pork, corn and bean sprouts.",
+      "price_usd": 14,
+      "spice_level": 2,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/ramen/spicy-miso-ramen.jpg"
+    }
+  ],
+  "vx_277cfaef": [
+    {
+      "dish_id": "coq-au-vin",
+      "name": "Coq au Vin",
+      "description": "Chicken braised in red wine with mushrooms, pearl onions and bacon.",
+      "price_usd": 64,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/french/coq-au-vin.jpg"
+    },
+    {
+      "dish_id": "french-onion-soup",
+      "name": "French Onion Soup",
+      "description": "Caramelized onion soup under a crouton of melted gruyère.",
+      "price_usd": 28,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/french/french-onion-soup.jpg"
+    },
+    {
+      "dish_id": "ratatouille",
+      "name": "Ratatouille",
+      "description": "A Provençal stew of eggplant, zucchini, peppers and tomato with herbs.",
+      "price_usd": 48,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/french/ratatouille.jpg"
+    }
+  ],
+  "vx_cdacd4dd": [
+    {
+      "dish_id": "penne-arrabbiata",
+      "name": "Penne Arrabbiata",
+      "description": "Penne in a spicy garlic and tomato sauce with chili flakes and parsley.",
+      "price_usd": 17,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/italian/penne-arrabbiata.jpg"
+    },
+    {
+      "dish_id": "porcini-risotto",
+      "name": "Porcini Risotto",
+      "description": "Creamy arborio rice with porcini mushrooms and parmesan.",
+      "price_usd": 24,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/italian/porcini-risotto.jpg"
+    },
+    {
+      "dish_id": "margherita-pizza",
+      "name": "Margherita Pizza",
+      "description": "Wood-fired pizza with tomato, fresh mozzarella and basil.",
+      "price_usd": 18,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/italian/margherita-pizza.jpg"
+    }
+  ],
+  "vx_d1422bae": [
+    {
+      "dish_id": "green-papaya-salad",
+      "name": "Green Papaya Salad",
+      "description": "Shredded green papaya with tomatoes, long beans, chili, lime and peanuts.",
+      "price_usd": 10,
+      "spice_level": 3,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/thai/green-papaya-salad.jpg"
+    },
+    {
+      "dish_id": "mango-sticky-rice",
+      "name": "Mango Sticky Rice",
+      "description": "Sweet coconut sticky rice with ripe mango slices and toasted sesame.",
+      "price_usd": 9,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/thai/mango-sticky-rice.jpg"
+    },
+    {
+      "dish_id": "tom-yum-soup",
+      "name": "Tom Yum Soup",
+      "description": "Hot and sour lemongrass broth with shrimp, mushrooms, galangal and chili.",
+      "price_usd": 12,
+      "spice_level": 3,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "shellfish"
+      ],
+      "image": "dishes/thai/tom-yum-soup.jpg"
+    }
+  ],
+  "vx_12220308": [
+    {
+      "dish_id": "guacamole-and-chips",
+      "name": "Guacamole and Chips",
+      "description": "Chunky guacamole with lime, onion and jalapeño in a stone molcajete, with tortilla chips.",
+      "price_usd": 9,
+      "spice_level": 1,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/mexican/guacamole-and-chips.jpg"
+    },
+    {
+      "dish_id": "chicken-mole-enchiladas",
+      "name": "Chicken Mole Enchiladas",
+      "description": "Rolled corn tortillas filled with chicken, covered in dark mole sauce and crumbled queso fresco.",
+      "price_usd": 14,
+      "spice_level": 1,
+      "diet_tags": [],
+      "contains": [
+        "nuts",
+        "dairy"
+      ],
+      "image": "dishes/mexican/chicken-mole-enchiladas.jpg"
+    },
+    {
+      "dish_id": "shrimp-ceviche",
+      "name": "Shrimp Ceviche",
+      "description": "Lime-cured shrimp with tomato, cucumber, avocado and serrano chili, with tostadas.",
+      "price_usd": 13,
+      "spice_level": 2,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "shellfish"
+      ],
+      "image": "dishes/mexican/shrimp-ceviche.jpg"
+    }
+  ],
+  "vx_4bccf2fd": [
+    {
+      "dish_id": "green-papaya-salad",
+      "name": "Green Papaya Salad",
+      "description": "Shredded green papaya with tomatoes, long beans, chili, lime and peanuts.",
+      "price_usd": 10,
+      "spice_level": 3,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/thai/green-papaya-salad.jpg"
+    },
+    {
+      "dish_id": "holy-basil-chicken",
+      "name": "Holy Basil Chicken",
+      "description": "Wok-fried minced chicken with holy basil, chili and garlic, with a fried egg and rice.",
+      "price_usd": 15,
+      "spice_level": 2,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/thai/holy-basil-chicken.jpg"
+    },
+    {
+      "dish_id": "mango-sticky-rice",
+      "name": "Mango Sticky Rice",
+      "description": "Sweet coconut sticky rice with ripe mango slices and toasted sesame.",
+      "price_usd": 9,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/thai/mango-sticky-rice.jpg"
+    }
+  ],
+  "vx_2ac1064c": [
+    {
+      "dish_id": "grilled-vegetable-plate",
+      "name": "Grilled Vegetable Plate",
+      "description": "Charred seasonal vegetables with lemon, herbs and quinoa.",
+      "price_usd": 19,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/seafood/grilled-vegetable-plate.jpg"
+    },
+    {
+      "dish_id": "lobster-roll",
+      "name": "Lobster Roll",
+      "description": "Chilled lobster in a buttered brioche roll with chives.",
+      "price_usd": 32,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "shellfish",
+        "dairy"
+      ],
+      "image": "dishes/seafood/lobster-roll.jpg"
+    },
+    {
+      "dish_id": "seared-ahi-tuna",
+      "name": "Seared Ahi Tuna",
+      "description": "Sesame-crusted ahi tuna seared rare, sliced, with wasabi and greens.",
+      "price_usd": 30,
+      "spice_level": 1,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/seafood/seared-ahi-tuna.jpg"
+    }
+  ],
+  "vx_dbe8ef89": [
+    {
+      "dish_id": "vegetable-biryani",
+      "name": "Vegetable Biryani",
+      "description": "Fragrant basmati rice layered with vegetables, saffron, fried onions and cashews.",
+      "price_usd": 22,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/indian/vegetable-biryani.jpg"
+    },
+    {
+      "dish_id": "lamb-vindaloo",
+      "name": "Lamb Vindaloo",
+      "description": "Lamb braised in a fiery red chili and vinegar curry.",
+      "price_usd": 29,
+      "spice_level": 3,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/indian/lamb-vindaloo.jpg"
+    },
+    {
+      "dish_id": "butter-chicken",
+      "name": "Butter Chicken",
+      "description": "Tandoori chicken in a creamy tomato and butter sauce, with basmati rice.",
+      "price_usd": 27,
+      "spice_level": 1,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/indian/butter-chicken.jpg"
+    }
+  ],
+  "vx_0f794665": [
+    {
+      "dish_id": "lemongrass-tofu-banh-mi",
+      "name": "Lemongrass Tofu Banh Mi",
+      "description": "Crusty baguette with lemongrass tofu, pickled carrot and daikon, cilantro and chili.",
+      "price_usd": 8,
+      "spice_level": 1,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/vietnamese/lemongrass-tofu-banh-mi.jpg"
+    },
+    {
+      "dish_id": "bun-cha",
+      "name": "Bun Cha",
+      "description": "Grilled pork patties with rice vermicelli, fresh herbs and dipping sauce.",
+      "price_usd": 12,
+      "spice_level": 1,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/vietnamese/bun-cha.jpg"
+    },
+    {
+      "dish_id": "grilled-pork-banh-mi",
+      "name": "Grilled Pork Banh Mi",
+      "description": "Crusty baguette with grilled pork, pickled carrot and daikon, cilantro and chili.",
+      "price_usd": 9,
+      "spice_level": 1,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/vietnamese/grilled-pork-banh-mi.jpg"
+    }
+  ],
+  "vx_c4bc6c48": [
+    {
+      "dish_id": "ratatouille",
+      "name": "Ratatouille",
+      "description": "A Provençal stew of eggplant, zucchini, peppers and tomato with herbs.",
+      "price_usd": 48,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/french/ratatouille.jpg"
+    },
+    {
+      "dish_id": "french-onion-soup",
+      "name": "French Onion Soup",
+      "description": "Caramelized onion soup under a crouton of melted gruyère.",
+      "price_usd": 28,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/french/french-onion-soup.jpg"
+    },
+    {
+      "dish_id": "moules-marinieres",
+      "name": "Moules Marinières",
+      "description": "Mussels steamed in white wine, garlic and shallots, with crusty bread.",
+      "price_usd": 56,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "shellfish",
+        "dairy"
+      ],
+      "image": "dishes/french/moules-marinieres.jpg"
+    }
+  ],
+  "vx_e44c5956": [
+    {
+      "dish_id": "ratatouille",
+      "name": "Ratatouille",
+      "description": "A Provençal stew of eggplant, zucchini, peppers and tomato with herbs.",
+      "price_usd": 34,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/french/ratatouille.jpg"
+    },
+    {
+      "dish_id": "french-onion-soup",
+      "name": "French Onion Soup",
+      "description": "Caramelized onion soup under a crouton of melted gruyère.",
+      "price_usd": 20,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/french/french-onion-soup.jpg"
+    },
+    {
+      "dish_id": "coq-au-vin",
+      "name": "Coq au Vin",
+      "description": "Chicken braised in red wine with mushrooms, pearl onions and bacon.",
+      "price_usd": 45,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/french/coq-au-vin.jpg"
+    }
+  ],
+  "vx_8e757caf": [
+    {
+      "dish_id": "roasted-mushroom-tacos",
+      "name": "Roasted Mushroom Tacos",
+      "description": "Corn tortillas with roasted mushrooms, salsa verde, pickled red onion and cilantro.",
+      "price_usd": 13,
+      "spice_level": 1,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/mexican/roasted-mushroom-tacos.jpg"
+    },
+    {
+      "dish_id": "shrimp-ceviche",
+      "name": "Shrimp Ceviche",
+      "description": "Lime-cured shrimp with tomato, cucumber, avocado and serrano chili, with tostadas.",
+      "price_usd": 16,
+      "spice_level": 2,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "shellfish"
+      ],
+      "image": "dishes/mexican/shrimp-ceviche.jpg"
+    },
+    {
+      "dish_id": "churros",
+      "name": "Churros",
+      "description": "Cinnamon-sugar churros with a cup of warm chocolate sauce.",
+      "price_usd": 8,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/mexican/churros.jpg"
+    }
+  ],
+  "vx_04ec9e3f": [
+    {
+      "dish_id": "creme-brulee",
+      "name": "Crème Brûlée",
+      "description": "Vanilla custard with a caramelized sugar crust in a ramekin.",
+      "price_usd": 24,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/french/creme-brulee.jpg"
+    },
+    {
+      "dish_id": "french-onion-soup",
+      "name": "French Onion Soup",
+      "description": "Caramelized onion soup under a crouton of melted gruyère.",
+      "price_usd": 28,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/french/french-onion-soup.jpg"
+    },
+    {
+      "dish_id": "moules-marinieres",
+      "name": "Moules Marinières",
+      "description": "Mussels steamed in white wine, garlic and shallots, with crusty bread.",
+      "price_usd": 56,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "shellfish",
+        "dairy"
+      ],
+      "image": "dishes/french/moules-marinieres.jpg"
+    }
+  ],
+  "vx_01de6616": [
+    {
+      "dish_id": "mango-sticky-rice",
+      "name": "Mango Sticky Rice",
+      "description": "Sweet coconut sticky rice with ripe mango slices and toasted sesame.",
+      "price_usd": 9,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/thai/mango-sticky-rice.jpg"
+    },
+    {
+      "dish_id": "green-curry-with-tofu",
+      "name": "Green Curry with Tofu",
+      "description": "Coconut green curry with tofu, Thai eggplant, bamboo shoots and basil, with jasmine rice.",
+      "price_usd": 15,
+      "spice_level": 3,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/thai/green-curry-with-tofu.jpg"
+    },
+    {
+      "dish_id": "green-papaya-salad",
+      "name": "Green Papaya Salad",
+      "description": "Shredded green papaya with tomatoes, long beans, chili, lime and peanuts.",
+      "price_usd": 10,
+      "spice_level": 3,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/thai/green-papaya-salad.jpg"
+    }
+  ],
+  "vx_089c31be": [
+    {
+      "dish_id": "mango-sticky-rice",
+      "name": "Mango Sticky Rice",
+      "description": "Sweet coconut sticky rice with ripe mango slices and toasted sesame.",
+      "price_usd": 13,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/thai/mango-sticky-rice.jpg"
+    },
+    {
+      "dish_id": "green-curry-with-tofu",
+      "name": "Green Curry with Tofu",
+      "description": "Coconut green curry with tofu, Thai eggplant, bamboo shoots and basil, with jasmine rice.",
+      "price_usd": 21,
+      "spice_level": 3,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/thai/green-curry-with-tofu.jpg"
+    },
+    {
+      "dish_id": "green-papaya-salad",
+      "name": "Green Papaya Salad",
+      "description": "Shredded green papaya with tomatoes, long beans, chili, lime and peanuts.",
+      "price_usd": 14,
+      "spice_level": 3,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/thai/green-papaya-salad.jpg"
+    }
+  ],
+  "vx_fdaecc44": [
+    {
+      "dish_id": "mezze-platter",
+      "name": "Mezze Platter",
+      "description": "Hummus, baba ghanoush, muhammara, olives and warm pita.",
+      "price_usd": 14,
+      "spice_level": 1,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/mediterranean/mezze-platter.jpg"
+    },
+    {
+      "dish_id": "greek-salad",
+      "name": "Greek Salad",
+      "description": "Tomato, cucumber, red onion, olives and a slab of feta with oregano.",
+      "price_usd": 10,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/mediterranean/greek-salad.jpg"
+    },
+    {
+      "dish_id": "shakshuka",
+      "name": "Shakshuka",
+      "description": "Eggs poached in a spiced tomato and pepper sauce in a skillet, with bread.",
+      "price_usd": 12,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/mediterranean/shakshuka.jpg"
+    }
+  ],
+  "vx_629f789c": [
+    {
+      "dish_id": "grilled-vegetable-plate",
+      "name": "Grilled Vegetable Plate",
+      "description": "Charred seasonal vegetables with lemon, herbs and quinoa.",
+      "price_usd": 19,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/seafood/grilled-vegetable-plate.jpg"
+    },
+    {
+      "dish_id": "seared-ahi-tuna",
+      "name": "Seared Ahi Tuna",
+      "description": "Sesame-crusted ahi tuna seared rare, sliced, with wasabi and greens.",
+      "price_usd": 30,
+      "spice_level": 1,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/seafood/seared-ahi-tuna.jpg"
+    },
+    {
+      "dish_id": "grilled-salmon",
+      "name": "Grilled Salmon",
+      "description": "A grilled salmon fillet with lemon, capers and roasted vegetables.",
+      "price_usd": 28,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/seafood/grilled-salmon.jpg"
+    }
+  ],
+  "vx_e3cc8d1b": [
+    {
+      "dish_id": "coq-au-vin",
+      "name": "Coq au Vin",
+      "description": "Chicken braised in red wine with mushrooms, pearl onions and bacon.",
+      "price_usd": 45,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/french/coq-au-vin.jpg"
+    },
+    {
+      "dish_id": "french-onion-soup",
+      "name": "French Onion Soup",
+      "description": "Caramelized onion soup under a crouton of melted gruyère.",
+      "price_usd": 20,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/french/french-onion-soup.jpg"
+    },
+    {
+      "dish_id": "ratatouille",
+      "name": "Ratatouille",
+      "description": "A Provençal stew of eggplant, zucchini, peppers and tomato with herbs.",
+      "price_usd": 34,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/french/ratatouille.jpg"
+    }
+  ],
+  "vx_fc9f61d4": [
+    {
+      "dish_id": "wedge-salad",
+      "name": "Wedge Salad",
+      "description": "Iceberg lettuce wedge with blue cheese dressing, bacon, tomato and chives.",
+      "price_usd": 32,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/steakhouse/wedge-salad.jpg"
+    },
+    {
+      "dish_id": "grilled-portobello-steak",
+      "name": "Grilled Portobello Steak",
+      "description": "A thick grilled portobello mushroom with chimichurri and roasted potatoes.",
+      "price_usd": 60,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/steakhouse/grilled-portobello-steak.jpg"
+    },
+    {
+      "dish_id": "creamed-spinach",
+      "name": "Creamed Spinach",
+      "description": "Spinach in a nutmeg cream sauce.",
+      "price_usd": 24,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/steakhouse/creamed-spinach.jpg"
+    }
+  ],
+  "vx_ac581acc": [
+    {
+      "dish_id": "black-bean-burger",
+      "name": "Black Bean Burger",
+      "description": "A black bean and quinoa patty with avocado, lettuce and tomato.",
+      "price_usd": 11,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/burgers/black-bean-burger.jpg"
+    },
+    {
+      "dish_id": "classic-cheeseburger",
+      "name": "Classic Cheeseburger",
+      "description": "A smashed beef patty with American cheese, pickles, onion and special sauce.",
+      "price_usd": 11,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/burgers/classic-cheeseburger.jpg"
+    },
+    {
+      "dish_id": "spicy-chicken-sandwich",
+      "name": "Spicy Chicken Sandwich",
+      "description": "A crispy fried chicken thigh with hot honey, slaw and pickles.",
+      "price_usd": 12,
+      "spice_level": 2,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/burgers/spicy-chicken-sandwich.jpg"
+    }
+  ],
+  "vx_8d155cb6": [
+    {
+      "dish_id": "penne-arrabbiata",
+      "name": "Penne Arrabbiata",
+      "description": "Penne in a spicy garlic and tomato sauce with chili flakes and parsley.",
+      "price_usd": 34,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/italian/penne-arrabbiata.jpg"
+    },
+    {
+      "dish_id": "tiramisu",
+      "name": "Tiramisu",
+      "description": "Espresso-soaked ladyfingers layered with mascarpone and cocoa.",
+      "price_usd": 22,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/italian/tiramisu.jpg"
+    },
+    {
+      "dish_id": "linguine-alle-vongole",
+      "name": "Linguine alle Vongole",
+      "description": "Linguine with clams, garlic, white wine and parsley.",
+      "price_usd": 52,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "shellfish"
+      ],
+      "image": "dishes/italian/linguine-alle-vongole.jpg"
+    }
+  ],
+  "vx_cda7b277": [
+    {
+      "dish_id": "tacos-al-pastor",
+      "name": "Tacos al Pastor",
+      "description": "Three corn tortillas with spit-roasted pork, pineapple, onion and cilantro.",
+      "price_usd": 20,
+      "spice_level": 1,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/mexican/tacos-al-pastor.jpg"
+    },
+    {
+      "dish_id": "chicken-mole-enchiladas",
+      "name": "Chicken Mole Enchiladas",
+      "description": "Rolled corn tortillas filled with chicken, covered in dark mole sauce and crumbled queso fresco.",
+      "price_usd": 25,
+      "spice_level": 1,
+      "diet_tags": [],
+      "contains": [
+        "nuts",
+        "dairy"
+      ],
+      "image": "dishes/mexican/chicken-mole-enchiladas.jpg"
+    },
+    {
+      "dish_id": "guacamole-and-chips",
+      "name": "Guacamole and Chips",
+      "description": "Chunky guacamole with lime, onion and jalapeño in a stone molcajete, with tortilla chips.",
+      "price_usd": 15,
+      "spice_level": 1,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/mexican/guacamole-and-chips.jpg"
+    }
+  ],
+  "vx_4d237b1a": [
+    {
+      "dish_id": "chana-masala",
+      "name": "Chana Masala",
+      "description": "Chickpeas simmered in a spiced tomato and onion gravy, garnished with cilantro.",
+      "price_usd": 11,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/indian/chana-masala.jpg"
+    },
+    {
+      "dish_id": "palak-paneer",
+      "name": "Palak Paneer",
+      "description": "Cubes of fresh paneer cheese in a smooth spiced spinach sauce.",
+      "price_usd": 13,
+      "spice_level": 1,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/indian/palak-paneer.jpg"
+    },
+    {
+      "dish_id": "butter-chicken",
+      "name": "Butter Chicken",
+      "description": "Tandoori chicken in a creamy tomato and butter sauce, with basmati rice.",
+      "price_usd": 15,
+      "spice_level": 1,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/indian/butter-chicken.jpg"
+    }
+  ],
+  "vx_95a0252d": [
+    {
+      "dish_id": "smashed-cucumber-salad",
+      "name": "Smashed Cucumber Salad",
+      "description": "Smashed cucumbers with garlic, chili oil and black vinegar.",
+      "price_usd": 9,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/sichuan/smashed-cucumber-salad.jpg"
+    },
+    {
+      "dish_id": "dan-dan-noodles",
+      "name": "Dan Dan Noodles",
+      "description": "Wheat noodles with spicy minced pork, chili oil, sesame paste, crushed peanuts and scallions.",
+      "price_usd": 13,
+      "spice_level": 3,
+      "diet_tags": [],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/sichuan/dan-dan-noodles.jpg"
+    },
+    {
+      "dish_id": "chongqing-chili-chicken",
+      "name": "Chongqing Chili Chicken",
+      "description": "Crispy fried chicken pieces buried in a pile of dried red chilies and Sichuan peppercorns.",
+      "price_usd": 18,
+      "spice_level": 3,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/sichuan/chongqing-chili-chicken.jpg"
+    }
+  ],
+  "vx_90990b89": [
+    {
+      "dish_id": "rice-noodle-ramen",
+      "name": "Rice Noodle Ramen",
+      "description": "Chicken broth with rice noodles, chashu pork, a soft-boiled egg and scallions.",
+      "price_usd": 17,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/ramen/rice-noodle-ramen.jpg"
+    },
+    {
+      "dish_id": "shoyu-ramen",
+      "name": "Shoyu Ramen",
+      "description": "Clear soy sauce chicken broth with chashu, bamboo shoots and scallions.",
+      "price_usd": 16,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/ramen/shoyu-ramen.jpg"
+    },
+    {
+      "dish_id": "vegan-tantanmen",
+      "name": "Vegan Tantanmen",
+      "description": "Sesame and soy milk broth with chili oil, tofu crumble and bok choy.",
+      "price_usd": 16,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/ramen/vegan-tantanmen.jpg"
+    }
+  ],
+  "vx_84350407": [
+    {
+      "dish_id": "vegetable-biryani",
+      "name": "Vegetable Biryani",
+      "description": "Fragrant basmati rice layered with vegetables, saffron, fried onions and cashews.",
+      "price_usd": 13,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/indian/vegetable-biryani.jpg"
+    },
+    {
+      "dish_id": "garlic-naan",
+      "name": "Garlic Naan",
+      "description": "Tandoor-baked flatbread brushed with garlic butter and cilantro.",
+      "price_usd": 4,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/indian/garlic-naan.jpg"
+    },
+    {
+      "dish_id": "lamb-vindaloo",
+      "name": "Lamb Vindaloo",
+      "description": "Lamb braised in a fiery red chili and vinegar curry.",
+      "price_usd": 17,
+      "spice_level": 3,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/indian/lamb-vindaloo.jpg"
+    }
+  ],
+  "vx_b1d279be": [
+    {
+      "dish_id": "penne-arrabbiata",
+      "name": "Penne Arrabbiata",
+      "description": "Penne in a spicy garlic and tomato sauce with chili flakes and parsley.",
+      "price_usd": 24,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/italian/penne-arrabbiata.jpg"
+    },
+    {
+      "dish_id": "porcini-risotto",
+      "name": "Porcini Risotto",
+      "description": "Creamy arborio rice with porcini mushrooms and parmesan.",
+      "price_usd": 34,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/italian/porcini-risotto.jpg"
+    },
+    {
+      "dish_id": "margherita-pizza",
+      "name": "Margherita Pizza",
+      "description": "Wood-fired pizza with tomato, fresh mozzarella and basil.",
+      "price_usd": 25,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/italian/margherita-pizza.jpg"
+    }
+  ],
+  "vx_9789b4b2": [
+    {
+      "dish_id": "avocado-cucumber-roll",
+      "name": "Avocado Cucumber Roll",
+      "description": "Avocado and cucumber rolled in seasoned rice and nori, with sesame.",
+      "price_usd": 18,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/sushi/avocado-cucumber-roll.jpg"
+    },
+    {
+      "dish_id": "spicy-tuna-roll",
+      "name": "Spicy Tuna Roll",
+      "description": "Tuna, spicy mayo, cucumber and scallion, topped with sesame seeds.",
+      "price_usd": 28,
+      "spice_level": 2,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/sushi/spicy-tuna-roll.jpg"
+    },
+    {
+      "dish_id": "dragon-roll",
+      "name": "Dragon Roll",
+      "description": "Shrimp tempura roll topped with sliced avocado, eel and eel sauce.",
+      "price_usd": 38,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "shellfish"
+      ],
+      "image": "dishes/sushi/dragon-roll.jpg"
+    }
+  ],
+  "vx_722c7945": [
+    {
+      "dish_id": "churros",
+      "name": "Churros",
+      "description": "Cinnamon-sugar churros with a cup of warm chocolate sauce.",
+      "price_usd": 8,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/mexican/churros.jpg"
+    },
+    {
+      "dish_id": "shrimp-ceviche",
+      "name": "Shrimp Ceviche",
+      "description": "Lime-cured shrimp with tomato, cucumber, avocado and serrano chili, with tostadas.",
+      "price_usd": 16,
+      "spice_level": 2,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "shellfish"
+      ],
+      "image": "dishes/mexican/shrimp-ceviche.jpg"
+    },
+    {
+      "dish_id": "chicken-mole-enchiladas",
+      "name": "Chicken Mole Enchiladas",
+      "description": "Rolled corn tortillas filled with chicken, covered in dark mole sauce and crumbled queso fresco.",
+      "price_usd": 18,
+      "spice_level": 1,
+      "diet_tags": [],
+      "contains": [
+        "nuts",
+        "dairy"
+      ],
+      "image": "dishes/mexican/chicken-mole-enchiladas.jpg"
+    }
+  ],
+  "vx_92465086": [
+    {
+      "dish_id": "vegetable-biryani",
+      "name": "Vegetable Biryani",
+      "description": "Fragrant basmati rice layered with vegetables, saffron, fried onions and cashews.",
+      "price_usd": 16,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/indian/vegetable-biryani.jpg"
+    },
+    {
+      "dish_id": "palak-paneer",
+      "name": "Palak Paneer",
+      "description": "Cubes of fresh paneer cheese in a smooth spiced spinach sauce.",
+      "price_usd": 16,
+      "spice_level": 1,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/indian/palak-paneer.jpg"
+    },
+    {
+      "dish_id": "lamb-vindaloo",
+      "name": "Lamb Vindaloo",
+      "description": "Lamb braised in a fiery red chili and vinegar curry.",
+      "price_usd": 21,
+      "spice_level": 3,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/indian/lamb-vindaloo.jpg"
+    }
+  ],
+  "vx_cd833802": [
+    {
+      "dish_id": "grilled-pork-belly",
+      "name": "Grilled Pork Belly",
+      "description": "Thick slices of pork belly grilled at the table, with sesame salt and lettuce wraps.",
+      "price_usd": 36,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/korean/grilled-pork-belly.jpg"
+    },
+    {
+      "dish_id": "galbi",
+      "name": "Galbi",
+      "description": "Grilled marinated beef short ribs with lettuce wraps and small side dishes.",
+      "price_usd": 45,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/korean/galbi.jpg"
+    },
+    {
+      "dish_id": "korean-fried-chicken",
+      "name": "Korean Fried Chicken",
+      "description": "Double-fried chicken wings glazed in sweet and spicy gochujang, with sesame seeds.",
+      "price_usd": 25,
+      "spice_level": 2,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/korean/korean-fried-chicken.jpg"
+    }
+  ],
+  "vx_8a987da6": [
+    {
+      "dish_id": "lobster-roll",
+      "name": "Lobster Roll",
+      "description": "Chilled lobster in a buttered brioche roll with chives.",
+      "price_usd": 45,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "shellfish",
+        "dairy"
+      ],
+      "image": "dishes/seafood/lobster-roll.jpg"
+    },
+    {
+      "dish_id": "cioppino",
+      "name": "Cioppino",
+      "description": "A tomato seafood stew with crab, shrimp, clams, mussels and fish.",
+      "price_usd": 50,
+      "spice_level": 1,
+      "diet_tags": [],
+      "contains": [
+        "shellfish"
+      ],
+      "image": "dishes/seafood/cioppino.jpg"
+    },
+    {
+      "dish_id": "grilled-vegetable-plate",
+      "name": "Grilled Vegetable Plate",
+      "description": "Charred seasonal vegetables with lemon, herbs and quinoa.",
+      "price_usd": 27,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/seafood/grilled-vegetable-plate.jpg"
+    }
+  ],
+  "vx_6e1a527c": [
+    {
+      "dish_id": "buffalo-cauliflower",
+      "name": "Buffalo Cauliflower",
+      "description": "Crispy cauliflower bites tossed in buffalo sauce, with celery.",
+      "price_usd": 10,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/vegan/buffalo-cauliflower.jpg"
+    },
+    {
+      "dish_id": "buddha-bowl",
+      "name": "Buddha Bowl",
+      "description": "Quinoa, roasted sweet potato, chickpeas, kale and tahini dressing.",
+      "price_usd": 12,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/vegan/buddha-bowl.jpg"
+    },
+    {
+      "dish_id": "plant-burger",
+      "name": "Plant Burger",
+      "description": "A plant-based patty with dairy-free cheese, lettuce, tomato and pickles.",
+      "price_usd": 13,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/vegan/plant-burger.jpg"
+    }
+  ],
+  "vx_bafe25b9": [
+    {
+      "dish_id": "smashed-cucumber-salad",
+      "name": "Smashed Cucumber Salad",
+      "description": "Smashed cucumbers with garlic, chili oil and black vinegar.",
+      "price_usd": 9,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/sichuan/smashed-cucumber-salad.jpg"
+    },
+    {
+      "dish_id": "boiled-fish-in-chili-oil",
+      "name": "Boiled Fish in Chili Oil",
+      "description": "Tender white fish fillets in a bowl of red chili oil broth with peppercorns and napa cabbage.",
+      "price_usd": 24,
+      "spice_level": 3,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/sichuan/boiled-fish-in-chili-oil.jpg"
+    },
+    {
+      "dish_id": "dry-fried-green-beans",
+      "name": "Dry-Fried Green Beans",
+      "description": "Blistered green beans with garlic, dried chili and preserved vegetables.",
+      "price_usd": 12,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/sichuan/dry-fried-green-beans.jpg"
+    }
+  ],
+  "vx_a24291f1": [
+    {
+      "dish_id": "vegetable-pho",
+      "name": "Vegetable Pho",
+      "description": "Star anise vegetable broth with rice noodles, tofu, mushrooms and herbs.",
+      "price_usd": 14,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/vietnamese/vegetable-pho.jpg"
+    },
+    {
+      "dish_id": "beef-pho",
+      "name": "Beef Pho",
+      "description": "Slow-simmered beef broth with rice noodles, rare beef, fresh herbs and lime.",
+      "price_usd": 15,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/vietnamese/beef-pho.jpg"
+    },
+    {
+      "dish_id": "bun-cha",
+      "name": "Bun Cha",
+      "description": "Grilled pork patties with rice vermicelli, fresh herbs and dipping sauce.",
+      "price_usd": 15,
+      "spice_level": 1,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/vietnamese/bun-cha.jpg"
+    }
+  ],
+  "vx_b8a96610": [
+    {
+      "dish_id": "penne-arrabbiata",
+      "name": "Penne Arrabbiata",
+      "description": "Penne in a spicy garlic and tomato sauce with chili flakes and parsley.",
+      "price_usd": 24,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/italian/penne-arrabbiata.jpg"
+    },
+    {
+      "dish_id": "linguine-alle-vongole",
+      "name": "Linguine alle Vongole",
+      "description": "Linguine with clams, garlic, white wine and parsley.",
+      "price_usd": 36,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "shellfish"
+      ],
+      "image": "dishes/italian/linguine-alle-vongole.jpg"
+    },
+    {
+      "dish_id": "spaghetti-carbonara",
+      "name": "Spaghetti Carbonara",
+      "description": "Spaghetti with guanciale, egg yolk, pecorino and black pepper.",
+      "price_usd": 31,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/italian/spaghetti-carbonara.jpg"
+    }
+  ],
+  "vx_8890e7e5": [
+    {
+      "dish_id": "salmon-sashimi",
+      "name": "Salmon Sashimi",
+      "description": "Thick-cut slices of fresh salmon with shiso leaf and shredded daikon.",
+      "price_usd": 22,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/sushi/salmon-sashimi.jpg"
+    },
+    {
+      "dish_id": "omakase-nigiri-set",
+      "name": "Omakase Nigiri Set",
+      "description": "The chef's selection of eight nigiri: tuna, salmon, yellowtail and seasonal fish.",
+      "price_usd": 48,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/sushi/omakase-nigiri-set.jpg"
+    },
+    {
+      "dish_id": "avocado-cucumber-roll",
+      "name": "Avocado Cucumber Roll",
+      "description": "Avocado and cucumber rolled in seasoned rice and nori, with sesame.",
+      "price_usd": 9,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/sushi/avocado-cucumber-roll.jpg"
+    }
+  ],
+  "vx_9fbb5635": [
+    {
+      "dish_id": "boiled-fish-in-chili-oil",
+      "name": "Boiled Fish in Chili Oil",
+      "description": "Tender white fish fillets in a bowl of red chili oil broth with peppercorns and napa cabbage.",
+      "price_usd": 24,
+      "spice_level": 3,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/sichuan/boiled-fish-in-chili-oil.jpg"
+    },
+    {
+      "dish_id": "kung-pao-chicken",
+      "name": "Kung Pao Chicken",
+      "description": "Diced chicken wok-fried with dried red chilies, peanuts, scallions and Sichuan peppercorn.",
+      "price_usd": 17,
+      "spice_level": 2,
+      "diet_tags": [],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/sichuan/kung-pao-chicken.jpg"
+    },
+    {
+      "dish_id": "chongqing-chili-chicken",
+      "name": "Chongqing Chili Chicken",
+      "description": "Crispy fried chicken pieces buried in a pile of dried red chilies and Sichuan peppercorns.",
+      "price_usd": 18,
+      "spice_level": 3,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/sichuan/chongqing-chili-chicken.jpg"
+    }
+  ],
+  "vx_01718b77": [
+    {
+      "dish_id": "vegetable-biryani",
+      "name": "Vegetable Biryani",
+      "description": "Fragrant basmati rice layered with vegetables, saffron, fried onions and cashews.",
+      "price_usd": 13,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/indian/vegetable-biryani.jpg"
+    },
+    {
+      "dish_id": "lamb-vindaloo",
+      "name": "Lamb Vindaloo",
+      "description": "Lamb braised in a fiery red chili and vinegar curry.",
+      "price_usd": 17,
+      "spice_level": 3,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/indian/lamb-vindaloo.jpg"
+    },
+    {
+      "dish_id": "butter-chicken",
+      "name": "Butter Chicken",
+      "description": "Tandoori chicken in a creamy tomato and butter sauce, with basmati rice.",
+      "price_usd": 15,
+      "spice_level": 1,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/indian/butter-chicken.jpg"
+    }
+  ],
+  "vx_e5b32be0": [
+    {
+      "dish_id": "filet-mignon",
+      "name": "Filet Mignon",
+      "description": "An 8 oz center-cut filet mignon with red wine jus.",
+      "price_usd": 81,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/steakhouse/filet-mignon.jpg"
+    },
+    {
+      "dish_id": "wedge-salad",
+      "name": "Wedge Salad",
+      "description": "Iceberg lettuce wedge with blue cheese dressing, bacon, tomato and chives.",
+      "price_usd": 22,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/steakhouse/wedge-salad.jpg"
+    },
+    {
+      "dish_id": "creamed-spinach",
+      "name": "Creamed Spinach",
+      "description": "Spinach in a nutmeg cream sauce.",
+      "price_usd": 17,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/steakhouse/creamed-spinach.jpg"
+    }
+  ],
+  "vx_4a01c520": [
+    {
+      "dish_id": "black-bean-burger",
+      "name": "Black Bean Burger",
+      "description": "A black bean and quinoa patty with avocado, lettuce and tomato.",
+      "price_usd": 11,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/burgers/black-bean-burger.jpg"
+    },
+    {
+      "dish_id": "truffle-fries",
+      "name": "Truffle Fries",
+      "description": "Shoestring fries with truffle oil, parmesan and herbs.",
+      "price_usd": 6,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/burgers/truffle-fries.jpg"
+    },
+    {
+      "dish_id": "bacon-bbq-burger",
+      "name": "Bacon BBQ Burger",
+      "description": "A beef patty with bacon, cheddar, crispy onions and barbecue sauce.",
+      "price_usd": 14,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/burgers/bacon-bbq-burger.jpg"
+    }
+  ],
+  "vx_36febe60": [
+    {
+      "dish_id": "vegan-tantanmen",
+      "name": "Vegan Tantanmen",
+      "description": "Sesame and soy milk broth with chili oil, tofu crumble and bok choy.",
+      "price_usd": 16,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/ramen/vegan-tantanmen.jpg"
+    },
+    {
+      "dish_id": "rice-noodle-ramen",
+      "name": "Rice Noodle Ramen",
+      "description": "Chicken broth with rice noodles, chashu pork, a soft-boiled egg and scallions.",
+      "price_usd": 17,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/ramen/rice-noodle-ramen.jpg"
+    },
+    {
+      "dish_id": "pork-gyoza",
+      "name": "Pork Gyoza",
+      "description": "Pan-fried pork and cabbage dumplings with a chili vinegar dip.",
+      "price_usd": 9,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/ramen/pork-gyoza.jpg"
+    }
+  ],
+  "vx_c8524514": [
+    {
+      "dish_id": "vegetable-pho",
+      "name": "Vegetable Pho",
+      "description": "Star anise vegetable broth with rice noodles, tofu, mushrooms and herbs.",
+      "price_usd": 11,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/vietnamese/vegetable-pho.jpg"
+    },
+    {
+      "dish_id": "fresh-spring-rolls",
+      "name": "Fresh Spring Rolls",
+      "description": "Rice paper rolls with shrimp, herbs and vermicelli, with peanut dipping sauce.",
+      "price_usd": 7,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "shellfish",
+        "nuts"
+      ],
+      "image": "dishes/vietnamese/fresh-spring-rolls.jpg"
+    },
+    {
+      "dish_id": "bun-cha",
+      "name": "Bun Cha",
+      "description": "Grilled pork patties with rice vermicelli, fresh herbs and dipping sauce.",
+      "price_usd": 12,
+      "spice_level": 1,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/vietnamese/bun-cha.jpg"
+    }
+  ],
+  "vx_cd5b4193": [
+    {
+      "dish_id": "black-bean-burger",
+      "name": "Black Bean Burger",
+      "description": "A black bean and quinoa patty with avocado, lettuce and tomato.",
+      "price_usd": 11,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/burgers/black-bean-burger.jpg"
+    },
+    {
+      "dish_id": "chocolate-milkshake",
+      "name": "Chocolate Milkshake",
+      "description": "A thick chocolate milkshake with whipped cream in a tall glass.",
+      "price_usd": 6,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/burgers/chocolate-milkshake.jpg"
+    },
+    {
+      "dish_id": "classic-cheeseburger",
+      "name": "Classic Cheeseburger",
+      "description": "A smashed beef patty with American cheese, pickles, onion and special sauce.",
+      "price_usd": 11,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/burgers/classic-cheeseburger.jpg"
+    }
+  ],
+  "vx_a0e7e002": [
+    {
+      "dish_id": "mapo-tofu",
+      "name": "Mapo Tofu",
+      "description": "Silken tofu and mushrooms in a fiery chili bean sauce with Sichuan peppercorn, with rice.",
+      "price_usd": 15,
+      "spice_level": 3,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/sichuan/mapo-tofu.jpg"
+    },
+    {
+      "dish_id": "boiled-fish-in-chili-oil",
+      "name": "Boiled Fish in Chili Oil",
+      "description": "Tender white fish fillets in a bowl of red chili oil broth with peppercorns and napa cabbage.",
+      "price_usd": 24,
+      "spice_level": 3,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/sichuan/boiled-fish-in-chili-oil.jpg"
+    },
+    {
+      "dish_id": "dry-fried-green-beans",
+      "name": "Dry-Fried Green Beans",
+      "description": "Blistered green beans with garlic, dried chili and preserved vegetables.",
+      "price_usd": 12,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/sichuan/dry-fried-green-beans.jpg"
+    }
+  ],
+  "vx_72b029ab": [
+    {
+      "dish_id": "grilled-salmon",
+      "name": "Grilled Salmon",
+      "description": "A grilled salmon fillet with lemon, capers and roasted vegetables.",
+      "price_usd": 39,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/seafood/grilled-salmon.jpg"
+    },
+    {
+      "dish_id": "grilled-vegetable-plate",
+      "name": "Grilled Vegetable Plate",
+      "description": "Charred seasonal vegetables with lemon, herbs and quinoa.",
+      "price_usd": 27,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/seafood/grilled-vegetable-plate.jpg"
+    },
+    {
+      "dish_id": "seared-ahi-tuna",
+      "name": "Seared Ahi Tuna",
+      "description": "Sesame-crusted ahi tuna seared rare, sliced, with wasabi and greens.",
+      "price_usd": 42,
+      "spice_level": 1,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/seafood/seared-ahi-tuna.jpg"
+    }
+  ],
+  "vx_66c63ad9": [
+    {
+      "dish_id": "chana-masala",
+      "name": "Chana Masala",
+      "description": "Chickpeas simmered in a spiced tomato and onion gravy, garnished with cilantro.",
+      "price_usd": 20,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/indian/chana-masala.jpg"
+    },
+    {
+      "dish_id": "lamb-vindaloo",
+      "name": "Lamb Vindaloo",
+      "description": "Lamb braised in a fiery red chili and vinegar curry.",
+      "price_usd": 29,
+      "spice_level": 3,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/indian/lamb-vindaloo.jpg"
+    },
+    {
+      "dish_id": "garlic-naan",
+      "name": "Garlic Naan",
+      "description": "Tandoor-baked flatbread brushed with garlic butter and cilantro.",
+      "price_usd": 7,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/indian/garlic-naan.jpg"
+    }
+  ],
+  "vx_a63532fa": [
+    {
+      "dish_id": "falafel-plate",
+      "name": "Falafel Plate",
+      "description": "Crispy chickpea falafel with hummus, tabbouleh, pickles and pita.",
+      "price_usd": 16,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/mediterranean/falafel-plate.jpg"
+    },
+    {
+      "dish_id": "lamb-kofta",
+      "name": "Lamb Kofta",
+      "description": "Grilled spiced lamb skewers with tzatziki and saffron rice.",
+      "price_usd": 22,
+      "spice_level": 1,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/mediterranean/lamb-kofta.jpg"
+    },
+    {
+      "dish_id": "shakshuka",
+      "name": "Shakshuka",
+      "description": "Eggs poached in a spiced tomato and pepper sauce in a skillet, with bread.",
+      "price_usd": 15,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/mediterranean/shakshuka.jpg"
+    }
+  ],
+  "vx_bfd589cb": [
+    {
+      "dish_id": "penne-arrabbiata",
+      "name": "Penne Arrabbiata",
+      "description": "Penne in a spicy garlic and tomato sauce with chili flakes and parsley.",
+      "price_usd": 34,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/italian/penne-arrabbiata.jpg"
+    },
+    {
+      "dish_id": "porcini-risotto",
+      "name": "Porcini Risotto",
+      "description": "Creamy arborio rice with porcini mushrooms and parmesan.",
+      "price_usd": 48,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/italian/porcini-risotto.jpg"
+    },
+    {
+      "dish_id": "linguine-alle-vongole",
+      "name": "Linguine alle Vongole",
+      "description": "Linguine with clams, garlic, white wine and parsley.",
+      "price_usd": 52,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "shellfish"
+      ],
+      "image": "dishes/italian/linguine-alle-vongole.jpg"
+    }
+  ],
+  "vx_0ab9d541": [
+    {
+      "dish_id": "falafel-plate",
+      "name": "Falafel Plate",
+      "description": "Crispy chickpea falafel with hummus, tabbouleh, pickles and pita.",
+      "price_usd": 16,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/mediterranean/falafel-plate.jpg"
+    },
+    {
+      "dish_id": "lamb-kofta",
+      "name": "Lamb Kofta",
+      "description": "Grilled spiced lamb skewers with tzatziki and saffron rice.",
+      "price_usd": 22,
+      "spice_level": 1,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/mediterranean/lamb-kofta.jpg"
+    },
+    {
+      "dish_id": "shakshuka",
+      "name": "Shakshuka",
+      "description": "Eggs poached in a spiced tomato and pepper sauce in a skillet, with bread.",
+      "price_usd": 15,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/mediterranean/shakshuka.jpg"
+    }
+  ],
+  "vx_aa518a98": [
+    {
+      "dish_id": "dry-fried-green-beans",
+      "name": "Dry-Fried Green Beans",
+      "description": "Blistered green beans with garlic, dried chili and preserved vegetables.",
+      "price_usd": 12,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/sichuan/dry-fried-green-beans.jpg"
+    },
+    {
+      "dish_id": "kung-pao-chicken",
+      "name": "Kung Pao Chicken",
+      "description": "Diced chicken wok-fried with dried red chilies, peanuts, scallions and Sichuan peppercorn.",
+      "price_usd": 17,
+      "spice_level": 2,
+      "diet_tags": [],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/sichuan/kung-pao-chicken.jpg"
+    },
+    {
+      "dish_id": "chongqing-chili-chicken",
+      "name": "Chongqing Chili Chicken",
+      "description": "Crispy fried chicken pieces buried in a pile of dried red chilies and Sichuan peppercorns.",
+      "price_usd": 18,
+      "spice_level": 3,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/sichuan/chongqing-chili-chicken.jpg"
+    }
+  ],
+  "vx_a6d76696": [
+    {
+      "dish_id": "moules-marinieres",
+      "name": "Moules Marinières",
+      "description": "Mussels steamed in white wine, garlic and shallots, with crusty bread.",
+      "price_usd": 39,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "shellfish",
+        "dairy"
+      ],
+      "image": "dishes/french/moules-marinieres.jpg"
+    },
+    {
+      "dish_id": "coq-au-vin",
+      "name": "Coq au Vin",
+      "description": "Chicken braised in red wine with mushrooms, pearl onions and bacon.",
+      "price_usd": 45,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/french/coq-au-vin.jpg"
+    },
+    {
+      "dish_id": "steak-frites",
+      "name": "Steak Frites",
+      "description": "Grilled hanger steak with herb butter and a pile of crispy fries.",
+      "price_usd": 48,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/french/steak-frites.jpg"
+    }
+  ],
+  "vx_213e125f": [
+    {
+      "dish_id": "vegetable-pho",
+      "name": "Vegetable Pho",
+      "description": "Star anise vegetable broth with rice noodles, tofu, mushrooms and herbs.",
+      "price_usd": 14,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/vietnamese/vegetable-pho.jpg"
+    },
+    {
+      "dish_id": "beef-pho",
+      "name": "Beef Pho",
+      "description": "Slow-simmered beef broth with rice noodles, rare beef, fresh herbs and lime.",
+      "price_usd": 15,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/vietnamese/beef-pho.jpg"
+    },
+    {
+      "dish_id": "lemongrass-tofu-banh-mi",
+      "name": "Lemongrass Tofu Banh Mi",
+      "description": "Crusty baguette with lemongrass tofu, pickled carrot and daikon, cilantro and chili.",
+      "price_usd": 10,
+      "spice_level": 1,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/vietnamese/lemongrass-tofu-banh-mi.jpg"
+    }
+  ],
+  "vx_c8e1c0b3": [
+    {
+      "dish_id": "roasted-mushroom-tacos",
+      "name": "Roasted Mushroom Tacos",
+      "description": "Corn tortillas with roasted mushrooms, salsa verde, pickled red onion and cilantro.",
+      "price_usd": 18,
+      "spice_level": 1,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/mexican/roasted-mushroom-tacos.jpg"
+    },
+    {
+      "dish_id": "churros",
+      "name": "Churros",
+      "description": "Cinnamon-sugar churros with a cup of warm chocolate sauce.",
+      "price_usd": 11,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/mexican/churros.jpg"
+    },
+    {
+      "dish_id": "tacos-al-pastor",
+      "name": "Tacos al Pastor",
+      "description": "Three corn tortillas with spit-roasted pork, pineapple, onion and cilantro.",
+      "price_usd": 20,
+      "spice_level": 1,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/mexican/tacos-al-pastor.jpg"
+    }
+  ],
+  "vx_6dcbf50e": [
+    {
+      "dish_id": "smashed-cucumber-salad",
+      "name": "Smashed Cucumber Salad",
+      "description": "Smashed cucumbers with garlic, chili oil and black vinegar.",
+      "price_usd": 9,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/sichuan/smashed-cucumber-salad.jpg"
+    },
+    {
+      "dish_id": "kung-pao-chicken",
+      "name": "Kung Pao Chicken",
+      "description": "Diced chicken wok-fried with dried red chilies, peanuts, scallions and Sichuan peppercorn.",
+      "price_usd": 17,
+      "spice_level": 2,
+      "diet_tags": [],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/sichuan/kung-pao-chicken.jpg"
+    },
+    {
+      "dish_id": "boiled-fish-in-chili-oil",
+      "name": "Boiled Fish in Chili Oil",
+      "description": "Tender white fish fillets in a bowl of red chili oil broth with peppercorns and napa cabbage.",
+      "price_usd": 24,
+      "spice_level": 3,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/sichuan/boiled-fish-in-chili-oil.jpg"
+    }
+  ],
+  "vx_6e676256": [
+    {
+      "dish_id": "green-curry-with-tofu",
+      "name": "Green Curry with Tofu",
+      "description": "Coconut green curry with tofu, Thai eggplant, bamboo shoots and basil, with jasmine rice.",
+      "price_usd": 21,
+      "spice_level": 3,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/thai/green-curry-with-tofu.jpg"
+    },
+    {
+      "dish_id": "tom-yum-soup",
+      "name": "Tom Yum Soup",
+      "description": "Hot and sour lemongrass broth with shrimp, mushrooms, galangal and chili.",
+      "price_usd": 17,
+      "spice_level": 3,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "shellfish"
+      ],
+      "image": "dishes/thai/tom-yum-soup.jpg"
+    },
+    {
+      "dish_id": "pad-thai-with-shrimp",
+      "name": "Pad Thai with Shrimp",
+      "description": "Rice noodles stir-fried with shrimp, egg, bean sprouts and tamarind, topped with crushed peanuts and lime.",
+      "price_usd": 22,
+      "spice_level": 1,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "shellfish",
+        "nuts"
+      ],
+      "image": "dishes/thai/pad-thai-with-shrimp.jpg"
+    }
+  ],
+  "vx_fd4032f6": [
+    {
+      "dish_id": "chocolate-milkshake",
+      "name": "Chocolate Milkshake",
+      "description": "A thick chocolate milkshake with whipped cream in a tall glass.",
+      "price_usd": 8,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/burgers/chocolate-milkshake.jpg"
+    },
+    {
+      "dish_id": "classic-cheeseburger",
+      "name": "Classic Cheeseburger",
+      "description": "A smashed beef patty with American cheese, pickles, onion and special sauce.",
+      "price_usd": 14,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/burgers/classic-cheeseburger.jpg"
+    },
+    {
+      "dish_id": "spicy-chicken-sandwich",
+      "name": "Spicy Chicken Sandwich",
+      "description": "A crispy fried chicken thigh with hot honey, slaw and pickles.",
+      "price_usd": 15,
+      "spice_level": 2,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/burgers/spicy-chicken-sandwich.jpg"
+    }
+  ],
+  "vx_856a3844": [
+    {
+      "dish_id": "tofu-bibimbap",
+      "name": "Tofu Bibimbap",
+      "description": "Hot stone-pot rice with seasoned vegetables, crispy tofu and gochujang.",
+      "price_usd": 22,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/korean/tofu-bibimbap.jpg"
+    },
+    {
+      "dish_id": "grilled-pork-belly",
+      "name": "Grilled Pork Belly",
+      "description": "Thick slices of pork belly grilled at the table, with sesame salt and lettuce wraps.",
+      "price_usd": 36,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/korean/grilled-pork-belly.jpg"
+    },
+    {
+      "dish_id": "japchae",
+      "name": "Japchae",
+      "description": "Sweet potato glass noodles stir-fried with vegetables and sesame.",
+      "price_usd": 21,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/korean/japchae.jpg"
+    }
+  ],
+  "vx_4517ab62": [
+    {
+      "dish_id": "guacamole-and-chips",
+      "name": "Guacamole and Chips",
+      "description": "Chunky guacamole with lime, onion and jalapeño in a stone molcajete, with tortilla chips.",
+      "price_usd": 9,
+      "spice_level": 1,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/mexican/guacamole-and-chips.jpg"
+    },
+    {
+      "dish_id": "churros",
+      "name": "Churros",
+      "description": "Cinnamon-sugar churros with a cup of warm chocolate sauce.",
+      "price_usd": 6,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/mexican/churros.jpg"
+    },
+    {
+      "dish_id": "roasted-mushroom-tacos",
+      "name": "Roasted Mushroom Tacos",
+      "description": "Corn tortillas with roasted mushrooms, salsa verde, pickled red onion and cilantro.",
+      "price_usd": 10,
+      "spice_level": 1,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/mexican/roasted-mushroom-tacos.jpg"
+    }
+  ],
+  "vx_5e61ea94": [
+    {
+      "dish_id": "lemongrass-tofu-banh-mi",
+      "name": "Lemongrass Tofu Banh Mi",
+      "description": "Crusty baguette with lemongrass tofu, pickled carrot and daikon, cilantro and chili.",
+      "price_usd": 8,
+      "spice_level": 1,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/vietnamese/lemongrass-tofu-banh-mi.jpg"
+    },
+    {
+      "dish_id": "bun-cha",
+      "name": "Bun Cha",
+      "description": "Grilled pork patties with rice vermicelli, fresh herbs and dipping sauce.",
+      "price_usd": 12,
+      "spice_level": 1,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/vietnamese/bun-cha.jpg"
+    },
+    {
+      "dish_id": "grilled-pork-banh-mi",
+      "name": "Grilled Pork Banh Mi",
+      "description": "Crusty baguette with grilled pork, pickled carrot and daikon, cilantro and chili.",
+      "price_usd": 9,
+      "spice_level": 1,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/vietnamese/grilled-pork-banh-mi.jpg"
+    }
+  ],
+  "vx_791e123f": [
+    {
+      "dish_id": "green-curry-with-tofu",
+      "name": "Green Curry with Tofu",
+      "description": "Coconut green curry with tofu, Thai eggplant, bamboo shoots and basil, with jasmine rice.",
+      "price_usd": 12,
+      "spice_level": 3,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/thai/green-curry-with-tofu.jpg"
+    },
+    {
+      "dish_id": "pad-thai-with-shrimp",
+      "name": "Pad Thai with Shrimp",
+      "description": "Rice noodles stir-fried with shrimp, egg, bean sprouts and tamarind, topped with crushed peanuts and lime.",
+      "price_usd": 13,
+      "spice_level": 1,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "shellfish",
+        "nuts"
+      ],
+      "image": "dishes/thai/pad-thai-with-shrimp.jpg"
+    },
+    {
+      "dish_id": "green-papaya-salad",
+      "name": "Green Papaya Salad",
+      "description": "Shredded green papaya with tomatoes, long beans, chili, lime and peanuts.",
+      "price_usd": 8,
+      "spice_level": 3,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/thai/green-papaya-salad.jpg"
+    }
+  ],
+  "vx_3ccbe190": [
+    {
+      "dish_id": "palak-paneer",
+      "name": "Palak Paneer",
+      "description": "Cubes of fresh paneer cheese in a smooth spiced spinach sauce.",
+      "price_usd": 16,
+      "spice_level": 1,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/indian/palak-paneer.jpg"
+    },
+    {
+      "dish_id": "chana-masala",
+      "name": "Chana Masala",
+      "description": "Chickpeas simmered in a spiced tomato and onion gravy, garnished with cilantro.",
+      "price_usd": 14,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/indian/chana-masala.jpg"
+    },
+    {
+      "dish_id": "butter-chicken",
+      "name": "Butter Chicken",
+      "description": "Tandoori chicken in a creamy tomato and butter sauce, with basmati rice.",
+      "price_usd": 19,
+      "spice_level": 1,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/indian/butter-chicken.jpg"
+    }
+  ],
+  "vx_281657b5": [
+    {
+      "dish_id": "vegan-tantanmen",
+      "name": "Vegan Tantanmen",
+      "description": "Sesame and soy milk broth with chili oil, tofu crumble and bok choy.",
+      "price_usd": 16,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/ramen/vegan-tantanmen.jpg"
+    },
+    {
+      "dish_id": "rice-noodle-ramen",
+      "name": "Rice Noodle Ramen",
+      "description": "Chicken broth with rice noodles, chashu pork, a soft-boiled egg and scallions.",
+      "price_usd": 17,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/ramen/rice-noodle-ramen.jpg"
+    },
+    {
+      "dish_id": "chicken-karaage",
+      "name": "Chicken Karaage",
+      "description": "Japanese fried chicken with a lemon wedge and mayo.",
+      "price_usd": 10,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/ramen/chicken-karaage.jpg"
+    }
+  ],
+  "vx_aa19d11a": [
+    {
+      "dish_id": "grilled-vegetable-plate",
+      "name": "Grilled Vegetable Plate",
+      "description": "Charred seasonal vegetables with lemon, herbs and quinoa.",
+      "price_usd": 38,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/seafood/grilled-vegetable-plate.jpg"
+    },
+    {
+      "dish_id": "fish-and-chips",
+      "name": "Fish and Chips",
+      "description": "Beer-battered cod with fries and tartar sauce.",
+      "price_usd": 44,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/seafood/fish-and-chips.jpg"
+    },
+    {
+      "dish_id": "cioppino",
+      "name": "Cioppino",
+      "description": "A tomato seafood stew with crab, shrimp, clams, mussels and fish.",
+      "price_usd": 72,
+      "spice_level": 1,
+      "diet_tags": [],
+      "contains": [
+        "shellfish"
+      ],
+      "image": "dishes/seafood/cioppino.jpg"
+    }
+  ],
+  "vx_54c6605f": [
+    {
+      "dish_id": "roasted-mushroom-tacos",
+      "name": "Roasted Mushroom Tacos",
+      "description": "Corn tortillas with roasted mushrooms, salsa verde, pickled red onion and cilantro.",
+      "price_usd": 10,
+      "spice_level": 1,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/mexican/roasted-mushroom-tacos.jpg"
+    },
+    {
+      "dish_id": "tacos-al-pastor",
+      "name": "Tacos al Pastor",
+      "description": "Three corn tortillas with spit-roasted pork, pineapple, onion and cilantro.",
+      "price_usd": 11,
+      "spice_level": 1,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/mexican/tacos-al-pastor.jpg"
+    },
+    {
+      "dish_id": "churros",
+      "name": "Churros",
+      "description": "Cinnamon-sugar churros with a cup of warm chocolate sauce.",
+      "price_usd": 6,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/mexican/churros.jpg"
+    }
+  ],
+  "vx_fd476031": [
+    {
+      "dish_id": "dry-fried-green-beans",
+      "name": "Dry-Fried Green Beans",
+      "description": "Blistered green beans with garlic, dried chili and preserved vegetables.",
+      "price_usd": 17,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/sichuan/dry-fried-green-beans.jpg"
+    },
+    {
+      "dish_id": "dan-dan-noodles",
+      "name": "Dan Dan Noodles",
+      "description": "Wheat noodles with spicy minced pork, chili oil, sesame paste, crushed peanuts and scallions.",
+      "price_usd": 18,
+      "spice_level": 3,
+      "diet_tags": [],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/sichuan/dan-dan-noodles.jpg"
+    },
+    {
+      "dish_id": "kung-pao-chicken",
+      "name": "Kung Pao Chicken",
+      "description": "Diced chicken wok-fried with dried red chilies, peanuts, scallions and Sichuan peppercorn.",
+      "price_usd": 24,
+      "spice_level": 2,
+      "diet_tags": [],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/sichuan/kung-pao-chicken.jpg"
+    }
+  ],
+  "vx_ac7e7cfd": [
+    {
+      "dish_id": "black-bean-burger",
+      "name": "Black Bean Burger",
+      "description": "A black bean and quinoa patty with avocado, lettuce and tomato.",
+      "price_usd": 14,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/burgers/black-bean-burger.jpg"
+    },
+    {
+      "dish_id": "chocolate-milkshake",
+      "name": "Chocolate Milkshake",
+      "description": "A thick chocolate milkshake with whipped cream in a tall glass.",
+      "price_usd": 8,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/burgers/chocolate-milkshake.jpg"
+    },
+    {
+      "dish_id": "spicy-chicken-sandwich",
+      "name": "Spicy Chicken Sandwich",
+      "description": "A crispy fried chicken thigh with hot honey, slaw and pickles.",
+      "price_usd": 15,
+      "spice_level": 2,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/burgers/spicy-chicken-sandwich.jpg"
+    }
+  ],
+  "vx_95901262": [
+    {
+      "dish_id": "miso-soup",
+      "name": "Miso Soup",
+      "description": "Dashi and miso broth with tofu, wakame and scallions.",
+      "price_usd": 7,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/sushi/miso-soup.jpg"
+    },
+    {
+      "dish_id": "dragon-roll",
+      "name": "Dragon Roll",
+      "description": "Shrimp tempura roll topped with sliced avocado, eel and eel sauce.",
+      "price_usd": 27,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "shellfish"
+      ],
+      "image": "dishes/sushi/dragon-roll.jpg"
+    },
+    {
+      "dish_id": "salmon-sashimi",
+      "name": "Salmon Sashimi",
+      "description": "Thick-cut slices of fresh salmon with shiso leaf and shredded daikon.",
+      "price_usd": 31,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/sushi/salmon-sashimi.jpg"
+    }
+  ],
+  "vx_e1a354b5": [
+    {
+      "dish_id": "miso-soup",
+      "name": "Miso Soup",
+      "description": "Dashi and miso broth with tofu, wakame and scallions.",
+      "price_usd": 10,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/sushi/miso-soup.jpg"
+    },
+    {
+      "dish_id": "omakase-nigiri-set",
+      "name": "Omakase Nigiri Set",
+      "description": "The chef's selection of eight nigiri: tuna, salmon, yellowtail and seasonal fish.",
+      "price_usd": 96,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/sushi/omakase-nigiri-set.jpg"
+    },
+    {
+      "dish_id": "spicy-tuna-roll",
+      "name": "Spicy Tuna Roll",
+      "description": "Tuna, spicy mayo, cucumber and scallion, topped with sesame seeds.",
+      "price_usd": 28,
+      "spice_level": 2,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/sushi/spicy-tuna-roll.jpg"
+    }
+  ],
+  "vx_1d614415": [
+    {
+      "dish_id": "penne-arrabbiata",
+      "name": "Penne Arrabbiata",
+      "description": "Penne in a spicy garlic and tomato sauce with chili flakes and parsley.",
+      "price_usd": 24,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/italian/penne-arrabbiata.jpg"
+    },
+    {
+      "dish_id": "porcini-risotto",
+      "name": "Porcini Risotto",
+      "description": "Creamy arborio rice with porcini mushrooms and parmesan.",
+      "price_usd": 34,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/italian/porcini-risotto.jpg"
+    },
+    {
+      "dish_id": "margherita-pizza",
+      "name": "Margherita Pizza",
+      "description": "Wood-fired pizza with tomato, fresh mozzarella and basil.",
+      "price_usd": 25,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/italian/margherita-pizza.jpg"
+    }
+  ],
+  "vx_3f89aad4": [
+    {
+      "dish_id": "penne-arrabbiata",
+      "name": "Penne Arrabbiata",
+      "description": "Penne in a spicy garlic and tomato sauce with chili flakes and parsley.",
+      "price_usd": 17,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/italian/penne-arrabbiata.jpg"
+    },
+    {
+      "dish_id": "linguine-alle-vongole",
+      "name": "Linguine alle Vongole",
+      "description": "Linguine with clams, garlic, white wine and parsley.",
+      "price_usd": 26,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "shellfish"
+      ],
+      "image": "dishes/italian/linguine-alle-vongole.jpg"
+    },
+    {
+      "dish_id": "spaghetti-carbonara",
+      "name": "Spaghetti Carbonara",
+      "description": "Spaghetti with guanciale, egg yolk, pecorino and black pepper.",
+      "price_usd": 22,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/italian/spaghetti-carbonara.jpg"
+    }
+  ],
+  "vx_cf64b0c3": [
+    {
+      "dish_id": "penne-arrabbiata",
+      "name": "Penne Arrabbiata",
+      "description": "Penne in a spicy garlic and tomato sauce with chili flakes and parsley.",
+      "price_usd": 24,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/italian/penne-arrabbiata.jpg"
+    },
+    {
+      "dish_id": "porcini-risotto",
+      "name": "Porcini Risotto",
+      "description": "Creamy arborio rice with porcini mushrooms and parmesan.",
+      "price_usd": 34,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/italian/porcini-risotto.jpg"
+    },
+    {
+      "dish_id": "spaghetti-carbonara",
+      "name": "Spaghetti Carbonara",
+      "description": "Spaghetti with guanciale, egg yolk, pecorino and black pepper.",
+      "price_usd": 31,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/italian/spaghetti-carbonara.jpg"
+    }
+  ],
+  "vx_aeaa9762": [
+    {
+      "dish_id": "penne-arrabbiata",
+      "name": "Penne Arrabbiata",
+      "description": "Penne in a spicy garlic and tomato sauce with chili flakes and parsley.",
+      "price_usd": 34,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/italian/penne-arrabbiata.jpg"
+    },
+    {
+      "dish_id": "porcini-risotto",
+      "name": "Porcini Risotto",
+      "description": "Creamy arborio rice with porcini mushrooms and parmesan.",
+      "price_usd": 48,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/italian/porcini-risotto.jpg"
+    },
+    {
+      "dish_id": "margherita-pizza",
+      "name": "Margherita Pizza",
+      "description": "Wood-fired pizza with tomato, fresh mozzarella and basil.",
+      "price_usd": 36,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/italian/margherita-pizza.jpg"
+    }
+  ],
+  "vx_2b884898": [
+    {
+      "dish_id": "penne-arrabbiata",
+      "name": "Penne Arrabbiata",
+      "description": "Penne in a spicy garlic and tomato sauce with chili flakes and parsley.",
+      "price_usd": 34,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/italian/penne-arrabbiata.jpg"
+    },
+    {
+      "dish_id": "margherita-pizza",
+      "name": "Margherita Pizza",
+      "description": "Wood-fired pizza with tomato, fresh mozzarella and basil.",
+      "price_usd": 36,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/italian/margherita-pizza.jpg"
+    },
+    {
+      "dish_id": "porcini-risotto",
+      "name": "Porcini Risotto",
+      "description": "Creamy arborio rice with porcini mushrooms and parmesan.",
+      "price_usd": 48,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/italian/porcini-risotto.jpg"
+    }
+  ],
+  "vx_409c0b0e": [
+    {
+      "dish_id": "dan-dan-noodles",
+      "name": "Dan Dan Noodles",
+      "description": "Wheat noodles with spicy minced pork, chili oil, sesame paste, crushed peanuts and scallions.",
+      "price_usd": 13,
+      "spice_level": 3,
+      "diet_tags": [],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/sichuan/dan-dan-noodles.jpg"
+    },
+    {
+      "dish_id": "chongqing-chili-chicken",
+      "name": "Chongqing Chili Chicken",
+      "description": "Crispy fried chicken pieces buried in a pile of dried red chilies and Sichuan peppercorns.",
+      "price_usd": 18,
+      "spice_level": 3,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/sichuan/chongqing-chili-chicken.jpg"
+    },
+    {
+      "dish_id": "kung-pao-chicken",
+      "name": "Kung Pao Chicken",
+      "description": "Diced chicken wok-fried with dried red chilies, peanuts, scallions and Sichuan peppercorn.",
+      "price_usd": 17,
+      "spice_level": 2,
+      "diet_tags": [],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/sichuan/kung-pao-chicken.jpg"
+    }
+  ],
+  "vx_7bdd095d": [
+    {
+      "dish_id": "grilled-portobello-steak",
+      "name": "Grilled Portobello Steak",
+      "description": "A thick grilled portobello mushroom with chimichurri and roasted potatoes.",
+      "price_usd": 42,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/steakhouse/grilled-portobello-steak.jpg"
+    },
+    {
+      "dish_id": "wedge-salad",
+      "name": "Wedge Salad",
+      "description": "Iceberg lettuce wedge with blue cheese dressing, bacon, tomato and chives.",
+      "price_usd": 22,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/steakhouse/wedge-salad.jpg"
+    },
+    {
+      "dish_id": "dry-aged-ribeye",
+      "name": "Dry-Aged Ribeye",
+      "description": "A 16 oz dry-aged ribeye steak with roasted garlic and herb butter.",
+      "price_usd": 87,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/steakhouse/dry-aged-ribeye.jpg"
+    }
+  ],
+  "vx_e551502e": [
+    {
+      "dish_id": "vegetable-pho",
+      "name": "Vegetable Pho",
+      "description": "Star anise vegetable broth with rice noodles, tofu, mushrooms and herbs.",
+      "price_usd": 14,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/vietnamese/vegetable-pho.jpg"
+    },
+    {
+      "dish_id": "grilled-pork-banh-mi",
+      "name": "Grilled Pork Banh Mi",
+      "description": "Crusty baguette with grilled pork, pickled carrot and daikon, cilantro and chili.",
+      "price_usd": 11,
+      "spice_level": 1,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/vietnamese/grilled-pork-banh-mi.jpg"
+    },
+    {
+      "dish_id": "lemongrass-tofu-banh-mi",
+      "name": "Lemongrass Tofu Banh Mi",
+      "description": "Crusty baguette with lemongrass tofu, pickled carrot and daikon, cilantro and chili.",
+      "price_usd": 10,
+      "spice_level": 1,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/vietnamese/lemongrass-tofu-banh-mi.jpg"
+    }
+  ],
+  "vx_a7bbd058": [
+    {
+      "dish_id": "vegan-tantanmen",
+      "name": "Vegan Tantanmen",
+      "description": "Sesame and soy milk broth with chili oil, tofu crumble and bok choy.",
+      "price_usd": 16,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/ramen/vegan-tantanmen.jpg"
+    },
+    {
+      "dish_id": "rice-noodle-ramen",
+      "name": "Rice Noodle Ramen",
+      "description": "Chicken broth with rice noodles, chashu pork, a soft-boiled egg and scallions.",
+      "price_usd": 17,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/ramen/rice-noodle-ramen.jpg"
+    },
+    {
+      "dish_id": "spicy-miso-ramen",
+      "name": "Spicy Miso Ramen",
+      "description": "Miso broth with chili paste, ground pork, corn and bean sprouts.",
+      "price_usd": 17,
+      "spice_level": 2,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/ramen/spicy-miso-ramen.jpg"
+    }
+  ],
+  "vx_d5a9a1b6": [
+    {
+      "dish_id": "filet-mignon",
+      "name": "Filet Mignon",
+      "description": "An 8 oz center-cut filet mignon with red wine jus.",
+      "price_usd": 116,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/steakhouse/filet-mignon.jpg"
+    },
+    {
+      "dish_id": "wedge-salad",
+      "name": "Wedge Salad",
+      "description": "Iceberg lettuce wedge with blue cheese dressing, bacon, tomato and chives.",
+      "price_usd": 32,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/steakhouse/wedge-salad.jpg"
+    },
+    {
+      "dish_id": "dry-aged-ribeye",
+      "name": "Dry-Aged Ribeye",
+      "description": "A 16 oz dry-aged ribeye steak with roasted garlic and herb butter.",
+      "price_usd": 124,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/steakhouse/dry-aged-ribeye.jpg"
+    }
+  ],
+  "vx_369b72de": [
+    {
+      "dish_id": "roasted-mushroom-tacos",
+      "name": "Roasted Mushroom Tacos",
+      "description": "Corn tortillas with roasted mushrooms, salsa verde, pickled red onion and cilantro.",
+      "price_usd": 13,
+      "spice_level": 1,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/mexican/roasted-mushroom-tacos.jpg"
+    },
+    {
+      "dish_id": "churros",
+      "name": "Churros",
+      "description": "Cinnamon-sugar churros with a cup of warm chocolate sauce.",
+      "price_usd": 8,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/mexican/churros.jpg"
+    },
+    {
+      "dish_id": "tacos-al-pastor",
+      "name": "Tacos al Pastor",
+      "description": "Three corn tortillas with spit-roasted pork, pineapple, onion and cilantro.",
+      "price_usd": 14,
+      "spice_level": 1,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/mexican/tacos-al-pastor.jpg"
+    }
+  ],
+  "vx_7d553ece": [
+    {
+      "dish_id": "dry-fried-green-beans",
+      "name": "Dry-Fried Green Beans",
+      "description": "Blistered green beans with garlic, dried chili and preserved vegetables.",
+      "price_usd": 12,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/sichuan/dry-fried-green-beans.jpg"
+    },
+    {
+      "dish_id": "mapo-tofu",
+      "name": "Mapo Tofu",
+      "description": "Silken tofu and mushrooms in a fiery chili bean sauce with Sichuan peppercorn, with rice.",
+      "price_usd": 15,
+      "spice_level": 3,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/sichuan/mapo-tofu.jpg"
+    },
+    {
+      "dish_id": "boiled-fish-in-chili-oil",
+      "name": "Boiled Fish in Chili Oil",
+      "description": "Tender white fish fillets in a bowl of red chili oil broth with peppercorns and napa cabbage.",
+      "price_usd": 24,
+      "spice_level": 3,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/sichuan/boiled-fish-in-chili-oil.jpg"
+    }
+  ],
+  "vx_844f7e14": [
+    {
+      "dish_id": "tiramisu",
+      "name": "Tiramisu",
+      "description": "Espresso-soaked ladyfingers layered with mascarpone and cocoa.",
+      "price_usd": 11,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/italian/tiramisu.jpg"
+    },
+    {
+      "dish_id": "porcini-risotto",
+      "name": "Porcini Risotto",
+      "description": "Creamy arborio rice with porcini mushrooms and parmesan.",
+      "price_usd": 24,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/italian/porcini-risotto.jpg"
+    },
+    {
+      "dish_id": "linguine-alle-vongole",
+      "name": "Linguine alle Vongole",
+      "description": "Linguine with clams, garlic, white wine and parsley.",
+      "price_usd": 26,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "shellfish"
+      ],
+      "image": "dishes/italian/linguine-alle-vongole.jpg"
+    }
+  ],
+  "vx_93ad6bbb": [
+    {
+      "dish_id": "ratatouille",
+      "name": "Ratatouille",
+      "description": "A Provençal stew of eggplant, zucchini, peppers and tomato with herbs.",
+      "price_usd": 48,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/french/ratatouille.jpg"
+    },
+    {
+      "dish_id": "creme-brulee",
+      "name": "Crème Brûlée",
+      "description": "Vanilla custard with a caramelized sugar crust in a ramekin.",
+      "price_usd": 24,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/french/creme-brulee.jpg"
+    },
+    {
+      "dish_id": "french-onion-soup",
+      "name": "French Onion Soup",
+      "description": "Caramelized onion soup under a crouton of melted gruyère.",
+      "price_usd": 28,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/french/french-onion-soup.jpg"
+    }
+  ],
+  "vx_7a634c88": [
+    {
+      "dish_id": "black-bean-burger",
+      "name": "Black Bean Burger",
+      "description": "A black bean and quinoa patty with avocado, lettuce and tomato.",
+      "price_usd": 11,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/burgers/black-bean-burger.jpg"
+    },
+    {
+      "dish_id": "bacon-bbq-burger",
+      "name": "Bacon BBQ Burger",
+      "description": "A beef patty with bacon, cheddar, crispy onions and barbecue sauce.",
+      "price_usd": 14,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/burgers/bacon-bbq-burger.jpg"
+    },
+    {
+      "dish_id": "classic-cheeseburger",
+      "name": "Classic Cheeseburger",
+      "description": "A smashed beef patty with American cheese, pickles, onion and special sauce.",
+      "price_usd": 11,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/burgers/classic-cheeseburger.jpg"
+    }
+  ],
+  "vx_329f182d": [
+    {
+      "dish_id": "grilled-portobello-steak",
+      "name": "Grilled Portobello Steak",
+      "description": "A thick grilled portobello mushroom with chimichurri and roasted potatoes.",
+      "price_usd": 42,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/steakhouse/grilled-portobello-steak.jpg"
+    },
+    {
+      "dish_id": "wedge-salad",
+      "name": "Wedge Salad",
+      "description": "Iceberg lettuce wedge with blue cheese dressing, bacon, tomato and chives.",
+      "price_usd": 22,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/steakhouse/wedge-salad.jpg"
+    },
+    {
+      "dish_id": "creamed-spinach",
+      "name": "Creamed Spinach",
+      "description": "Spinach in a nutmeg cream sauce.",
+      "price_usd": 17,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/steakhouse/creamed-spinach.jpg"
+    }
+  ],
+  "vx_5a50d7e0": [
+    {
+      "dish_id": "tofu-bibimbap",
+      "name": "Tofu Bibimbap",
+      "description": "Hot stone-pot rice with seasoned vegetables, crispy tofu and gochujang.",
+      "price_usd": 16,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/korean/tofu-bibimbap.jpg"
+    },
+    {
+      "dish_id": "grilled-pork-belly",
+      "name": "Grilled Pork Belly",
+      "description": "Thick slices of pork belly grilled at the table, with sesame salt and lettuce wraps.",
+      "price_usd": 26,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/korean/grilled-pork-belly.jpg"
+    },
+    {
+      "dish_id": "galbi",
+      "name": "Galbi",
+      "description": "Grilled marinated beef short ribs with lettuce wraps and small side dishes.",
+      "price_usd": 32,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/korean/galbi.jpg"
+    }
+  ],
+  "vx_2b0be7e9": [
+    {
+      "dish_id": "vegan-tantanmen",
+      "name": "Vegan Tantanmen",
+      "description": "Sesame and soy milk broth with chili oil, tofu crumble and bok choy.",
+      "price_usd": 16,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/ramen/vegan-tantanmen.jpg"
+    },
+    {
+      "dish_id": "chicken-karaage",
+      "name": "Chicken Karaage",
+      "description": "Japanese fried chicken with a lemon wedge and mayo.",
+      "price_usd": 10,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/ramen/chicken-karaage.jpg"
+    },
+    {
+      "dish_id": "tonkotsu-ramen",
+      "name": "Tonkotsu Ramen",
+      "description": "Rich pork bone broth with chashu pork, a soft-boiled egg, nori and wheat noodles.",
+      "price_usd": 17,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/ramen/tonkotsu-ramen.jpg"
+    }
+  ],
+  "vx_94763810": [
+    {
+      "dish_id": "avocado-cucumber-roll",
+      "name": "Avocado Cucumber Roll",
+      "description": "Avocado and cucumber rolled in seasoned rice and nori, with sesame.",
+      "price_usd": 13,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/sushi/avocado-cucumber-roll.jpg"
+    },
+    {
+      "dish_id": "miso-soup",
+      "name": "Miso Soup",
+      "description": "Dashi and miso broth with tofu, wakame and scallions.",
+      "price_usd": 7,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/sushi/miso-soup.jpg"
+    },
+    {
+      "dish_id": "omakase-nigiri-set",
+      "name": "Omakase Nigiri Set",
+      "description": "The chef's selection of eight nigiri: tuna, salmon, yellowtail and seasonal fish.",
+      "price_usd": 67,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/sushi/omakase-nigiri-set.jpg"
+    }
+  ],
+  "vx_e2389a7d": [
+    {
+      "dish_id": "grilled-pork-belly",
+      "name": "Grilled Pork Belly",
+      "description": "Thick slices of pork belly grilled at the table, with sesame salt and lettuce wraps.",
+      "price_usd": 36,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/korean/grilled-pork-belly.jpg"
+    },
+    {
+      "dish_id": "kimchi-jjigae",
+      "name": "Kimchi Jjigae",
+      "description": "Bubbling kimchi stew with pork, tofu and scallions in a stone pot.",
+      "price_usd": 22,
+      "spice_level": 3,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/korean/kimchi-jjigae.jpg"
+    },
+    {
+      "dish_id": "beef-bibimbap",
+      "name": "Beef Bibimbap",
+      "description": "Rice bowl with seasoned vegetables, marinated beef, a fried egg and gochujang.",
+      "price_usd": 24,
+      "spice_level": 2,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/korean/beef-bibimbap.jpg"
+    }
+  ],
+  "vx_7140a0f4": [
+    {
+      "dish_id": "vegetable-biryani",
+      "name": "Vegetable Biryani",
+      "description": "Fragrant basmati rice layered with vegetables, saffron, fried onions and cashews.",
+      "price_usd": 13,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/indian/vegetable-biryani.jpg"
+    },
+    {
+      "dish_id": "butter-chicken",
+      "name": "Butter Chicken",
+      "description": "Tandoori chicken in a creamy tomato and butter sauce, with basmati rice.",
+      "price_usd": 15,
+      "spice_level": 1,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/indian/butter-chicken.jpg"
+    },
+    {
+      "dish_id": "garlic-naan",
+      "name": "Garlic Naan",
+      "description": "Tandoor-baked flatbread brushed with garlic butter and cilantro.",
+      "price_usd": 4,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/indian/garlic-naan.jpg"
+    }
+  ],
+  "vx_b58d4dbb": [
+    {
+      "dish_id": "lobster-roll",
+      "name": "Lobster Roll",
+      "description": "Chilled lobster in a buttered brioche roll with chives.",
+      "price_usd": 32,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "shellfish",
+        "dairy"
+      ],
+      "image": "dishes/seafood/lobster-roll.jpg"
+    },
+    {
+      "dish_id": "fish-and-chips",
+      "name": "Fish and Chips",
+      "description": "Beer-battered cod with fries and tartar sauce.",
+      "price_usd": 22,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/seafood/fish-and-chips.jpg"
+    },
+    {
+      "dish_id": "grilled-salmon",
+      "name": "Grilled Salmon",
+      "description": "A grilled salmon fillet with lemon, capers and roasted vegetables.",
+      "price_usd": 28,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/seafood/grilled-salmon.jpg"
+    }
+  ],
+  "vx_352105b0": [
+    {
+      "dish_id": "mango-sticky-rice",
+      "name": "Mango Sticky Rice",
+      "description": "Sweet coconut sticky rice with ripe mango slices and toasted sesame.",
+      "price_usd": 7,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/thai/mango-sticky-rice.jpg"
+    },
+    {
+      "dish_id": "holy-basil-chicken",
+      "name": "Holy Basil Chicken",
+      "description": "Wok-fried minced chicken with holy basil, chili and garlic, with a fried egg and rice.",
+      "price_usd": 12,
+      "spice_level": 2,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/thai/holy-basil-chicken.jpg"
+    },
+    {
+      "dish_id": "green-curry-with-tofu",
+      "name": "Green Curry with Tofu",
+      "description": "Coconut green curry with tofu, Thai eggplant, bamboo shoots and basil, with jasmine rice.",
+      "price_usd": 12,
+      "spice_level": 3,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/thai/green-curry-with-tofu.jpg"
+    }
+  ],
+  "vx_29714f57": [
+    {
+      "dish_id": "avocado-cucumber-roll",
+      "name": "Avocado Cucumber Roll",
+      "description": "Avocado and cucumber rolled in seasoned rice and nori, with sesame.",
+      "price_usd": 13,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/sushi/avocado-cucumber-roll.jpg"
+    },
+    {
+      "dish_id": "salmon-sashimi",
+      "name": "Salmon Sashimi",
+      "description": "Thick-cut slices of fresh salmon with shiso leaf and shredded daikon.",
+      "price_usd": 31,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/sushi/salmon-sashimi.jpg"
+    },
+    {
+      "dish_id": "miso-soup",
+      "name": "Miso Soup",
+      "description": "Dashi and miso broth with tofu, wakame and scallions.",
+      "price_usd": 7,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/sushi/miso-soup.jpg"
+    }
+  ],
+  "vx_9479c9bc": [
+    {
+      "dish_id": "coq-au-vin",
+      "name": "Coq au Vin",
+      "description": "Chicken braised in red wine with mushrooms, pearl onions and bacon.",
+      "price_usd": 64,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/french/coq-au-vin.jpg"
+    },
+    {
+      "dish_id": "french-onion-soup",
+      "name": "French Onion Soup",
+      "description": "Caramelized onion soup under a crouton of melted gruyère.",
+      "price_usd": 28,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/french/french-onion-soup.jpg"
+    },
+    {
+      "dish_id": "ratatouille",
+      "name": "Ratatouille",
+      "description": "A Provençal stew of eggplant, zucchini, peppers and tomato with herbs.",
+      "price_usd": 48,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/french/ratatouille.jpg"
+    }
+  ],
+  "vx_76c4a9d3": [
+    {
+      "dish_id": "penne-arrabbiata",
+      "name": "Penne Arrabbiata",
+      "description": "Penne in a spicy garlic and tomato sauce with chili flakes and parsley.",
+      "price_usd": 34,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/italian/penne-arrabbiata.jpg"
+    },
+    {
+      "dish_id": "tiramisu",
+      "name": "Tiramisu",
+      "description": "Espresso-soaked ladyfingers layered with mascarpone and cocoa.",
+      "price_usd": 22,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/italian/tiramisu.jpg"
+    },
+    {
+      "dish_id": "spaghetti-carbonara",
+      "name": "Spaghetti Carbonara",
+      "description": "Spaghetti with guanciale, egg yolk, pecorino and black pepper.",
+      "price_usd": 44,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/italian/spaghetti-carbonara.jpg"
+    }
+  ],
+  "vx_2bb72333": [
+    {
+      "dish_id": "ratatouille",
+      "name": "Ratatouille",
+      "description": "A Provençal stew of eggplant, zucchini, peppers and tomato with herbs.",
+      "price_usd": 34,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/french/ratatouille.jpg"
+    },
+    {
+      "dish_id": "coq-au-vin",
+      "name": "Coq au Vin",
+      "description": "Chicken braised in red wine with mushrooms, pearl onions and bacon.",
+      "price_usd": 45,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/french/coq-au-vin.jpg"
+    },
+    {
+      "dish_id": "moules-marinieres",
+      "name": "Moules Marinières",
+      "description": "Mussels steamed in white wine, garlic and shallots, with crusty bread.",
+      "price_usd": 39,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "shellfish",
+        "dairy"
+      ],
+      "image": "dishes/french/moules-marinieres.jpg"
+    }
+  ],
+  "vx_d5db70db": [
+    {
+      "dish_id": "avocado-cucumber-roll",
+      "name": "Avocado Cucumber Roll",
+      "description": "Avocado and cucumber rolled in seasoned rice and nori, with sesame.",
+      "price_usd": 9,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/sushi/avocado-cucumber-roll.jpg"
+    },
+    {
+      "dish_id": "chirashi-bowl",
+      "name": "Chirashi Bowl",
+      "description": "Sushi rice topped with tuna, salmon, sweet shrimp, octopus, squid, salmon roe and tamago, with shiso and wasabi.",
+      "price_usd": 45,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "shellfish"
+      ],
+      "image": "dishes/sushi/chirashi-bowl.jpg"
+    },
+    {
+      "dish_id": "salmon-sashimi",
+      "name": "Salmon Sashimi",
+      "description": "Thick-cut slices of fresh salmon with shiso leaf and shredded daikon.",
+      "price_usd": 22,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/sushi/salmon-sashimi.jpg"
+    }
+  ],
+  "vx_a251b677": [
+    {
+      "dish_id": "falafel-plate",
+      "name": "Falafel Plate",
+      "description": "Crispy chickpea falafel with hummus, tabbouleh, pickles and pita.",
+      "price_usd": 13,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/mediterranean/falafel-plate.jpg"
+    },
+    {
+      "dish_id": "chicken-shawarma",
+      "name": "Chicken Shawarma",
+      "description": "Spiced chicken shawarma with garlic sauce, pickles and warm pita.",
+      "price_usd": 14,
+      "spice_level": 1,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/mediterranean/chicken-shawarma.jpg"
+    },
+    {
+      "dish_id": "lamb-kofta",
+      "name": "Lamb Kofta",
+      "description": "Grilled spiced lamb skewers with tzatziki and saffron rice.",
+      "price_usd": 18,
+      "spice_level": 1,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/mediterranean/lamb-kofta.jpg"
+    }
+  ],
+  "vx_337c4fa4": [
+    {
+      "dish_id": "falafel-plate",
+      "name": "Falafel Plate",
+      "description": "Crispy chickpea falafel with hummus, tabbouleh, pickles and pita.",
+      "price_usd": 16,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/mediterranean/falafel-plate.jpg"
+    },
+    {
+      "dish_id": "greek-salad",
+      "name": "Greek Salad",
+      "description": "Tomato, cucumber, red onion, olives and a slab of feta with oregano.",
+      "price_usd": 13,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/mediterranean/greek-salad.jpg"
+    },
+    {
+      "dish_id": "lamb-kofta",
+      "name": "Lamb Kofta",
+      "description": "Grilled spiced lamb skewers with tzatziki and saffron rice.",
+      "price_usd": 22,
+      "spice_level": 1,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/mediterranean/lamb-kofta.jpg"
+    }
+  ],
+  "vx_92f15d21": [
+    {
+      "dish_id": "palak-paneer",
+      "name": "Palak Paneer",
+      "description": "Cubes of fresh paneer cheese in a smooth spiced spinach sauce.",
+      "price_usd": 13,
+      "spice_level": 1,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/indian/palak-paneer.jpg"
+    },
+    {
+      "dish_id": "butter-chicken",
+      "name": "Butter Chicken",
+      "description": "Tandoori chicken in a creamy tomato and butter sauce, with basmati rice.",
+      "price_usd": 15,
+      "spice_level": 1,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/indian/butter-chicken.jpg"
+    },
+    {
+      "dish_id": "lamb-vindaloo",
+      "name": "Lamb Vindaloo",
+      "description": "Lamb braised in a fiery red chili and vinegar curry.",
+      "price_usd": 17,
+      "spice_level": 3,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/indian/lamb-vindaloo.jpg"
+    }
+  ],
+  "vx_d158f262": [
+    {
+      "dish_id": "green-papaya-salad",
+      "name": "Green Papaya Salad",
+      "description": "Shredded green papaya with tomatoes, long beans, chili, lime and peanuts.",
+      "price_usd": 10,
+      "spice_level": 3,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/thai/green-papaya-salad.jpg"
+    },
+    {
+      "dish_id": "holy-basil-chicken",
+      "name": "Holy Basil Chicken",
+      "description": "Wok-fried minced chicken with holy basil, chili and garlic, with a fried egg and rice.",
+      "price_usd": 15,
+      "spice_level": 2,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/thai/holy-basil-chicken.jpg"
+    },
+    {
+      "dish_id": "pad-thai-with-shrimp",
+      "name": "Pad Thai with Shrimp",
+      "description": "Rice noodles stir-fried with shrimp, egg, bean sprouts and tamarind, topped with crushed peanuts and lime.",
+      "price_usd": 16,
+      "spice_level": 1,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "shellfish",
+        "nuts"
+      ],
+      "image": "dishes/thai/pad-thai-with-shrimp.jpg"
+    }
+  ],
+  "vx_388aa988": [
+    {
+      "dish_id": "lobster-mac-and-cheese",
+      "name": "Lobster Mac and Cheese",
+      "description": "Elbow pasta baked with lobster and three cheeses in a cast-iron skillet.",
+      "price_usd": 39,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "shellfish",
+        "dairy"
+      ],
+      "image": "dishes/steakhouse/lobster-mac-and-cheese.jpg"
+    },
+    {
+      "dish_id": "filet-mignon",
+      "name": "Filet Mignon",
+      "description": "An 8 oz center-cut filet mignon with red wine jus.",
+      "price_usd": 81,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/steakhouse/filet-mignon.jpg"
+    },
+    {
+      "dish_id": "grilled-portobello-steak",
+      "name": "Grilled Portobello Steak",
+      "description": "A thick grilled portobello mushroom with chimichurri and roasted potatoes.",
+      "price_usd": 42,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/steakhouse/grilled-portobello-steak.jpg"
+    }
+  ],
+  "vx_d60724d9": [
+    {
+      "dish_id": "rice-noodle-ramen",
+      "name": "Rice Noodle Ramen",
+      "description": "Chicken broth with rice noodles, chashu pork, a soft-boiled egg and scallions.",
+      "price_usd": 14,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/ramen/rice-noodle-ramen.jpg"
+    },
+    {
+      "dish_id": "vegan-tantanmen",
+      "name": "Vegan Tantanmen",
+      "description": "Sesame and soy milk broth with chili oil, tofu crumble and bok choy.",
+      "price_usd": 13,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/ramen/vegan-tantanmen.jpg"
+    },
+    {
+      "dish_id": "pork-gyoza",
+      "name": "Pork Gyoza",
+      "description": "Pan-fried pork and cabbage dumplings with a chili vinegar dip.",
+      "price_usd": 7,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/ramen/pork-gyoza.jpg"
+    }
+  ],
+  "vx_859e77d6": [
+    {
+      "dish_id": "buffalo-cauliflower",
+      "name": "Buffalo Cauliflower",
+      "description": "Crispy cauliflower bites tossed in buffalo sauce, with celery.",
+      "price_usd": 10,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/vegan/buffalo-cauliflower.jpg"
+    },
+    {
+      "dish_id": "buddha-bowl",
+      "name": "Buddha Bowl",
+      "description": "Quinoa, roasted sweet potato, chickpeas, kale and tahini dressing.",
+      "price_usd": 12,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/vegan/buddha-bowl.jpg"
+    },
+    {
+      "dish_id": "cashew-alfredo",
+      "name": "Cashew Alfredo",
+      "description": "Fettuccine in a creamy cashew sauce with mushrooms and spinach.",
+      "price_usd": 14,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/vegan/cashew-alfredo.jpg"
+    }
+  ],
+  "vx_4d344cf2": [
+    {
+      "dish_id": "rice-noodle-ramen",
+      "name": "Rice Noodle Ramen",
+      "description": "Chicken broth with rice noodles, chashu pork, a soft-boiled egg and scallions.",
+      "price_usd": 14,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/ramen/rice-noodle-ramen.jpg"
+    },
+    {
+      "dish_id": "shoyu-ramen",
+      "name": "Shoyu Ramen",
+      "description": "Clear soy sauce chicken broth with chashu, bamboo shoots and scallions.",
+      "price_usd": 13,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/ramen/shoyu-ramen.jpg"
+    },
+    {
+      "dish_id": "pork-gyoza",
+      "name": "Pork Gyoza",
+      "description": "Pan-fried pork and cabbage dumplings with a chili vinegar dip.",
+      "price_usd": 7,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/ramen/pork-gyoza.jpg"
+    }
+  ],
+  "vx_ec0dda07": [
+    {
+      "dish_id": "grilled-pork-belly",
+      "name": "Grilled Pork Belly",
+      "description": "Thick slices of pork belly grilled at the table, with sesame salt and lettuce wraps.",
+      "price_usd": 26,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/korean/grilled-pork-belly.jpg"
+    },
+    {
+      "dish_id": "tofu-bibimbap",
+      "name": "Tofu Bibimbap",
+      "description": "Hot stone-pot rice with seasoned vegetables, crispy tofu and gochujang.",
+      "price_usd": 16,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/korean/tofu-bibimbap.jpg"
+    },
+    {
+      "dish_id": "kimchi-jjigae",
+      "name": "Kimchi Jjigae",
+      "description": "Bubbling kimchi stew with pork, tofu and scallions in a stone pot.",
+      "price_usd": 16,
+      "spice_level": 3,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/korean/kimchi-jjigae.jpg"
+    }
+  ],
+  "vx_7031f5e5": [
+    {
+      "dish_id": "mango-sticky-rice",
+      "name": "Mango Sticky Rice",
+      "description": "Sweet coconut sticky rice with ripe mango slices and toasted sesame.",
+      "price_usd": 9,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/thai/mango-sticky-rice.jpg"
+    },
+    {
+      "dish_id": "green-curry-with-tofu",
+      "name": "Green Curry with Tofu",
+      "description": "Coconut green curry with tofu, Thai eggplant, bamboo shoots and basil, with jasmine rice.",
+      "price_usd": 15,
+      "spice_level": 3,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/thai/green-curry-with-tofu.jpg"
+    },
+    {
+      "dish_id": "holy-basil-chicken",
+      "name": "Holy Basil Chicken",
+      "description": "Wok-fried minced chicken with holy basil, chili and garlic, with a fried egg and rice.",
+      "price_usd": 15,
+      "spice_level": 2,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/thai/holy-basil-chicken.jpg"
+    }
+  ],
+  "vx_26f444cf": [
+    {
+      "dish_id": "vegetable-biryani",
+      "name": "Vegetable Biryani",
+      "description": "Fragrant basmati rice layered with vegetables, saffron, fried onions and cashews.",
+      "price_usd": 22,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/indian/vegetable-biryani.jpg"
+    },
+    {
+      "dish_id": "chana-masala",
+      "name": "Chana Masala",
+      "description": "Chickpeas simmered in a spiced tomato and onion gravy, garnished with cilantro.",
+      "price_usd": 20,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/indian/chana-masala.jpg"
+    },
+    {
+      "dish_id": "garlic-naan",
+      "name": "Garlic Naan",
+      "description": "Tandoor-baked flatbread brushed with garlic butter and cilantro.",
+      "price_usd": 7,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/indian/garlic-naan.jpg"
+    }
+  ],
+  "vx_b62d704e": [
+    {
+      "dish_id": "falafel-plate",
+      "name": "Falafel Plate",
+      "description": "Crispy chickpea falafel with hummus, tabbouleh, pickles and pita.",
+      "price_usd": 22,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/mediterranean/falafel-plate.jpg"
+    },
+    {
+      "dish_id": "lamb-kofta",
+      "name": "Lamb Kofta",
+      "description": "Grilled spiced lamb skewers with tzatziki and saffron rice.",
+      "price_usd": 31,
+      "spice_level": 1,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/mediterranean/lamb-kofta.jpg"
+    },
+    {
+      "dish_id": "chicken-shawarma",
+      "name": "Chicken Shawarma",
+      "description": "Spiced chicken shawarma with garlic sauce, pickles and warm pita.",
+      "price_usd": 24,
+      "spice_level": 1,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/mediterranean/chicken-shawarma.jpg"
+    }
+  ],
+  "vx_4123f01c": [
+    {
+      "dish_id": "falafel-plate",
+      "name": "Falafel Plate",
+      "description": "Crispy chickpea falafel with hummus, tabbouleh, pickles and pita.",
+      "price_usd": 13,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/mediterranean/falafel-plate.jpg"
+    },
+    {
+      "dish_id": "lamb-kofta",
+      "name": "Lamb Kofta",
+      "description": "Grilled spiced lamb skewers with tzatziki and saffron rice.",
+      "price_usd": 18,
+      "spice_level": 1,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/mediterranean/lamb-kofta.jpg"
+    },
+    {
+      "dish_id": "chicken-shawarma",
+      "name": "Chicken Shawarma",
+      "description": "Spiced chicken shawarma with garlic sauce, pickles and warm pita.",
+      "price_usd": 14,
+      "spice_level": 1,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/mediterranean/chicken-shawarma.jpg"
+    }
+  ],
+  "vx_e67ba5e5": [
+    {
+      "dish_id": "grilled-portobello-steak",
+      "name": "Grilled Portobello Steak",
+      "description": "A thick grilled portobello mushroom with chimichurri and roasted potatoes.",
+      "price_usd": 42,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/steakhouse/grilled-portobello-steak.jpg"
+    },
+    {
+      "dish_id": "filet-mignon",
+      "name": "Filet Mignon",
+      "description": "An 8 oz center-cut filet mignon with red wine jus.",
+      "price_usd": 81,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/steakhouse/filet-mignon.jpg"
+    },
+    {
+      "dish_id": "wedge-salad",
+      "name": "Wedge Salad",
+      "description": "Iceberg lettuce wedge with blue cheese dressing, bacon, tomato and chives.",
+      "price_usd": 22,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/steakhouse/wedge-salad.jpg"
+    }
+  ],
+  "vx_49173df9": [
+    {
+      "dish_id": "avocado-cucumber-roll",
+      "name": "Avocado Cucumber Roll",
+      "description": "Avocado and cucumber rolled in seasoned rice and nori, with sesame.",
+      "price_usd": 13,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/sushi/avocado-cucumber-roll.jpg"
+    },
+    {
+      "dish_id": "miso-soup",
+      "name": "Miso Soup",
+      "description": "Dashi and miso broth with tofu, wakame and scallions.",
+      "price_usd": 7,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/sushi/miso-soup.jpg"
+    },
+    {
+      "dish_id": "salmon-sashimi",
+      "name": "Salmon Sashimi",
+      "description": "Thick-cut slices of fresh salmon with shiso leaf and shredded daikon.",
+      "price_usd": 31,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/sushi/salmon-sashimi.jpg"
+    }
+  ],
+  "vx_d1fca7c2": [
+    {
+      "dish_id": "mapo-tofu",
+      "name": "Mapo Tofu",
+      "description": "Silken tofu and mushrooms in a fiery chili bean sauce with Sichuan peppercorn, with rice.",
+      "price_usd": 12,
+      "spice_level": 3,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/sichuan/mapo-tofu.jpg"
+    },
+    {
+      "dish_id": "chongqing-chili-chicken",
+      "name": "Chongqing Chili Chicken",
+      "description": "Crispy fried chicken pieces buried in a pile of dried red chilies and Sichuan peppercorns.",
+      "price_usd": 14,
+      "spice_level": 3,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/sichuan/chongqing-chili-chicken.jpg"
+    },
+    {
+      "dish_id": "boiled-fish-in-chili-oil",
+      "name": "Boiled Fish in Chili Oil",
+      "description": "Tender white fish fillets in a bowl of red chili oil broth with peppercorns and napa cabbage.",
+      "price_usd": 19,
+      "spice_level": 3,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/sichuan/boiled-fish-in-chili-oil.jpg"
+    }
+  ],
+  "vx_b599e81b": [
+    {
+      "dish_id": "dry-fried-green-beans",
+      "name": "Dry-Fried Green Beans",
+      "description": "Blistered green beans with garlic, dried chili and preserved vegetables.",
+      "price_usd": 10,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/sichuan/dry-fried-green-beans.jpg"
+    },
+    {
+      "dish_id": "smashed-cucumber-salad",
+      "name": "Smashed Cucumber Salad",
+      "description": "Smashed cucumbers with garlic, chili oil and black vinegar.",
+      "price_usd": 7,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/sichuan/smashed-cucumber-salad.jpg"
+    },
+    {
+      "dish_id": "dan-dan-noodles",
+      "name": "Dan Dan Noodles",
+      "description": "Wheat noodles with spicy minced pork, chili oil, sesame paste, crushed peanuts and scallions.",
+      "price_usd": 10,
+      "spice_level": 3,
+      "diet_tags": [],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/sichuan/dan-dan-noodles.jpg"
+    }
+  ],
+  "vx_d425c402": [
+    {
+      "dish_id": "black-bean-burger",
+      "name": "Black Bean Burger",
+      "description": "A black bean and quinoa patty with avocado, lettuce and tomato.",
+      "price_usd": 11,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/burgers/black-bean-burger.jpg"
+    },
+    {
+      "dish_id": "chocolate-milkshake",
+      "name": "Chocolate Milkshake",
+      "description": "A thick chocolate milkshake with whipped cream in a tall glass.",
+      "price_usd": 6,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/burgers/chocolate-milkshake.jpg"
+    },
+    {
+      "dish_id": "spicy-chicken-sandwich",
+      "name": "Spicy Chicken Sandwich",
+      "description": "A crispy fried chicken thigh with hot honey, slaw and pickles.",
+      "price_usd": 12,
+      "spice_level": 2,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/burgers/spicy-chicken-sandwich.jpg"
+    }
+  ],
+  "vx_4078e9f9": [
+    {
+      "dish_id": "mezze-platter",
+      "name": "Mezze Platter",
+      "description": "Hummus, baba ghanoush, muhammara, olives and warm pita.",
+      "price_usd": 25,
+      "spice_level": 1,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/mediterranean/mezze-platter.jpg"
+    },
+    {
+      "dish_id": "falafel-plate",
+      "name": "Falafel Plate",
+      "description": "Crispy chickpea falafel with hummus, tabbouleh, pickles and pita.",
+      "price_usd": 22,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/mediterranean/falafel-plate.jpg"
+    },
+    {
+      "dish_id": "lamb-kofta",
+      "name": "Lamb Kofta",
+      "description": "Grilled spiced lamb skewers with tzatziki and saffron rice.",
+      "price_usd": 31,
+      "spice_level": 1,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/mediterranean/lamb-kofta.jpg"
+    }
+  ],
+  "vx_22771828": [
+    {
+      "dish_id": "tonkotsu-ramen",
+      "name": "Tonkotsu Ramen",
+      "description": "Rich pork bone broth with chashu pork, a soft-boiled egg, nori and wheat noodles.",
+      "price_usd": 14,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/ramen/tonkotsu-ramen.jpg"
+    },
+    {
+      "dish_id": "pork-gyoza",
+      "name": "Pork Gyoza",
+      "description": "Pan-fried pork and cabbage dumplings with a chili vinegar dip.",
+      "price_usd": 7,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/ramen/pork-gyoza.jpg"
+    },
+    {
+      "dish_id": "spicy-miso-ramen",
+      "name": "Spicy Miso Ramen",
+      "description": "Miso broth with chili paste, ground pork, corn and bean sprouts.",
+      "price_usd": 14,
+      "spice_level": 2,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/ramen/spicy-miso-ramen.jpg"
+    }
+  ],
+  "vx_51a87f9e": [
+    {
+      "dish_id": "green-curry-with-tofu",
+      "name": "Green Curry with Tofu",
+      "description": "Coconut green curry with tofu, Thai eggplant, bamboo shoots and basil, with jasmine rice.",
+      "price_usd": 15,
+      "spice_level": 3,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/thai/green-curry-with-tofu.jpg"
+    },
+    {
+      "dish_id": "pad-thai-with-shrimp",
+      "name": "Pad Thai with Shrimp",
+      "description": "Rice noodles stir-fried with shrimp, egg, bean sprouts and tamarind, topped with crushed peanuts and lime.",
+      "price_usd": 16,
+      "spice_level": 1,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "shellfish",
+        "nuts"
+      ],
+      "image": "dishes/thai/pad-thai-with-shrimp.jpg"
+    },
+    {
+      "dish_id": "tom-yum-soup",
+      "name": "Tom Yum Soup",
+      "description": "Hot and sour lemongrass broth with shrimp, mushrooms, galangal and chili.",
+      "price_usd": 12,
+      "spice_level": 3,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "shellfish"
+      ],
+      "image": "dishes/thai/tom-yum-soup.jpg"
+    }
+  ],
+  "vx_78a34979": [
+    {
+      "dish_id": "coconut-chia-pudding",
+      "name": "Coconut Chia Pudding",
+      "description": "Coconut chia pudding with mango and toasted coconut flakes.",
+      "price_usd": 9,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/vegan/coconut-chia-pudding.jpg"
+    },
+    {
+      "dish_id": "cashew-alfredo",
+      "name": "Cashew Alfredo",
+      "description": "Fettuccine in a creamy cashew sauce with mushrooms and spinach.",
+      "price_usd": 18,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/vegan/cashew-alfredo.jpg"
+    },
+    {
+      "dish_id": "buddha-bowl",
+      "name": "Buddha Bowl",
+      "description": "Quinoa, roasted sweet potato, chickpeas, kale and tahini dressing.",
+      "price_usd": 15,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/vegan/buddha-bowl.jpg"
+    }
+  ],
+  "vx_5bff5c47": [
+    {
+      "dish_id": "mezze-platter",
+      "name": "Mezze Platter",
+      "description": "Hummus, baba ghanoush, muhammara, olives and warm pita.",
+      "price_usd": 14,
+      "spice_level": 1,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/mediterranean/mezze-platter.jpg"
+    },
+    {
+      "dish_id": "greek-salad",
+      "name": "Greek Salad",
+      "description": "Tomato, cucumber, red onion, olives and a slab of feta with oregano.",
+      "price_usd": 10,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/mediterranean/greek-salad.jpg"
+    },
+    {
+      "dish_id": "falafel-plate",
+      "name": "Falafel Plate",
+      "description": "Crispy chickpea falafel with hummus, tabbouleh, pickles and pita.",
+      "price_usd": 13,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/mediterranean/falafel-plate.jpg"
+    }
+  ],
+  "vx_02c6c161": [
+    {
+      "dish_id": "tonkotsu-ramen",
+      "name": "Tonkotsu Ramen",
+      "description": "Rich pork bone broth with chashu pork, a soft-boiled egg, nori and wheat noodles.",
+      "price_usd": 17,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/ramen/tonkotsu-ramen.jpg"
+    },
+    {
+      "dish_id": "rice-noodle-ramen",
+      "name": "Rice Noodle Ramen",
+      "description": "Chicken broth with rice noodles, chashu pork, a soft-boiled egg and scallions.",
+      "price_usd": 17,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/ramen/rice-noodle-ramen.jpg"
+    },
+    {
+      "dish_id": "shoyu-ramen",
+      "name": "Shoyu Ramen",
+      "description": "Clear soy sauce chicken broth with chashu, bamboo shoots and scallions.",
+      "price_usd": 16,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/ramen/shoyu-ramen.jpg"
+    }
+  ],
+  "vx_b5eee8a7": [
+    {
+      "dish_id": "chicken-karaage",
+      "name": "Chicken Karaage",
+      "description": "Japanese fried chicken with a lemon wedge and mayo.",
+      "price_usd": 10,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/ramen/chicken-karaage.jpg"
+    },
+    {
+      "dish_id": "vegan-tantanmen",
+      "name": "Vegan Tantanmen",
+      "description": "Sesame and soy milk broth with chili oil, tofu crumble and bok choy.",
+      "price_usd": 16,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/ramen/vegan-tantanmen.jpg"
+    },
+    {
+      "dish_id": "shoyu-ramen",
+      "name": "Shoyu Ramen",
+      "description": "Clear soy sauce chicken broth with chashu, bamboo shoots and scallions.",
+      "price_usd": 16,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/ramen/shoyu-ramen.jpg"
+    }
+  ],
+  "vx_1351d932": [
+    {
+      "dish_id": "buddha-bowl",
+      "name": "Buddha Bowl",
+      "description": "Quinoa, roasted sweet potato, chickpeas, kale and tahini dressing.",
+      "price_usd": 15,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/vegan/buddha-bowl.jpg"
+    },
+    {
+      "dish_id": "jackfruit-tacos",
+      "name": "Jackfruit Tacos",
+      "description": "Corn tortillas with barbecue pulled jackfruit, slaw and lime.",
+      "price_usd": 14,
+      "spice_level": 1,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/vegan/jackfruit-tacos.jpg"
+    },
+    {
+      "dish_id": "buffalo-cauliflower",
+      "name": "Buffalo Cauliflower",
+      "description": "Crispy cauliflower bites tossed in buffalo sauce, with celery.",
+      "price_usd": 12,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/vegan/buffalo-cauliflower.jpg"
+    }
+  ],
+  "vx_4e4285db": [
+    {
+      "dish_id": "french-onion-soup",
+      "name": "French Onion Soup",
+      "description": "Caramelized onion soup under a crouton of melted gruyère.",
+      "price_usd": 20,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/french/french-onion-soup.jpg"
+    },
+    {
+      "dish_id": "coq-au-vin",
+      "name": "Coq au Vin",
+      "description": "Chicken braised in red wine with mushrooms, pearl onions and bacon.",
+      "price_usd": 45,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/french/coq-au-vin.jpg"
+    },
+    {
+      "dish_id": "ratatouille",
+      "name": "Ratatouille",
+      "description": "A Provençal stew of eggplant, zucchini, peppers and tomato with herbs.",
+      "price_usd": 34,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/french/ratatouille.jpg"
+    }
+  ],
+  "vx_6e92c656": [
+    {
+      "dish_id": "penne-arrabbiata",
+      "name": "Penne Arrabbiata",
+      "description": "Penne in a spicy garlic and tomato sauce with chili flakes and parsley.",
+      "price_usd": 34,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/italian/penne-arrabbiata.jpg"
+    },
+    {
+      "dish_id": "porcini-risotto",
+      "name": "Porcini Risotto",
+      "description": "Creamy arborio rice with porcini mushrooms and parmesan.",
+      "price_usd": 48,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/italian/porcini-risotto.jpg"
+    },
+    {
+      "dish_id": "margherita-pizza",
+      "name": "Margherita Pizza",
+      "description": "Wood-fired pizza with tomato, fresh mozzarella and basil.",
+      "price_usd": 36,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/italian/margherita-pizza.jpg"
+    }
+  ],
+  "vx_7e2efce2": [
+    {
+      "dish_id": "mezze-platter",
+      "name": "Mezze Platter",
+      "description": "Hummus, baba ghanoush, muhammara, olives and warm pita.",
+      "price_usd": 14,
+      "spice_level": 1,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/mediterranean/mezze-platter.jpg"
+    },
+    {
+      "dish_id": "lamb-kofta",
+      "name": "Lamb Kofta",
+      "description": "Grilled spiced lamb skewers with tzatziki and saffron rice.",
+      "price_usd": 18,
+      "spice_level": 1,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/mediterranean/lamb-kofta.jpg"
+    },
+    {
+      "dish_id": "shakshuka",
+      "name": "Shakshuka",
+      "description": "Eggs poached in a spiced tomato and pepper sauce in a skillet, with bread.",
+      "price_usd": 12,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/mediterranean/shakshuka.jpg"
+    }
+  ],
+  "vx_1d866cd1": [
+    {
+      "dish_id": "wedge-salad",
+      "name": "Wedge Salad",
+      "description": "Iceberg lettuce wedge with blue cheese dressing, bacon, tomato and chives.",
+      "price_usd": 22,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/steakhouse/wedge-salad.jpg"
+    },
+    {
+      "dish_id": "filet-mignon",
+      "name": "Filet Mignon",
+      "description": "An 8 oz center-cut filet mignon with red wine jus.",
+      "price_usd": 81,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/steakhouse/filet-mignon.jpg"
+    },
+    {
+      "dish_id": "dry-aged-ribeye",
+      "name": "Dry-Aged Ribeye",
+      "description": "A 16 oz dry-aged ribeye steak with roasted garlic and herb butter.",
+      "price_usd": 87,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/steakhouse/dry-aged-ribeye.jpg"
+    }
+  ],
+  "vx_d9208a92": [
+    {
+      "dish_id": "grilled-portobello-steak",
+      "name": "Grilled Portobello Steak",
+      "description": "A thick grilled portobello mushroom with chimichurri and roasted potatoes.",
+      "price_usd": 60,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/steakhouse/grilled-portobello-steak.jpg"
+    },
+    {
+      "dish_id": "filet-mignon",
+      "name": "Filet Mignon",
+      "description": "An 8 oz center-cut filet mignon with red wine jus.",
+      "price_usd": 116,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/steakhouse/filet-mignon.jpg"
+    },
+    {
+      "dish_id": "wedge-salad",
+      "name": "Wedge Salad",
+      "description": "Iceberg lettuce wedge with blue cheese dressing, bacon, tomato and chives.",
+      "price_usd": 32,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/steakhouse/wedge-salad.jpg"
+    }
+  ],
+  "vx_31e2b67d": [
+    {
+      "dish_id": "vegetable-pho",
+      "name": "Vegetable Pho",
+      "description": "Star anise vegetable broth with rice noodles, tofu, mushrooms and herbs.",
+      "price_usd": 11,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/vietnamese/vegetable-pho.jpg"
+    },
+    {
+      "dish_id": "bun-cha",
+      "name": "Bun Cha",
+      "description": "Grilled pork patties with rice vermicelli, fresh herbs and dipping sauce.",
+      "price_usd": 12,
+      "spice_level": 1,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/vietnamese/bun-cha.jpg"
+    },
+    {
+      "dish_id": "grilled-pork-banh-mi",
+      "name": "Grilled Pork Banh Mi",
+      "description": "Crusty baguette with grilled pork, pickled carrot and daikon, cilantro and chili.",
+      "price_usd": 9,
+      "spice_level": 1,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/vietnamese/grilled-pork-banh-mi.jpg"
+    }
+  ],
+  "vx_36852358": [
+    {
+      "dish_id": "filet-mignon",
+      "name": "Filet Mignon",
+      "description": "An 8 oz center-cut filet mignon with red wine jus.",
+      "price_usd": 116,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/steakhouse/filet-mignon.jpg"
+    },
+    {
+      "dish_id": "creamed-spinach",
+      "name": "Creamed Spinach",
+      "description": "Spinach in a nutmeg cream sauce.",
+      "price_usd": 24,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/steakhouse/creamed-spinach.jpg"
+    },
+    {
+      "dish_id": "wedge-salad",
+      "name": "Wedge Salad",
+      "description": "Iceberg lettuce wedge with blue cheese dressing, bacon, tomato and chives.",
+      "price_usd": 32,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/steakhouse/wedge-salad.jpg"
+    }
+  ],
+  "vx_f0b4d318": [
+    {
+      "dish_id": "smashed-cucumber-salad",
+      "name": "Smashed Cucumber Salad",
+      "description": "Smashed cucumbers with garlic, chili oil and black vinegar.",
+      "price_usd": 9,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/sichuan/smashed-cucumber-salad.jpg"
+    },
+    {
+      "dish_id": "dan-dan-noodles",
+      "name": "Dan Dan Noodles",
+      "description": "Wheat noodles with spicy minced pork, chili oil, sesame paste, crushed peanuts and scallions.",
+      "price_usd": 13,
+      "spice_level": 3,
+      "diet_tags": [],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/sichuan/dan-dan-noodles.jpg"
+    },
+    {
+      "dish_id": "mapo-tofu",
+      "name": "Mapo Tofu",
+      "description": "Silken tofu and mushrooms in a fiery chili bean sauce with Sichuan peppercorn, with rice.",
+      "price_usd": 15,
+      "spice_level": 3,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/sichuan/mapo-tofu.jpg"
+    }
+  ],
+  "vx_f7e2c9ab": [
+    {
+      "dish_id": "truffle-fries",
+      "name": "Truffle Fries",
+      "description": "Shoestring fries with truffle oil, parmesan and herbs.",
+      "price_usd": 8,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/burgers/truffle-fries.jpg"
+    },
+    {
+      "dish_id": "spicy-chicken-sandwich",
+      "name": "Spicy Chicken Sandwich",
+      "description": "A crispy fried chicken thigh with hot honey, slaw and pickles.",
+      "price_usd": 15,
+      "spice_level": 2,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/burgers/spicy-chicken-sandwich.jpg"
+    },
+    {
+      "dish_id": "bacon-bbq-burger",
+      "name": "Bacon BBQ Burger",
+      "description": "A beef patty with bacon, cheddar, crispy onions and barbecue sauce.",
+      "price_usd": 17,
+      "spice_level": 0,
+      "diet_tags": [],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/burgers/bacon-bbq-burger.jpg"
+    }
+  ],
+  "vx_b5ea32c0": [
+    {
+      "dish_id": "cashew-alfredo",
+      "name": "Cashew Alfredo",
+      "description": "Fettuccine in a creamy cashew sauce with mushrooms and spinach.",
+      "price_usd": 14,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/vegan/cashew-alfredo.jpg"
+    },
+    {
+      "dish_id": "jackfruit-tacos",
+      "name": "Jackfruit Tacos",
+      "description": "Corn tortillas with barbecue pulled jackfruit, slaw and lime.",
+      "price_usd": 11,
+      "spice_level": 1,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/vegan/jackfruit-tacos.jpg"
+    },
+    {
+      "dish_id": "buffalo-cauliflower",
+      "name": "Buffalo Cauliflower",
+      "description": "Crispy cauliflower bites tossed in buffalo sauce, with celery.",
+      "price_usd": 10,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/vegan/buffalo-cauliflower.jpg"
+    }
+  ],
+  "vx_fb8c9389": [
+    {
+      "dish_id": "chana-masala",
+      "name": "Chana Masala",
+      "description": "Chickpeas simmered in a spiced tomato and onion gravy, garnished with cilantro.",
+      "price_usd": 20,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/indian/chana-masala.jpg"
+    },
+    {
+      "dish_id": "palak-paneer",
+      "name": "Palak Paneer",
+      "description": "Cubes of fresh paneer cheese in a smooth spiced spinach sauce.",
+      "price_usd": 22,
+      "spice_level": 1,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/indian/palak-paneer.jpg"
+    },
+    {
+      "dish_id": "garlic-naan",
+      "name": "Garlic Naan",
+      "description": "Tandoor-baked flatbread brushed with garlic butter and cilantro.",
+      "price_usd": 7,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/indian/garlic-naan.jpg"
+    }
+  ],
+  "vx_a446c8ff": [
+    {
+      "dish_id": "dry-fried-green-beans",
+      "name": "Dry-Fried Green Beans",
+      "description": "Blistered green beans with garlic, dried chili and preserved vegetables.",
+      "price_usd": 12,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/sichuan/dry-fried-green-beans.jpg"
+    },
+    {
+      "dish_id": "kung-pao-chicken",
+      "name": "Kung Pao Chicken",
+      "description": "Diced chicken wok-fried with dried red chilies, peanuts, scallions and Sichuan peppercorn.",
+      "price_usd": 17,
+      "spice_level": 2,
+      "diet_tags": [],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/sichuan/kung-pao-chicken.jpg"
+    },
+    {
+      "dish_id": "dan-dan-noodles",
+      "name": "Dan Dan Noodles",
+      "description": "Wheat noodles with spicy minced pork, chili oil, sesame paste, crushed peanuts and scallions.",
+      "price_usd": 13,
+      "spice_level": 3,
+      "diet_tags": [],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/sichuan/dan-dan-noodles.jpg"
+    }
+  ],
+  "vx_4a4b0a2c": [
+    {
+      "dish_id": "vegetable-pho",
+      "name": "Vegetable Pho",
+      "description": "Star anise vegetable broth with rice noodles, tofu, mushrooms and herbs.",
+      "price_usd": 14,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/vietnamese/vegetable-pho.jpg"
+    },
+    {
+      "dish_id": "bun-cha",
+      "name": "Bun Cha",
+      "description": "Grilled pork patties with rice vermicelli, fresh herbs and dipping sauce.",
+      "price_usd": 15,
+      "spice_level": 1,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/vietnamese/bun-cha.jpg"
+    },
+    {
+      "dish_id": "grilled-pork-banh-mi",
+      "name": "Grilled Pork Banh Mi",
+      "description": "Crusty baguette with grilled pork, pickled carrot and daikon, cilantro and chili.",
+      "price_usd": 11,
+      "spice_level": 1,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/vietnamese/grilled-pork-banh-mi.jpg"
+    }
+  ],
+  "vx_ef6992f8": [
+    {
+      "dish_id": "churros",
+      "name": "Churros",
+      "description": "Cinnamon-sugar churros with a cup of warm chocolate sauce.",
+      "price_usd": 8,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/mexican/churros.jpg"
+    },
+    {
+      "dish_id": "tacos-al-pastor",
+      "name": "Tacos al Pastor",
+      "description": "Three corn tortillas with spit-roasted pork, pineapple, onion and cilantro.",
+      "price_usd": 14,
+      "spice_level": 1,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/mexican/tacos-al-pastor.jpg"
+    },
+    {
+      "dish_id": "guacamole-and-chips",
+      "name": "Guacamole and Chips",
+      "description": "Chunky guacamole with lime, onion and jalapeño in a stone molcajete, with tortilla chips.",
+      "price_usd": 11,
+      "spice_level": 1,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/mexican/guacamole-and-chips.jpg"
+    }
+  ],
+  "vx_e00009dc": [
+    {
+      "dish_id": "greek-salad",
+      "name": "Greek Salad",
+      "description": "Tomato, cucumber, red onion, olives and a slab of feta with oregano.",
+      "price_usd": 13,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/mediterranean/greek-salad.jpg"
+    },
+    {
+      "dish_id": "falafel-plate",
+      "name": "Falafel Plate",
+      "description": "Crispy chickpea falafel with hummus, tabbouleh, pickles and pita.",
+      "price_usd": 16,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/mediterranean/falafel-plate.jpg"
+    },
+    {
+      "dish_id": "chicken-shawarma",
+      "name": "Chicken Shawarma",
+      "description": "Spiced chicken shawarma with garlic sauce, pickles and warm pita.",
+      "price_usd": 17,
+      "spice_level": 1,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/mediterranean/chicken-shawarma.jpg"
+    }
+  ],
+  "vx_6729c6f9": [
+    {
+      "dish_id": "beef-pho",
+      "name": "Beef Pho",
+      "description": "Slow-simmered beef broth with rice noodles, rare beef, fresh herbs and lime.",
+      "price_usd": 15,
+      "spice_level": 0,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/vietnamese/beef-pho.jpg"
+    },
+    {
+      "dish_id": "grilled-pork-banh-mi",
+      "name": "Grilled Pork Banh Mi",
+      "description": "Crusty baguette with grilled pork, pickled carrot and daikon, cilantro and chili.",
+      "price_usd": 11,
+      "spice_level": 1,
+      "diet_tags": [],
+      "contains": [],
+      "image": "dishes/vietnamese/grilled-pork-banh-mi.jpg"
+    },
+    {
+      "dish_id": "vegetable-pho",
+      "name": "Vegetable Pho",
+      "description": "Star anise vegetable broth with rice noodles, tofu, mushrooms and herbs.",
+      "price_usd": 14,
+      "spice_level": 0,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/vietnamese/vegetable-pho.jpg"
+    }
+  ],
+  "vx_38c4e9c5": [
+    {
+      "dish_id": "mezze-platter",
+      "name": "Mezze Platter",
+      "description": "Hummus, baba ghanoush, muhammara, olives and warm pita.",
+      "price_usd": 18,
+      "spice_level": 1,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/mediterranean/mezze-platter.jpg"
+    },
+    {
+      "dish_id": "shakshuka",
+      "name": "Shakshuka",
+      "description": "Eggs poached in a spiced tomato and pepper sauce in a skillet, with bread.",
+      "price_usd": 15,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/mediterranean/shakshuka.jpg"
+    },
+    {
+      "dish_id": "lamb-kofta",
+      "name": "Lamb Kofta",
+      "description": "Grilled spiced lamb skewers with tzatziki and saffron rice.",
+      "price_usd": 22,
+      "spice_level": 1,
+      "diet_tags": [
+        "gluten-free"
+      ],
+      "contains": [
+        "dairy"
+      ],
+      "image": "dishes/mediterranean/lamb-kofta.jpg"
+    }
+  ],
+  "vx_b1ff6a0d": [
+    {
+      "dish_id": "mapo-tofu",
+      "name": "Mapo Tofu",
+      "description": "Silken tofu and mushrooms in a fiery chili bean sauce with Sichuan peppercorn, with rice.",
+      "price_usd": 15,
+      "spice_level": 3,
+      "diet_tags": [
+        "vegan",
+        "vegetarian"
+      ],
+      "contains": [],
+      "image": "dishes/sichuan/mapo-tofu.jpg"
+    },
+    {
+      "dish_id": "dan-dan-noodles",
+      "name": "Dan Dan Noodles",
+      "description": "Wheat noodles with spicy minced pork, chili oil, sesame paste, crushed peanuts and scallions.",
+      "price_usd": 13,
+      "spice_level": 3,
+      "diet_tags": [],
+      "contains": [
+        "nuts"
+      ],
+      "image": "dishes/sichuan/dan-dan-noodles.jpg"
+    },
+    {
+      "dish_id": "smashed-cucumber-salad",
+      "name": "Smashed Cucumber Salad",
+      "description": "Smashed cucumbers with garlic, chili oil and black vinegar.",
+      "price_usd": 9,
+      "spice_level": 2,
+      "diet_tags": [
+        "vegan",
+        "vegetarian",
+        "gluten-free"
+      ],
+      "contains": [],
+      "image": "dishes/sichuan/smashed-cucumber-salad.jpg"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "vegaseats-chat-api",
+  "private": true,
+  "description": "chat-api Lambda: validates chat turns and streams the Concierge's events to the browser",
+  "main": "index.js",
+  "dependencies": {
+    "@aws-sdk/client-bedrock-agentcore": "3.1152.0",
+    "@aws-sdk/client-dynamodb": "3.1152.0",
+    "@aws-sdk/client-ssm": "3.1152.0",
+    "@opentelemetry/api": "1.9.1"
+  }
+}

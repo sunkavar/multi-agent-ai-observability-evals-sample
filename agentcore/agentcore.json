@@ -1,0 +1,210 @@
+{
+  "$schema": "https://schema.agentcore.aws.dev/v1/agentcore.json",
+  "name": "vegaseats",
+  "version": 1,
+  "managedBy": "CDK",
+  "tags": {
+    "agentcore:created-by": "agentcore-cli",
+    "agentcore:project-name": "vegaseats"
+  },
+  "runtimes": [
+    {
+      "name": "finder",
+      "build": "Container",
+      "entrypoint": "main.py",
+      "codeLocation": "app/finder/",
+      "runtimeVersion": "PYTHON_3_12",
+      "envVars": [
+        {
+          "name": "MODEL_ID",
+          "value": "global.anthropic.claude-haiku-5-5"
+        },
+        {
+          "name": "AGENT_OBSERVABILITY_ENABLED",
+          "value": "true"
+        },
+        {
+          "name": "AWS_GENAI_CONTENT_EXTRACTION_OPT_OUT",
+          "value": "true"
+        },
+        {
+          "name": "OTEL_PYTHON_DISTRO",
+          "value": "aws_distro"
+        },
+        {
+          "name": "OTEL_PYTHON_CONFIGURATOR",
+          "value": "aws_configurator"
+        },
+        {
+          "name": "OTEL_PYTHON_EXCLUDED_URLS",
+          "value": "/ping"
+        },
+        {
+          "name": "OTEL_SEMCONV_STABILITY_OPT_IN",
+          "value": "gen_ai_latest_experimental,gen_ai_span_attributes_only"
+        }
+      ],
+      "networkMode": "PUBLIC",
+      "protocol": "HTTP"
+    },
+    {
+      "name": "concierge",
+      "build": "Container",
+      "entrypoint": "main.py",
+      "codeLocation": "app/concierge/",
+      "runtimeVersion": "PYTHON_3_12",
+      "envVars": [
+        {
+          "name": "MODEL_ID",
+          "value": "global.anthropic.claude-haiku-5-5"
+        },
+        {
+          "name": "AGENT_OBSERVABILITY_ENABLED",
+          "value": "true"
+        },
+        {
+          "name": "AWS_GENAI_CONTENT_EXTRACTION_OPT_OUT",
+          "value": "true"
+        },
+        {
+          "name": "OTEL_PYTHON_DISTRO",
+          "value": "aws_distro"
+        },
+        {
+          "name": "OTEL_PYTHON_CONFIGURATOR",
+          "value": "aws_configurator"
+        },
+        {
+          "name": "OTEL_PYTHON_EXCLUDED_URLS",
+          "value": "/ping"
+        }
+      ],
+      "networkMode": "PUBLIC",
+      "protocol": "HTTP"
+    },
+    {
+      "name": "dietary",
+      "build": "Container",
+      "entrypoint": "main.py",
+      "codeLocation": "app/dietary/",
+      "runtimeVersion": "PYTHON_3_12",
+      "envVars": [
+        {
+          "name": "MODEL_ID",
+          "value": "global.anthropic.claude-haiku-5-5"
+        },
+        {
+          "name": "AGENT_OBSERVABILITY_ENABLED",
+          "value": "true"
+        },
+        {
+          "name": "AWS_GENAI_CONTENT_EXTRACTION_OPT_OUT",
+          "value": "true"
+        },
+        {
+          "name": "OTEL_PYTHON_DISTRO",
+          "value": "aws_distro"
+        },
+        {
+          "name": "OTEL_PYTHON_CONFIGURATOR",
+          "value": "aws_configurator"
+        },
+        {
+          "name": "OTEL_PYTHON_EXCLUDED_URLS",
+          "value": "/ping"
+        }
+      ],
+      "networkMode": "PUBLIC",
+      "protocol": "HTTP"
+    },
+    {
+      "name": "recommender",
+      "build": "Container",
+      "entrypoint": "main.js",
+      "codeLocation": "app/recommender/",
+      "runtimeVersion": "NODE_22",
+      "envVars": [
+        {
+          "name": "MODEL_ID",
+          "value": "global.anthropic.claude-haiku-5-5"
+        },
+        {
+          "name": "AGENT_OBSERVABILITY_ENABLED",
+          "value": "true"
+        },
+        {
+          "name": "AWS_GENAI_CONTENT_EXTRACTION_OPT_OUT",
+          "value": "true"
+        },
+        {
+          "name": "OTEL_ATTRIBUTE_VALUE_LENGTH_LIMIT",
+          "value": "65536"
+        },
+        {
+          "name": "OTEL_SEMCONV_STABILITY_OPT_IN",
+          "value": "gen_ai_latest_experimental,gen_ai_span_attributes_only"
+        }
+      ],
+      "networkMode": "PUBLIC",
+      "protocol": "HTTP"
+    },
+    {
+      "name": "menu",
+      "build": "Container",
+      "entrypoint": "main.py",
+      "codeLocation": "app/menu/",
+      "runtimeVersion": "PYTHON_3_12",
+      "envVars": [
+        {
+          "name": "MODEL_ID",
+          "value": "global.anthropic.claude-haiku-5-5"
+        },
+        {
+          "name": "AGENT_OBSERVABILITY_ENABLED",
+          "value": "true"
+        },
+        {
+          "name": "AWS_GENAI_CONTENT_EXTRACTION_OPT_OUT",
+          "value": "true"
+        },
+        {
+          "name": "OTEL_PYTHON_DISTRO",
+          "value": "aws_distro"
+        },
+        {
+          "name": "OTEL_PYTHON_CONFIGURATOR",
+          "value": "aws_configurator"
+        },
+        {
+          "name": "OTEL_PYTHON_EXCLUDED_URLS",
+          "value": "/ping"
+        },
+        {
+          "name": "OTEL_SEMCONV_STABILITY_OPT_IN",
+          "value": "gen_ai_latest_experimental,gen_ai_span_attributes_only"
+        }
+      ],
+      "networkMode": "PUBLIC",
+      "protocol": "HTTP"
+    }
+  ],
+  "memories": [
+    {
+      "name": "conciergeMemory",
+      "eventExpiryDuration": 30,
+      "strategies": []
+    }
+  ],
+  "knowledgeBases": [],
+  "credentials": [],
+  "evaluators": [],
+  "onlineEvalConfigs": [],
+  "agentCoreGateways": [],
+  "policyEngines": [],
+  "configBundles": [],
+  "abTests": [],
+  "harnesses": [],
+  "datasets": [],
+  "capacityProviders": [],
+  "payments": []
+}

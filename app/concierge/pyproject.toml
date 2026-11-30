@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "concierge"
+version = "0.1.0"
+description = "AgentCore Runtime Application using LangChain/LangGraph"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "aws-opentelemetry-distro==0.22.0",
+    "langgraph >= 1.0.2",
+    "langchain >= 1.0.3",
+    "bedrock-agentcore >= 1.18.1",
+    "botocore[crt] >= 1.35.0",
+    "langchain-aws >= 1.0.0",
+    "langgraph-checkpoint-aws>=1.2,<1.3",
+    "httpx>=0.28,<0.29",
+    "boto3~=1.43",
+    "tzdata",  # the Las Vegas time zone for the chat model's clock, also in a slim image without /usr/share/zoneinfo
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]

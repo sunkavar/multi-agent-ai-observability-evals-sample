@@ -1,0 +1,363 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: >-
+  VegasEats: a CodePipeline that deploys the CDK app from your GitHub fork. CodeBuild builds the container images
+  and runs cdk deploy through the CDK bootstrap roles. See docs/deploy/codepipeline/README.md.
+
+Parameters:
+  GitHubRepository:
+    Type: String
+    AllowedPattern: "[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+"
+    Description: owner/name of your GitHub fork, e.g. octo-org/multi-agent-ai-observability-evals-sample.
+  Branch:
+    Type: String
+    Default: main
+    AllowedPattern: "[A-Za-z0-9_./-]+"
+    Description: The branch to deploy. Every push to it starts the pipeline.
+  VegasEatsEnv:
+    Type: String
+    Default: dev
+    AllowedPattern: "[a-z0-9-]{1,20}"
+    Description: The VegasEats environment name (cdk -c envName).
+  CdkContextArgs:
+    Type: String
+    Default: ""
+    AllowedPattern: "(-c [A-Za-z]+=[A-Za-z0-9,.-]+)?( -c [A-Za-z]+=[A-Za-z0-9,.-]+)*"
+    Description: >-
+      Extra cdk context flags for every deploy, e.g. "-c localTunnel=true -c auroraAutoPauseMinutes=720".
+      Leave empty for the defaults.
+  CdkQualifier:
+    Type: String
+    Default: hnb659fds
+    AllowedPattern: "[a-z0-9]{1,10}"
+    Description: The CDK bootstrap qualifier (the default unless you bootstrapped with --qualifier).
+  ExistingConnectionArn:
+    Type: String
+    Default: ""
+    Description: >-
+      ARN of an AVAILABLE CodeConnections GitHub connection to reuse. Leave empty to create one here; you then
+      complete it once in the console.
+
+Conditions:
+  CreateConnection: !Equals [!Ref ExistingConnectionArn, ""]
+  # The Edge stack always deploys to us-east-1, so a pipeline elsewhere also needs the bootstrap roles there.
+  InEdgeRegion: !Equals [!Ref AWS::Region, us-east-1]
+
+Resources:
+  GitHubConnection:
+    Type: AWS::CodeConnections::Connection
+    Condition: CreateConnection
+    Properties:
+      # At most 32 characters.
+      ConnectionName: !Sub "vegaseats-${VegasEatsEnv}"
+      ProviderType: GitHub
+
+  # Receives the artifact bucket's server access logs; a log bucket does not log itself.
+  AccessLogsBucket:
+    Type: AWS::S3::Bucket
+    DeletionPolicy: Delete
+    UpdateReplacePolicy: Delete
+    Metadata:
+      checkov:
+        skip:
+          - id: CKV_AWS_18
+            comment: This is the access log target bucket.
+    Properties:
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault:
+              SSEAlgorithm: AES256
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      OwnershipControls:
+        Rules:
+          - ObjectOwnership: BucketOwnerEnforced
+      VersioningConfiguration:
+        Status: Enabled
+      LifecycleConfiguration:
+        Rules:
+          - Id: ExpireOldLogs
+            Status: Enabled
+            ExpirationInDays: 30
+            NoncurrentVersionExpiration:
+              NoncurrentDays: 1
+
+  AccessLogsBucketPolicy:
+    Type: AWS::S3::BucketPolicy
+    Properties:
+      Bucket: !Ref AccessLogsBucket
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Sid: EnforceTls
+            Effect: Deny
+            Principal: "*"
+            Action: "s3:*"
+            Resource:
+              - !GetAtt AccessLogsBucket.Arn
+              - !Sub "${AccessLogsBucket.Arn}/*"
+            Condition:
+              Bool:
+                aws:SecureTransport: "false"
+          - Sid: S3ServerAccessLogs
+            Effect: Allow
+            Principal:
+              Service: logging.s3.amazonaws.com
+            Action: s3:PutObject
+            Resource: !Sub "${AccessLogsBucket.Arn}/artifacts/*"
+            Condition:
+              StringEquals:
+                aws:SourceAccount: !Ref AWS::AccountId
+
+  ArtifactBucket:
+    Type: AWS::S3::Bucket
+    DeletionPolicy: Delete
+    UpdateReplacePolicy: Delete
+    DependsOn: AccessLogsBucketPolicy
+    Properties:
+      BucketEncryption:
+        ServerSideEncryptionConfiguration:
+          - ServerSideEncryptionByDefault:
+              SSEAlgorithm: AES256
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      OwnershipControls:
+        Rules:
+          - ObjectOwnership: BucketOwnerEnforced
+      VersioningConfiguration:
+        Status: Enabled
+      LoggingConfiguration:
+        DestinationBucketName: !Ref AccessLogsBucket
+        LogFilePrefix: artifacts/
+      LifecycleConfiguration:
+        Rules:
+          - Id: ExpireOldArtifacts
+            Status: Enabled
+            ExpirationInDays: 30
+            NoncurrentVersionExpiration:
+              NoncurrentDays: 1
+
+  ArtifactBucketPolicy:
+    Type: AWS::S3::BucketPolicy
+    Properties:
+      Bucket: !Ref ArtifactBucket
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Sid: EnforceTls
+            Effect: Deny
+            Principal: "*"
+            Action: "s3:*"
+            Resource:
+              - !GetAtt ArtifactBucket.Arn
+              - !Sub "${ArtifactBucket.Arn}/*"
+            Condition:
+              Bool:
+                aws:SecureTransport: "false"
+
+  BuildLogGroup:
+    Type: AWS::Logs::LogGroup
+    DeletionPolicy: Delete
+    UpdateReplacePolicy: Delete
+    Properties:
+      LogGroupName: !Sub "/aws/codebuild/vegaseats-${VegasEatsEnv}-deploy"
+      RetentionInDays: 30
+
+  # The build runs cdk deploy; CloudFormation changes go through the bootstrap roles, not this role.
+  BuildRole:
+    Type: AWS::IAM::Role
+    Properties:
+      Description: !Sub "VegasEats ${VegasEatsEnv}: CodeBuild deploy project"
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: codebuild.amazonaws.com
+            Action: sts:AssumeRole
+            Condition:
+              StringEquals:
+                aws:SourceAccount: !Ref AWS::AccountId
+              ArnLike:
+                aws:SourceArn: !Sub "arn:${AWS::Partition}:codebuild:${AWS::Region}:${AWS::AccountId}:project/vegaseats-${VegasEatsEnv}-deploy"
+      Policies:
+        - PolicyName: deploy
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Sid: AssumeCdkBootstrapRoles
+                Effect: Allow
+                Action:
+                  - sts:AssumeRole
+                  - sts:TagSession
+                Resource:
+                  - !Sub "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-${CdkQualifier}-deploy-role-${AWS::AccountId}-${AWS::Region}"
+                  - !Sub "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-${CdkQualifier}-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+                  - !Sub "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-${CdkQualifier}-image-publishing-role-${AWS::AccountId}-${AWS::Region}"
+                  - !Sub "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-${CdkQualifier}-lookup-role-${AWS::AccountId}-${AWS::Region}"
+                  - !If [InEdgeRegion, !Ref AWS::NoValue, !Sub "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-${CdkQualifier}-deploy-role-${AWS::AccountId}-us-east-1"]
+                  - !If [InEdgeRegion, !Ref AWS::NoValue, !Sub "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-${CdkQualifier}-file-publishing-role-${AWS::AccountId}-us-east-1"]
+                  - !If [InEdgeRegion, !Ref AWS::NoValue, !Sub "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-${CdkQualifier}-image-publishing-role-${AWS::AccountId}-us-east-1"]
+                  - !If [InEdgeRegion, !Ref AWS::NoValue, !Sub "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-${CdkQualifier}-lookup-role-${AWS::AccountId}-us-east-1"]
+              - Sid: ReadStacks
+                Effect: Allow
+                Action: cloudformation:DescribeStacks
+                Resource:
+                  - !Sub "arn:${AWS::Partition}:cloudformation:${AWS::Region}:${AWS::AccountId}:stack/CDKToolkit/*"
+                  - !Sub "arn:${AWS::Partition}:cloudformation:${AWS::Region}:${AWS::AccountId}:stack/VegasEats-${VegasEatsEnv}-*/*"
+                  - !If [InEdgeRegion, !Ref AWS::NoValue, !Sub "arn:${AWS::Partition}:cloudformation:us-east-1:${AWS::AccountId}:stack/CDKToolkit/*"]
+                  - !If [InEdgeRegion, !Ref AWS::NoValue, !Sub "arn:${AWS::Partition}:cloudformation:us-east-1:${AWS::AccountId}:stack/VegasEats-${VegasEatsEnv}-*/*"]
+              - Sid: ReadSourceArtifact
+                Effect: Allow
+                Action:
+                  - s3:GetObject
+                  - s3:GetObjectVersion
+                Resource: !Sub "${ArtifactBucket.Arn}/*"
+              - Sid: WriteBuildLogs
+                Effect: Allow
+                Action:
+                  - logs:CreateLogStream
+                  - logs:PutLogEvents
+                Resource: !Sub "${BuildLogGroup.Arn}"
+
+  # ARM64 on a native ARM build host: every image in the CDK app is linux/arm64.
+  DeployProject:
+    Type: AWS::CodeBuild::Project
+    Properties:
+      Name: !Sub "vegaseats-${VegasEatsEnv}-deploy"
+      Description: !Sub "VegasEats ${VegasEatsEnv}: builds the images and runs cdk deploy --all"
+      ServiceRole: !GetAtt BuildRole.Arn
+      TimeoutInMinutes: 120
+      QueuedTimeoutInMinutes: 60
+      Artifacts:
+        Type: CODEPIPELINE
+      Source:
+        Type: CODEPIPELINE
+        BuildSpec: docs/deploy/codepipeline/buildspec.yml
+      Environment:
+        Type: ARM_CONTAINER
+        ComputeType: BUILD_GENERAL1_LARGE
+        Image: aws/codebuild/amazonlinux-aarch64-standard:3.0
+        PrivilegedMode: true
+        EnvironmentVariables:
+          - Name: VEGASEATS_ENV
+            Value: !Ref VegasEatsEnv
+          - Name: CDK_CONTEXT_ARGS
+            Value: !Ref CdkContextArgs
+      LogsConfig:
+        CloudWatchLogs:
+          Status: ENABLED
+          GroupName: !Ref BuildLogGroup
+
+  PipelineRole:
+    Type: AWS::IAM::Role
+    Properties:
+      Description: !Sub "VegasEats ${VegasEatsEnv}: CodePipeline"
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: codepipeline.amazonaws.com
+            Action: sts:AssumeRole
+            Condition:
+              StringEquals:
+                aws:SourceAccount: !Ref AWS::AccountId
+              ArnLike:
+                aws:SourceArn: !Sub "arn:${AWS::Partition}:codepipeline:${AWS::Region}:${AWS::AccountId}:vegaseats-${VegasEatsEnv}"
+      Policies:
+        - PolicyName: pipeline
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Sid: Artifacts
+                Effect: Allow
+                Action:
+                  - s3:GetObject
+                  - s3:GetObjectVersion
+                  - s3:PutObject
+                Resource: !Sub "${ArtifactBucket.Arn}/*"
+              - Sid: ArtifactBucket
+                Effect: Allow
+                Action:
+                  - s3:GetBucketLocation
+                  - s3:GetBucketVersioning
+                Resource: !GetAtt ArtifactBucket.Arn
+              - Sid: UseGitHubConnection
+                Effect: Allow
+                Action:
+                  - codeconnections:UseConnection
+                  - codestar-connections:UseConnection
+                Resource: !If [CreateConnection, !Ref GitHubConnection, !Ref ExistingConnectionArn]
+              - Sid: RunDeployProject
+                Effect: Allow
+                Action:
+                  - codebuild:StartBuild
+                  - codebuild:BatchGetBuilds
+                Resource: !GetAtt DeployProject.Arn
+
+  Pipeline:
+    Type: AWS::CodePipeline::Pipeline
+    Properties:
+      Name: !Sub "vegaseats-${VegasEatsEnv}"
+      PipelineType: V2
+      # One deploy at a time; a newer push waits for the running one.
+      ExecutionMode: QUEUED
+      RoleArn: !GetAtt PipelineRole.Arn
+      ArtifactStore:
+        Type: S3
+        Location: !Ref ArtifactBucket
+      Triggers:
+        - ProviderType: CodeStarSourceConnection
+          GitConfiguration:
+            SourceActionName: Source
+            Push:
+              - Branches:
+                  Includes:
+                    - !Ref Branch
+      Stages:
+        - Name: Source
+          Actions:
+            - Name: Source
+              ActionTypeId:
+                Category: Source
+                Owner: AWS
+                Provider: CodeStarSourceConnection
+                Version: "1"
+              Configuration:
+                ConnectionArn: !If [CreateConnection, !Ref GitHubConnection, !Ref ExistingConnectionArn]
+                FullRepositoryId: !Ref GitHubRepository
+                BranchName: !Ref Branch
+                OutputArtifactFormat: CODE_ZIP
+              OutputArtifacts:
+                - Name: Source
+        - Name: Deploy
+          Actions:
+            - Name: CdkDeploy
+              ActionTypeId:
+                Category: Build
+                Owner: AWS
+                Provider: CodeBuild
+                Version: "1"
+              Configuration:
+                ProjectName: !Ref DeployProject
+              InputArtifacts:
+                - Name: Source
+
+Outputs:
+  ConnectionArn:
+    Description: The GitHub connection. If you created it here, complete it in the console (status PENDING until then).
+    Value: !If [CreateConnection, !Ref GitHubConnection, !Ref ExistingConnectionArn]
+  PipelineName:
+    Value: !Ref Pipeline
+  ArtifactBucketName:
+    Description: Empty it (all object versions) before you delete this stack.
+    Value: !Ref ArtifactBucket
+  AccessLogsBucketName:
+    Description: Empty it (all object versions) before you delete this stack.
+    Value: !Ref AccessLogsBucket

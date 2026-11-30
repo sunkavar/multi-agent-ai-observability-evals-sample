@@ -1,0 +1,22 @@
+# CodeBuild: build the images and deploy every stack. Set up by docs/deploy/codepipeline/template.yaml.
+version: 0.2
+
+env:
+  shell: bash
+
+phases:
+  install:
+    runtime-versions:
+      nodejs: 22
+    commands:
+      - docker version
+      - cd "$CODEBUILD_SRC_DIR/infra" && npm ci --no-audit --no-fund
+
+  build:
+    commands:
+      - |
+        set -euo pipefail
+        cd "$CODEBUILD_SRC_DIR/infra"
+        # CDK_CONTEXT_ARGS is checked by the template's AllowedPattern: only "-c key=value" pairs.
+        read -ra extra <<< "${CDK_CONTEXT_ARGS:-}"
+        npx cdk deploy --all --require-approval never --progress events -c "envName=$VEGASEATS_ENV" "${extra[@]}"
