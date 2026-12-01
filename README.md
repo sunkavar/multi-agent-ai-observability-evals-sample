@@ -144,6 +144,7 @@ To delete what you deployed, see [docs/cleanup.md](docs/cleanup.md).
 - [Amazon Bedrock AgentCore](https://aws.amazon.com/bedrock/agentcore/) and its [Regions](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agentcore-regions.html).
 - Agent frameworks: [Strands Agents](https://strandsagents.com), [LangGraph](https://www.langchain.com/langgraph), [CrewAI](https://www.crewai.com).
 - [OpenTelemetry](https://opentelemetry.io).
+- [INSTRUMENTATION.md](./INSTRUMENTATION.md): how the agents are instrumented with ADOT, the session ID across all five agents, and the business attributes.
 - [docs/reference.md](docs/reference.md): how the agents, services, chat page and telemetry work, and other ways to run
   them: one agent at a time, the smoke test and the optional traffic generator.
 
